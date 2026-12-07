@@ -1,0 +1,15 @@
+
+/* ===== pinyin đáp án & bấm nghe ===== */
+.optpyrow{display:flex;align-items:center;gap:6px;margin-top:3px;font-size:12.5px;color:var(--muted);font-weight:400;line-height:1.2}
+.pickgrid button .optpyrow,.tok .optpyrow{justify-content:center;font-size:11.5px}
+.tok{display:inline-flex;flex-direction:column;align-items:center}
+.optsay{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);background:var(--surface);flex:none;cursor:pointer}
+.optsay svg{width:11px;height:11px;fill:var(--accent)}
+.optsay:hover{border-color:var(--accent);background:var(--accent-soft)}
+.opt{display:flex;flex-direction:column;align-items:flex-start}
+.pickgrid button{display:flex;flex-direction:column;align-items:center}
+.zh,.zhs,.zht,.qprompt .big,.wv-target{cursor:pointer}
+.zhflash{background:var(--accent-soft)!important;border-radius:6px;transition:background-color .2s}
+
+/* pinyin + loa ở lựa chọn chỉ hiện sau khi đã trả lời */
+.opt:not([disabled]) .optpyrow,.pickgrid button:not([disabled]) .optpyrow{display:none!important}

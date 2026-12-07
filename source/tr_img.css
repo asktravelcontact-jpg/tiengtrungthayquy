@@ -1,0 +1,10 @@
+
+/* ===== Dịch: ảnh ===== */
+.trimg{margin:8px 0 4px;padding:10px 12px;border:1px dashed var(--line);border-radius:12px;background:var(--surface)}
+.trimg.drag{border-color:var(--accent);background:var(--accent-soft)}
+.trimg label.btn{cursor:pointer}
+.trimg-body{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:14px;margin-top:10px;align-items:start}
+@media (max-width:700px){.trimg-body{grid-template-columns:1fr}}
+.trimg-prev{width:100%;max-height:340px;object-fit:contain;border-radius:10px;border:1px solid var(--line);background:var(--surface2)}
+.trimg-side{min-width:0;display:flex;flex-direction:column;gap:6px}
+.trimg-side .tr-ta{font-family:var(--f-zh);font-size:18px;width:100%}

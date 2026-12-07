@@ -1,0 +1,3511 @@
+{
+ "15": {
+  "title": [
+   "坐火車去臺南",
+   "【十五課】",
+   "Bài 15: ",
+   "Đi tàu hỏa tới Đài Nam",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "坐",
+    "p": "zuò",
+    "pos": "動",
+    "m": "Ngồi"
+   },
+   {
+    "h": "火車",
+    "p": "huǒchē",
+    "pos": "名",
+    "m": "Tàu hỏa"
+   },
+   {
+    "h": "跟",
+    "p": "gēn",
+    "pos": "介",
+    "m": "Cùng, với"
+   },
+   {
+    "h": "玩",
+    "p": "wán",
+    "pos": "動",
+    "m": "Chơi"
+   },
+   {
+    "h": "怎麼",
+    "p": "zěnme",
+    "pos": "狀",
+    "m": "Làm sao, thế nào"
+   },
+   {
+    "h": "慢",
+    "p": "màn",
+    "pos": "形",
+    "m": "Chậm"
+   },
+   {
+    "h": "鐘頭",
+    "p": "zhōngtóu",
+    "pos": "名",
+    "m": "Tiếng đồng hồ"
+   },
+   {
+    "h": "等",
+    "p": "děng",
+    "pos": "動",
+    "m": "Đợi, chờ đợi"
+   },
+   {
+    "h": "比較",
+    "p": "bǐjiào",
+    "pos": "狀",
+    "m": "Tương đối, khá"
+   },
+   {
+    "h": "快",
+    "p": "kuài",
+    "pos": "形",
+    "m": "Nhanh"
+   },
+   {
+    "h": "車票",
+    "p": "chēpiào",
+    "pos": "名",
+    "m": "Vé xe"
+   },
+   {
+    "h": "非常",
+    "p": "fēicháng",
+    "pos": "狀",
+    "m": "Cực kỳ, vô cùng, rất"
+   },
+   {
+    "h": "但是",
+    "p": "dànshì",
+    "pos": "連",
+    "m": "Nhưng mà"
+   },
+   {
+    "h": "又",
+    "p": "yòu",
+    "pos": "狀",
+    "m": "Lại, vừa"
+   },
+   {
+    "h": "舒服",
+    "p": "shūfú",
+    "pos": "形",
+    "m": "Dễ chịu, thoải mái"
+   },
+   {
+    "h": "站",
+    "p": "zhàn",
+    "pos": "動",
+    "m": "Đứng"
+   },
+   {
+    "h": "或是",
+    "p": "huò shì",
+    "pos": "連",
+    "m": "Hoặc là"
+   },
+   {
+    "h": "臺南",
+    "p": "táinán",
+    "pos": "名",
+    "m": "Đài Nam"
+   },
+   {
+    "h": "高鐵",
+    "p": "gāotiě",
+    "pos": "名",
+    "m": "Tàu cao tốc"
+   },
+   {
+    "h": "網路上",
+    "p": "wǎng lùshàng",
+    "pos": "",
+    "m": "Trên mạng"
+   },
+   {
+    "h": "便利商店",
+    "p": "biànlì shāngdiàn",
+    "pos": "",
+    "m": "Cửa hàng tiện lợi"
+   }
+  ],
+  "dial": [
+   [
+    "如玉: 這個週末，我想跟朋友去臺南玩。Rúyù: Zhège zhōumò, wǒ xiǎng gēn péngyǒu qù Táinán wán.Như Ngọc: Cuối tuần này, em muốn đi Đài Nam chơi với bạn.",
+    "房東: 怎麼去？Fángdōng: Zěnme qù?Chủ nhà: Đi bằng gì?",
+    "如玉：我想坐火車去。Rúyù: Wǒ xiǎng zuò huǒchē qù.Như Ngọc: Em định đi bằng tàu hỏa.",
+    "房東：火車太慢了，要四個多鐘頭，坐高鐵比較快。Fángdōng: Huǒchē tài màn le, yào sì ge duō zhōngtóu, zuò gāotiě bǐjiào kuài.Chủ nhà: Tàu hỏa chậm lắm, mất hơn bốn tiếng, đi tàu cao tốc thì nhanh hơn.",
+    "如玉：可是聽說高鐵車票非常貴。Rúyù: Kěshì tīngshuō gāotiě chēpiào fēicháng guì.Như Ngọc: Nhưng em nghe nói vé tàu cao tốc rất đắt.",
+    "房東：高鐵車票有一點貴，但是坐高鐵又快又舒服。Fángdōng: Gāotiě chēpiào yǒu yìdiǎn guì, dànshì zuò gāotiě yòu kuài yòu shūfú.Chủ nhà: Vé tàu cao tốc hơi đắt, nhưng đi tàu cao tốc thì vừa nhanh vừa thoải mái.",
+    "如玉：我不知道在哪裡買票。Rúyù: Wǒ bù zhīdào zài nǎlǐ mǎi piào.Như Ngọc: Em không biết mua vé ở đâu.",
+    "房東：在高鐵站、網路上或是便利商店都可以。Fángdōng: Zài gāotiě zhàn, wǎnglù shàng huòshì biànlì shāngdiàn dōu kěyǐ.Chủ nhà: Ở ga tàu cao tốc, trên mạng hoặc cửa hàng tiện lợi đều có thể mua.",
+    "如玉：這麼方便！那我坐高鐵去，謝謝你。Rúyù: Zhème fāngbiàn! Nà wǒ zuò gāotiě qù, xièxie nǐ.Như Ngọc: Tiện thế! Vậy em đi tàu cao tốc nhé, cảm ơn anh/chị."
+   ]
+  ],
+  "gram": [
+   [
+    "跟 thể hiện quan hệ đồng hành",
+    "我常跟哥哥去看棒球比賽。Wǒ cháng gēn gēge qù kàn bàngqiú bǐsài.",
+    "我跟朋友在餐廳吃飯。Wǒ gēn péngyǒu zài cāntīng chīfàn.",
+    "我週末要跟同學去參觀故宮。Wǒ zhōumò yào gēn tóngxué qù cānguān Gùgōng."
+   ],
+   [
+    "Câu phủ định",
+    "1.  我今天不跟同學去上書法課。",
+    "2.  他不跟我一起去KTV唱歌。",
+    "3.  妹妹不跟我去吃越南菜。",
+    "Câu nghi vấn",
+    "1.  你要跟他去日本嗎？",
+    "2.  你常跟誰去看電影？",
+    "3.  你想跟我去打網球嗎？",
+    "4.  你跟不跟我去圖書館看書？"
+   ],
+   [
+    "Câu phủ định",
+    "Câu nghi vấn",
+    "Wǒ jīntiān bù gēn tóngxué qù shàng shūfǎ kè.",
+    "Tā bù gēn wǒ yìqǐ qù KTV chànggē.",
+    "Mèimei bù gēn wǒ qù chī Yuènán cài.",
+    "Nǐ yào gēn tā qù Rìběn ma?",
+    "Nǐ cháng gēn shéi qù kàn diànyǐng?",
+    "Nǐ xiǎng gēn wǒ qù dǎ wǎngqiú ma?",
+    "Nǐ gēn bù gēn wǒ qù túshūguǎn kàn shū?"
+   ],
+   [
+    "怎麼 Hỏi làm thế nào",
+    "你們怎麼去？Nǐmen zěnme qù?",
+    "這個菜怎麼做？Zhège cài zěnme zuò?",
+    "這個歌怎麼唱？Zhège gē zěnme chàng?",
+    "這支新手機怎麼上網？Zhè zhī xīn shǒujī zěnme shàngwǎng?"
+   ],
+   [
+    "比較",
+    "今天比較熱。 Jīntiān bǐjiào rè.",
+    "越南餐廳很遠。坐捷運比較快。 Yuènán cāntīng hěn yuǎn. Zuò jiéyùn bǐjiào kuài.",
+    "我們家，姐姐比較會做飯。 Wǒmen jiā, jiějie bǐjiào huì zuòfàn."
+   ],
+   [
+    "Câu phủ định",
+    "1.  昨天比較不熱。",
+    "2.  他比較不喜歡游泳。",
+    "3.  我最近比較沒有空。",
+    "Câu nghi vấn",
+    "1.  咖啡和茶，你比較喜歡喝咖啡嗎？",
+    "2.  你和哥哥，你比較會打棒球嗎？",
+    "3.  他比較想去看美國電影還是日本電影？"
+   ],
+   [
+    "Câu phủ định",
+    "Câu nghi vấn",
+    "Wǒ jīntiān bù gēn tóngxué qù shàng shūfǎ kè.",
+    "Tā bù gēn wǒ yìqǐ qù KTV chànggē.",
+    "Mèimei bù gēn wǒ qù chī Yuènán cài.",
+    "Kāfēi hé chá, nǐ bǐjiào xǐhuān hē kāfēi ma?",
+    "Nǐ hé gēge, nǐ bǐjiào huì dǎ bàngqiú ma?",
+    "Tā bǐjiào xiǎng qù kàn Měiguó diànyǐng háishì Rìběn diànyǐng?"
+   ],
+   [
+    "又......又......",
+    "這家餐廳的菜，又便宜又好吃，所以我們常來吃。 Zhè jiā cāntīng de cài, yòu piányi yòu hǎochī, suǒyǐ wǒmen cháng lái chī.",
+    "坐高鐵又快又舒服，可是有一點貴。 Zuò gāotiě yòu kuài yòu shūfu, kěshì yǒu yìdiǎn guì.",
+    "我又想喝茶又想喝咖啡，但是這裡沒有便利商店。 Wǒ yòu xiǎng hē chá yòu xiǎng hē kāfēi, dànshì zhè lǐ méiyǒu biànlì shāngdiàn."
+   ],
+   [
+    "Câu phủ định",
+    "老闆今天做的臭豆腐，又不臭又不辣。我覺得不好吃。Lǎobǎn jīntiān zuò de chòudòufu, yòu bù chòu yòu bù là. Wǒ juéde bù hǎochī.",
+    "我的舊手機又不能照相又不能上網。我想買新的。Wǒ de jiù shǒujī yòu bù néng zhàoxiàng yòu bù néng shàngwǎng. Wǒ xiǎng mǎi xīn de."
+   ]
+  ]
+ },
+ "16": {
+  "title": [
+   "坐火車去台南",
+   "【第十六課】",
+   "Bài 16: ",
+   "Đi tàu hỏa tới Đài Nam",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "同學",
+    "p": "tóngxué",
+    "pos": "名",
+    "m": "Bạn học"
+   },
+   {
+    "h": "參觀",
+    "p": "cānguān",
+    "pos": "動",
+    "m": "Tham quan"
+   },
+   {
+    "h": "古代",
+    "p": "gǔdài",
+    "pos": "名",
+    "m": "Cổ Đại"
+   },
+   {
+    "h": "騎",
+    "p": "qí",
+    "pos": "動",
+    "m": "Cưỡi, đi"
+   },
+   {
+    "h": "機車",
+    "p": "jī chē",
+    "pos": "名",
+    "m": "xe máy"
+   },
+   {
+    "h": "載",
+    "p": "zài",
+    "pos": "動",
+    "m": "Chở"
+   },
+   {
+    "h": "捷運",
+    "p": "jié yùn",
+    "pos": "名",
+    "m": "Tàu điện ngầm"
+   },
+   {
+    "h": "比",
+    "p": "bǐ",
+    "pos": "介",
+    "m": "So với, So sánh"
+   },
+   {
+    "h": "故宮博物院",
+    "p": "(故宮)",
+    "pos": "",
+    "m": "gùgōng bówùyuàn (gùgōng) Viện bảo tàng Cố Cung (Cố Cung)"
+   },
+   {
+    "h": "中國",
+    "p": "zhōngguó",
+    "pos": "名",
+    "m": "Trung Quốc"
+   },
+   {
+    "h": "公共汽車",
+    "p": "（公車）",
+    "pos": "",
+    "m": "gōnggòng qìchē (gōngchē) Xe bus"
+   },
+   {
+    "h": "不行",
+    "p": "bùxíng",
+    "pos": "",
+    "m": "Không được"
+   },
+   {
+    "h": "計程車",
+    "p": "jìchéngchē",
+    "pos": "",
+    "m": "Taxi"
+   },
+   {
+    "h": "差不多",
+    "p": "chàbùduō",
+    "pos": "",
+    "m": "Xấp xỉ, gần"
+   }
+  ],
+  "dial": [
+   [
+    "如玉：安同，明天我們沒課，你想去哪裡？Rúyù: Āntóng, míngtiān wǒmen méi kè, nǐ xiǎng qù nǎlǐ?Như Ngọc: An Đồng, ngày mai chúng ta không có tiết học, bạn muốn đi đâu?",
+    "安同：我要跟同學去參觀故宮博物院。Āntóng: Wǒ yào gēn tóngxué qù cānguān Gùgōng Bówùyuàn.An Đồng: Mình sẽ đi tham quan Cố Cung với bạn học.",
+    "如玉：聽說那裡有很多中國古代的東西。Rúyù: Tīngshuō nàlǐ yǒu hěn duō Zhōngguó gǔdài de dōngxi.Như Ngọc: Nghe nói ở đó có rất nhiều đồ cổ của Trung Quốc.",
+    "安同：是啊。妳要跟我們去看看嗎？Āntóng: Shì a. Nǐ yào gēn wǒmen qù kànkàn ma?An Đồng: Đúng vậy. Bạn có muốn đi cùng bọn mình không?",
+    "如玉：好。怎麼去？Rúyù: Hǎo. Zěnme qù?Như Ngọc: Được thôi. Đi bằng gì?",
+    "安同：我同學騎機車載我。妳可以坐公共汽車去。Āntóng: Wǒ tóngxué qí jīchē zài wǒ. Nǐ kěyǐ zuò gōnggòng qìchē qù.An Đồng: Bạn học của mình chở mình bằng xe máy. Bạn có thể đi xe buýt.",
+    "如玉：我想坐捷運去。比較快。Rúyù: Wǒ xiǎng zuò jiéyùn qù. Bǐjiào kuài.Như Ngọc: Mình muốn đi tàu điện ngầm, nhanh hơn mà.",
+    "安同：不行，到故宮沒有捷運。妳要不要坐計程車去？Āntóng: Bùxíng, dào Gùgōng méiyǒu jiéyùn. Nǐ yàobùyào zuò jìchéngchē qù?An Đồng: Không được, đến Cố Cung không có tàu điện ngầm. Bạn có muốn đi taxi không?",
+    "如玉：太貴了！我坐公車。騎機車比坐公車快嗎？Rúyù: Tài guì le! Wǒ zuò gōngchē. Qí jīchē bǐ zuò gōngchē kuài ma?Như Ngọc: Đắt quá! Mình đi xe buýt. Đi xe máy có nhanh hơn đi xe buýt không?",
+    "安同：差不多。Āntóng: Chàbùduō.An Đồng: Cũng tương đương thôi."
+   ]
+  ],
+  "gram": [
+   [
+    "比 So sánh giữa hai đối tượng",
+    "山上的風景比這裡漂亮。  Shān shàng de fēngjǐng bǐ zhèlǐ piàoliang.",
+    "我們學校比他們學校遠。  Wǒmen xuéxiào bǐ tāmen xuéxiào yuǎn.",
+    "坐捷運比坐火車快。  Zuò jiéyùn bǐ zuò huǒchē kuài."
+   ],
+   [
+    "Câu phủ định dùng",
+    "1.  在家上網不比在學校快。",
+    "2.  我的車不比他的車貴。",
+    "3.  坐公車不是比坐計程車快。",
+    "Câu nghi vấn",
+    "1.  他們學校比你們學校遠嗎？",
+    "2.  這種手機比那種貴嗎？"
+   ],
+   [
+    "Câu phủ định dùng",
+    "Câu nghi vấn",
+    "Zài jiā shàng wǎng bù bǐ zài xuéxiào kuài.",
+    "Wǒ de chē bù bǐ tā de chē guì.",
+    "Zuò gōngchē bù shì bǐ zuò jìchéngchē kuài.",
+    "Tāmen xuéxiào bǐ nǐmen xuéxiào yuǎn ma?",
+    "Zhè zhǒng shǒujī bǐ nà zhǒng guì ma?"
+   ]
+  ]
+ },
+ "17": {
+  "title": [
+   "放假去哪裡玩 ",
+   "【第十七課】",
+   "Bài 17: ",
+   "Ngày nghỉ đi chơi ở đâu?",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "星期",
+    "p": "xīngqī",
+    "pos": "名",
+    "m": "Tuần, thứ"
+   },
+   {
+    "h": "回國",
+    "p": "huíguó",
+    "pos": "動",
+    "m": "Về nước"
+   },
+   {
+    "h": "打异",
+    "p": "dǎ yì",
+    "pos": "動",
+    "m": "Đánh nhau"
+   },
+   {
+    "h": "影片",
+    "p": "yǐngpiàn",
+    "pos": "名",
+    "m": "Phim"
+   },
+   {
+    "h": "旅行",
+    "p": "lǚxíng",
+    "pos": "動",
+    "m": "Du lịch"
+   },
+   {
+    "h": "功課",
+    "p": "gōngkè",
+    "pos": "名",
+    "m": "Bài tập về nhà"
+   },
+   {
+    "h": "出去",
+    "p": "chūqù",
+    "pos": "動",
+    "m": "Đi ra ngoài"
+   },
+   {
+    "h": "放假",
+    "p": "fàngjià",
+    "pos": "動",
+    "m": "nghỉ"
+   },
+   {
+    "h": "下個星期",
+    "p": "xià gè xīngqí",
+    "pos": "",
+    "m": "Tuần sau"
+   },
+   {
+    "h": "有時候",
+    "p": "yǒu shíhòu",
+    "pos": "",
+    "m": "Có lúc, có khi"
+   },
+   {
+    "h": "多久",
+    "p": "duōjiǔ",
+    "pos": "名",
+    "m": "Bao lâu"
+   },
+   {
+    "h": "臺東",
+    "p": "tái dōng",
+    "pos": "名",
+    "m": "Đài Đông"
+   }
+  ],
+  "dial": [
+   [
+    "安同：田中，下個星期我們放五天的假，你要回國嗎？Āntóng: Tiánzhōng, xià ge xīngqí wǒmen fàng wǔ tiān de jià, nǐ yào huíguó ma?An Đồng: Tanaka, tuần sau tụi mình được nghỉ năm ngày, cậu có về nước không?",
+    "田中：不，我打算在家看電視、影片學中文，你呢？Tiánzhōng: Bù, wǒ dǎsuàn zài jiā kàn diànshì, yǐngpiàn xué Zhōngwén, nǐ ne?Tanaka: Không, mình định ở nhà xem tivi, xem phim để học tiếng Trung. Còn cậu?",
+    "安同：我想跟朋友去玩。Āntóng: Wǒ xiǎng gēn péngyǒu qù wán.An Đồng: Mình định đi chơi với bạn.",
+    "田中：不錯啊。去什麼地方？Tiánzhōng: Bùcuò a. Qù shénme dìfāng?Tanaka: Nghe hay đấy. Đi đâu vậy?",
+    "安同：臺東。聽說那裡的風景非常漂亮。Āntóng: Táidōng. Tīngshuō nàlǐ de fēngjǐng fēicháng piàoliang.An Đồng: Đài Đông. Nghe nói phong cảnh ở đó rất đẹp.",
+    "田中：我也聽說。放假的時候，你常去旅行嗎？Tiánzhōng: Wǒ yě tīngshuō. Fàngjià de shíhòu, nǐ cháng qù lǚxíng ma?Tanaka: Mình cũng nghe vậy. Khi nghỉ lễ, cậu thường đi du lịch không?",
+    "安同：不一定。有時候在家寫功課，有時候出去玩。Āntóng: Bù yídìng. Yǒu shíhòu zài jiā xiě gōngkè, yǒu shíhòu chūqù wán.An Đồng: Không chắc. Có lúc ở nhà làm bài tập, có lúc ra ngoài chơi.",
+    "田中：你們什麼時候去臺東？Tiánzhōng: Nǐmen shénme shíhòu qù Táidōng?Tanaka: Các cậu khi nào đi Đài Đông?",
+    "安同：這個星期六下午去。Āntóng: Zhège xīngqíliù xiàwǔ qù.An Đồng: Chiều thứ Bảy tuần này tụi mình đi.",
+    "田中：去玩多久？Tiánzhōng: Qù wán duōjiǔ?Tanaka: Đi chơi mấy ngày?",
+    "安同：大概玩四、五天。Āntóng: Dàgài wán sì, wǔ tiān.An Đồng: Chắc khoảng bốn, năm ngày."
+   ]
+  ],
+  "gram": [
+   [
+    "Biểu thức thời gian dùng để chỉ mốc thời gian",
+    "QUÁ KHỨ",
+    "HIỆN TẠI",
+    "TƯƠNG LAI",
+    "NĂM",
+    "去年",
+    "上個月",
+    "上個星期/禮拜",
+    "昨天",
+    "今年",
+    "這個月",
+    "這個星期/禮拜",
+    "今天",
+    "明年",
+    "下個月",
+    "下個星期/禮拜",
+    "明天",
+    "THÁNG",
+    "TUẦN",
+    "NGÀY"
+   ],
+   [
+    "Biểu thức thời gian dùng để chỉ mốc thời gian",
+    "QUÁ KHỨ",
+    "HIỆN TẠI",
+    "TƯƠNG LAI",
+    "NĂM",
+    "qù nián",
+    "shàng ge yuè",
+    "shàng ge xīngqī / lǐbài",
+    "zuótiān",
+    "jīn nián",
+    "zhè ge yuè",
+    "zhè ge xīngqī / lǐbài",
+    "jīn tiān",
+    "míng nián",
+    "xià ge yuè",
+    "xià ge xīngqī / lǐbài",
+    "míng tiān",
+    "THÁNG",
+    "TUẦN",
+    "NGÀY"
+   ],
+   [
+    "Biểu thức thời gian dùng để chỉ mốc thời gian",
+    "THỜI GIAN KHI",
+    "KHOẢNG THỜI GIAN",
+    "NĂM",
+    "2013年，2014年，2015年 …",
+    "一年 ，兩年、三年…",
+    "半年，一年半",
+    "THÁNG",
+    "一月，二月，三月…",
+    "一個月 ，兩個月，三個月 …",
+    "半個月，一個半月",
+    "TUẦN",
+    "星期一，星期二…",
+    "星期日／天",
+    "一個星期 ，兩個星期 …",
+    "NGÀY",
+    "1日（號），2日，3日…",
+    "一天，兩天 ，三天 …",
+    "半天，一天半",
+    "GIỜ",
+    "一 點（鐘），兩點（鐘），六點半",
+    "一個鐘頭 ，兩個鐘頭 …",
+    "半個鐘頭，六個半鐘頭"
+   ],
+   [
+    "Khoảng thời gian hành động thức hiện bao lâu",
+    "我去花蓮玩一個星期。Wǒ qù Huālián wán yí ge xīngqī.",
+    "這個電影很有意思，可是要看三個鐘頭。Zhè ge diànyǐng hěn yǒu yìsi, kěshì yào kàn sān ge zhōngtóu.",
+    "中文，我想學一年半。Zhōngwén, wǒ xiǎng xué yì nián bàn."
+   ],
+   [
+    "Chủ ngữ + động từ + thời lượng",
+    "我去日本旅行一個多星期。Wǒ qù Rìběn lǚxíng yí ge duō xīngqī.",
+    "這麼多甜點，我們要吃一個星期。Zhème duō tiándiǎn, wǒmen yào chī yí ge xīngqī.",
+    "我想坐高鐵去臺南玩兩天。Wǒ xiǎng zuò gāotiě qù Táinán wán liǎng tiān.",
+    "中文課，我們學校要上四年。Zhōngwén kè, wǒmen xuéxiào yào shàng sì nián."
+   ],
+   [
+    "Chủ ngữ + động từ + tân ngữ + động từ + thời lượng",
+    "他打算教中文教一年。Tā dǎsuàn jiāo Zhōngwén jiāo yì nián.",
+    "我每個星期學書法學兩天。Wǒ měi ge xīngqī xué shūfǎ xué liǎng tiān.",
+    "今年我想在臺灣學中文學九個月。Jīnnián wǒ xiǎng zài Táiwān xué Zhōngwén xué jiǔ ge yuè."
+   ],
+   [
+    "Khoảng thời gian đứng trước phủ định",
+    "他太忙了，所以他兩天不能來上課。Tā tài máng le, suǒyǐ tā liǎng tiān bù néng lái shàngkè.",
+    "這裡沒有網路，所以我兩個星期不能上網。Zhè lǐ méi yǒu wǎnglù, suǒyǐ wǒ liǎng ge xīngqī bù néng shàngwǎng.",
+    "她要回美國，所以一個月不能上課。Tā yào huí Měiguó, suǒyǐ yí ge yuè bù néng shàngkè."
+   ],
+   [
+    "Bổ ngữ chỉ thời lượng đứng giữa động từ li hợp",
+    "我每星期上五天的課。Wǒ měi xīngqī shàng wǔ tiān de kè.",
+    "學校下個月放三天的假。Xuéxiào xià ge yuè fàng sān tiān de jià.",
+    "我們打算明天去 KTV 唱三個鐘頭的歌。Wǒmen dǎsuàn míngtiān qù KTV chàng sān ge zhōngtóu de gē.",
+    "你決定在臺灣學多久的中文？Nǐ juédìng zài Táiwān xué duō jiǔ de Zhōngwén?"
+   ],
+   [
+    ".....的時候",
+    "在山上看風景的時候，我覺得很舒服。Zài shān shàng kàn fēngjǐng de shíhou, wǒ juéde hěn shūfu.",
+    "放假的時候，我喜歡去逛夜市。Fàngjià de shíhou, wǒ xǐhuan qù guàng yèshì.",
+    "你有空的時候，請到我家來玩。Nǐ yǒu kòng de shíhou, qǐng dào wǒ jiā lái wán."
+   ],
+   [
+    "有時候 ..., 有時候 ...",
+    "我有時候吃中國菜，有時候吃越南菜。Wǒ yǒu shíhou chī Zhōngguó cài, yǒu shíhou chī Yuènán cài.",
+    "在圖書館的時候，我有時候看書，有時候上網。Zài túshūguǎn de shíhou, wǒ yǒu shíhou kàn shū, yǒu shíhou shàngwǎng.",
+    "放假的時候，我有時候在家寫功課，有時候出去玩。Fàngjià de shíhou, wǒ yǒu shíhou zài jiā xiě gōngkè, yǒu shíhou chūqù wán."
+   ]
+  ]
+ },
+ "18": {
+  "title": [
+   "放假去哪裡玩 ",
+   "【第十八課】",
+   "Bài 18: ",
+   "Ngày nghỉ đi chơi ở đâu?",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "女",
+    "p": "nǚ",
+    "pos": "名",
+    "m": "Nữ, giới nữ"
+   },
+   {
+    "h": "月",
+    "p": "yuè",
+    "pos": "名",
+    "m": "Nguyệt"
+   },
+   {
+    "h": "號",
+    "p": "hào",
+    "pos": "名",
+    "m": "Ngày"
+   },
+   {
+    "h": "帶",
+    "p": "dài",
+    "pos": "動",
+    "m": "Mang"
+   },
+   {
+    "h": "她",
+    "p": "tā",
+    "pos": "代",
+    "m": "Cô ấy, chị ấy, thím ấy..."
+   },
+   {
+    "h": "還",
+    "p": "hái",
+    "pos": "狀",
+    "m": "Vẫn"
+   },
+   {
+    "h": "建議",
+    "p": "jiànyì",
+    "pos": "名",
+    "m": "Đề nghị, gợi ý"
+   },
+   {
+    "h": "夜市",
+    "p": "yèshì",
+    "pos": "名",
+    "m": "Chợ đêm"
+   },
+   {
+    "h": "應該",
+    "p": "yīnggāi",
+    "pos": "助",
+    "m": "Nên"
+   },
+   {
+    "h": "逛",
+    "p": "guàng",
+    "pos": "動",
+    "m": "Ghé thăm"
+   },
+   {
+    "h": "特別",
+    "p": "tèbié",
+    "pos": "形/狀",
+    "m": "Đặc biệt, cực kỳ"
+   },
+   {
+    "h": "茶館",
+    "p": "cháguǎn",
+    "pos": "名",
+    "m": "Quán trà"
+   },
+   {
+    "h": "決定",
+    "p": "juédìng",
+    "pos": "名，動",
+    "m": "Quyết định"
+   },
+   {
+    "h": "要是",
+    "p": "yàoshi",
+    "pos": "連",
+    "m": "Nếu"
+   },
+   {
+    "h": "就",
+    "p": "jiù",
+    "pos": "連",
+    "m": "Ngay, thì"
+   },
+   {
+    "h": "貓空",
+    "p": "māo kōng",
+    "pos": "名",
+    "m": "Mao kong"
+   }
+  ],
+  "dial": [
+   [
+    "田中：我女朋友九月三十號要來臺灣看我。Tiánzhōng: Wǒ nǚpéngyǒu jiǔ yuè sānshí hào yào lái Táiwān kàn wǒ.Tanaka: Bạn gái của tôi ngày 30 tháng 9 sẽ đến Đài Loan thăm tôi.",
+    "明華：你想帶她去哪裡玩？Mínghuá: Nǐ xiǎng dài tā qù nǎlǐ wán?Minh Hoa: Bạn muốn dẫn cô ấy đi đâu chơi?",
+    "田中：還不知道。你有什麼建議？Tiánzhōng: Hái bù zhīdào. Nǐ yǒu shénme jiànyì?Tanaka: Vẫn chưa biết. Bạn có gợi ý gì không?",
+    "明華：臺灣的夜市很有名。你們應該去逛逛。Mínghuá: Táiwān de yèshì hěn yǒumíng. Nǐmen yīnggāi qù guàngguàng.Minh Hoa: Chợ đêm ở Đài Loan rất nổi tiếng. Hai bạn nên đi dạo một vòng.",
+    "田中：謝謝，還有什麼好玩的地方？Tiánzhōng: Xièxie, hái yǒu shénme hǎowán de dìfāng?Tanaka: Cảm ơn, còn nơi nào thú vị nữa không?",
+    "明華：臺灣的茶也很特別。臺北有很多茶館。Mínghuá: Táiwān de chá yě hěn tèbié. Táiběi yǒu hěn duō chágǔan.Minh Hoa: Trà Đài Loan cũng rất đặc biệt. Ở Đài Bắc có rất nhiều quán trà.",
+    "田中：到哪裡喝茶比較好？Tiánzhōng: Dào nǎlǐ hē chá bǐjiào hǎo?Tanaka: Uống trà ở đâu thì tốt hơn?",
+    "明華：你們可以去貓空。那裡的風景很美。Mínghuá: Nǐmen kěyǐ qù Māokōng. Nàlǐ de fēngjǐng hěn měi.Minh Hoa: Hai bạn có thể đi Mã Không. Phong cảnh ở đó rất đẹp.",
+    "田中：謝謝你。我決定帶她去貓空。你也一起去，好不好？Tiánzhōng: Xièxie nǐ. Wǒ juédìng dài tā qù Māokōng. Nǐ yě yìqǐ qù, hǎo bù hǎo?Tanaka: Cảm ơn bạn. Mình quyết định sẽ dẫn cô ấy đi Mã Không. Bạn đi cùng luôn nhé?",
+    "明華：要是那時候我有空，就跟你們一起去。Mínghuá: Yàoshì nà shíhòu wǒ yǒu kòng, jiù gēn nǐmen yìqǐ qù.Minh Hoa: Nếu lúc đó mình rảnh, sẽ đi cùng hai bạn.",
+    "田中：太好了！謝謝！Tiánzhōng: Tài hǎo le! Xièxie!Tanaka: Tuyệt quá! Cảm ơn nhé!"
+   ]
+  ],
+  "gram": [
+   [
+    "要是...就....: Nếu ...thì...",
+    "要是我有錢，我就買大房子。Yàoshi wǒ yǒu qián, wǒ jiù mǎi dà fángzi.",
+    "我要是不回國，我就跟你們一起去玩。Wǒ yàoshì bù huíguó, wǒ jiù gēn nǐmen yìqǐ qù wán.",
+    "要是我有空，我就跟朋友一起去 KTV 唱歌。Yàoshi wǒ yǒu kòng, wǒ jiù gēn péngyǒu yìqǐ qù KTV chànggē."
+   ],
+   [
+    "要是 được đặt trước hoặc sau chủ ngữ của mệnh đề trước, 就 đặt trước vị ngữ của mệnh đề thứ hai.",
+    "你要是星期日有空，你就跟我去旅行吧！Nǐ yàoshi xīngqīrì yǒu kòng, nǐ jiù gēn wǒ qù lǚxíng ba!",
+    "要是下個月不忙，她就回國。Yàoshi xià ge yuè bù máng, tā jiù huíguó.",
+    "你要是沒空，我們就不要去逛夜市。Nǐ yàoshi méi kòng, wǒmen jiù bú yào qù guàng yèshì."
+   ]
+  ]
+ },
+ "19": {
+  "title": [
+   "臺灣的水果很好吃 ",
+   "【第十九課】",
+   "Bài 19: ",
+   "Hoa quả của Đài Loan rất ngon",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "水果",
+    "p": "shuǐguǒ",
+    "pos": "名",
+    "m": "Hoa quả"
+   },
+   {
+    "h": "黃色",
+    "p": "huángsè",
+    "pos": "名",
+    "m": "Màu vàng"
+   },
+   {
+    "h": "芒果",
+    "p": "mángguǒ",
+    "pos": "名",
+    "m": "Quả xoài"
+   },
+   {
+    "h": "給",
+    "p": "gěi",
+    "pos": "介",
+    "m": "Đưa, cho"
+   },
+   {
+    "h": "塊",
+    "p": "kuài",
+    "pos": "量",
+    "m": "Miếng"
+   },
+   {
+    "h": "香",
+    "p": "xiāng",
+    "pos": "形",
+    "m": "Thơm"
+   },
+   {
+    "h": "甜",
+    "p": "tián",
+    "pos": "形",
+    "m": "Ngọt"
+   },
+   {
+    "h": "紅色",
+    "p": "hóngsè",
+    "pos": "名",
+    "m": "Màu đỏ"
+   },
+   {
+    "h": "西瓜",
+    "p": "xīguā",
+    "pos": "名",
+    "m": "Dưa hấu"
+   },
+   {
+    "h": "吧",
+    "p": "ba",
+    "pos": "助",
+    "m": "Đi, thôi, nào, nhé"
+   },
+   {
+    "h": "對",
+    "p": "duì",
+    "pos": "形/ 動",
+    "m": "Đối, đối với, đúng"
+   },
+   {
+    "h": "以前",
+    "p": "yǐqián",
+    "pos": "名",
+    "m": "Trước đây"
+   },
+   {
+    "h": "機會",
+    "p": "jīhuì",
+    "pos": "名",
+    "m": "Cơ hội"
+   },
+   {
+    "h": "請",
+    "p": "qǐng",
+    "pos": "動",
+    "m": "Mời, hãy"
+   },
+   {
+    "h": "吃吃看",
+    "p": "chī chī kàn",
+    "pos": "",
+    "m": "Ăn thử xem"
+   }
+  ],
+  "dial": [
+   [
+    "如玉:這個黃色的水果叫什麼？",
+    "月美:芒果。給妳一塊，吃吃看。",
+    "如玉:好，謝謝。香香的、甜甜的，很好吃。",
+    "月美:昨天明華給我們的那種水果，紅色的，叫什麼？",
+    "如玉:妳說的是西瓜吧？",
+    "月美:對！對！對！臺灣有很多好吃的水果",
+    "如玉:我以前不喜歡吃水果，現在很喜歡了。",
+    "月美:越南的水果也很好吃。",
+    "如玉:要是有機會，我想吃吃看。",
+    "月美:妳來越南，我一定請妳吃。"
+   ],
+   [
+    "Rú yù:  zhè ge huáng sè de shuǐ guǒ jiào shénme?",
+    "Yuè měi: máng guǒ. gěi nǐ yī kuài, chī chī kàn.",
+    "Rú yù: hǎo, xièxiè. xiāng xiāng de, tián tián de, hěn hǎo chī.",
+    "Yuè měi: zuótiān míng huá gěi wǒmen de nà zhǒng shuǐguǒ,",
+    "hóngsè de, jiào shénme?",
+    "Rú yù: nǐ shuō de shì xīguā ba?",
+    "Yuè měi: duì! duì! duì! Táiwān yǒu hěnduō hǎo chī de shuǐguǒ.",
+    "Rú yù: wǒ yǐqián bù xǐhuān chī shuǐguǒ, xiànzài hěn xǐhuān le.",
+    "Yuè měi: yuènán de shuǐguǒ yě hěn hǎo chī.",
+    "Rú yù: yàoshi yǒu jīhuì, wǒ xiǎng chī chī kàn.",
+    "Yuè měi: nǐ lái yuènán, wǒ yīdìng qǐng nǐ chī."
+   ]
+  ],
+  "gram": [
+   [
+    "Động từ + động từ + 看: .....thử xem",
+    "1. 這杯咖啡很香，你喝喝看。",
+    "2. 聽說你唱歌唱得很好，我想聽聽看。",
+    "3. 那家餐廳的菜很好吃，我想去吃吃看。",
+    "4. 臺灣的夜市很有名，這個週末我想去逛逛看。"
+   ],
+   [
+    "Động từ + động từ + 看: .....thử xem",
+    "Zhè bēi kāfēi hěn xiāng, nǐ hē he kàn.",
+    "Tīngshuō nǐ chànggē chàng de hěn hǎo, wǒ xiǎng tīng ting kàn.",
+    "Nà jiā cāntīng de cài hěn hǎo chī, wǒ xiǎng qù chī chi kàn.",
+    "Táiwān de yèshì hěn yǒumíng, zhè ge zhōumò wǒ xiǎng qù guàng guàng kàn."
+   ],
+   [
+    "1.Các động từ láy lại biểu thị cố thử xem, đơn âm động từ thường dùng: 吃, 喝, 打, 寫, 穿, 學, 做, 聽, 唱, 逛, 住.",
+    "2. trong hầu hết các trường hợp có thể thay đổi cho nhau:",
+    "這杯咖啡很香，你喝 喝看。",
+    "這杯咖啡很香，你喝喝。",
+    "a, Trong câu có tính thường xuyên có thể láy lại động từ:",
+    "我週末常在家看看書、喝喝咖啡、上上網。",
+    "nhưng không thể dùng 看 phía sau động từ.",
+    "b, Dạng láy lại của động từ + 看 phải tuân theo đối tượng"
+   ],
+   [
+    "1.Các động từ láy lại biểu thị cố thử xem, đơn âm động từ thường dùng: 吃, 喝, 打, 寫, 穿, 學, 做, 聽, 唱, 逛, 住.",
+    "2. trong hầu hết các trường hợp có thể thay đổi cho nhau:",
+    "a, Trong câu có tính thường xuyên có thể láy lại động từ:",
+    "我週末常在家看看書、喝喝咖啡、上上網。",
+    "nhưng không thể dùng 看 phía sau động từ.",
+    "b, Dạng láy lại của động từ + 看 phải tuân theo đối tượng"
+   ],
+   [
+    "Các động từ động thái lặp lại có ý nhấn mạnh như 很",
+    "這碗牛肉湯香香的。Zhè wǎn niúròu tāng xiāng xiāng de.",
+    "熱熱的咖啡，真香。Rè rè de kāfēi, zhēn xiāng.",
+    "那個地方有很多高高的大樓。Nà ge dìfāng yǒu hěn duō gāo gāo de dàlóu."
+   ],
+   [
+    "Trạng từ trạng thái không mức độ không  thể láy lại",
+    "1. 這杯茶很香香的。",
+    "• Lưu ý có 的 sau động từ trạng thái.",
+    "không nói: 這杯 茶香香",
+    "phải nói: 這杯茶香香的。",
+    "• Khi có hai động từ trạng thái trong một câu, thì ta bỏ đi chữ 的 ở động từ trước.",
+    "Ví dụ: 那種水果香香甜 甜的。"
+   ],
+   [
+    "Không phải tất cả các động từ trạng thái đều có thể lặp lại",
+    "Yes",
+    "No",
+    "香、甜、高、熱、大",
+    "多、貴、近",
+    "美、遠、辣、矮",
+    "忙、新、少"
+   ],
+   [
+    "Mệnh đề giống như các bổ ngữ trong tiếng Trung, luôn đứng trước danh từ mà nó thay đổi, bản thân của mệnh đề có thể là xác nhận",
+    "不能上網的手機很不方便。Bù néng shàngwǎng de shǒujī hěn bù fāngbiàn.",
+    "不去逛夜市的人可以去茶館喝茶。Bù qù guàng yèshì de rén kěyǐ qù cháguǎn hē chá.",
+    "不來上課的同學不能去看籃球比賽。Bù lái shàngkè de tóngxué bù néng qù kàn lánqiú bǐsài."
+   ],
+   [
+    "Thay đổi tình huống với 了",
+    "咖啡貴了。Kāfēi guì le.",
+    "我會打網球了。Wǒ huì dǎ wǎngqiú le.",
+    "現在有手機的人多了。Xiànzài yǒu shǒujī de rén duō le.",
+    "我現在喜歡吃越南麵了。Wǒ xiànzài xǐhuan chī Yuènán miàn le."
+   ],
+   [
+    "Câu phủ định",
+    "1. 我媽媽不喝咖啡了。",
+    "2.  他不想買那支手機了。",
+    "3.  我們不要去參觀故宮 了。",
+    "Câu nghi vấn",
+    "1. 你想吃午餐了嗎？",
+    "2.  現在學中文的學生多了嗎？",
+    "3.  你們不去臺東了嗎？"
+   ],
+   [
+    "Câu phủ định",
+    "Câu nghi vấn",
+    "Wǒ māma bù hē kāfēi le.",
+    "Tā bù xiǎng mǎi nà zhī shǒujī le.",
+    "Wǒmen bú yào qù cānguān Gùgōng le.",
+    "Nǐ xiǎng chī wǔcān le ma?",
+    "Xiànzài xué Zhōngwén de xuéshēng duō le ma?",
+    "Nǐmen bú qù Táidōng le ma?"
+   ]
+  ]
+ },
+ "20": {
+  "title": [
+   "臺灣的水果很好吃 ",
+   "【第二十課】",
+   "Bài 20: ",
+   "Hoa quả của Đài Loan rất ngon",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "拍",
+    "p": "pāi",
+    "pos": "動",
+    "m": "Chụp, chụp ảnh"
+   },
+   {
+    "h": "笑",
+    "p": "xiào",
+    "pos": "動",
+    "m": "Cười"
+   },
+   {
+    "h": "開心",
+    "p": "kāixīn",
+    "pos": "形",
+    "m": "Vui, vui vẻ"
+   },
+   {
+    "h": "穿",
+    "p": "chuān",
+    "pos": "動",
+    "m": "Mặc"
+   },
+   {
+    "h": "衣服",
+    "p": "yīfú",
+    "pos": "名",
+    "m": "Quần áo"
+   },
+   {
+    "h": "旅館",
+    "p": "lǚguǎn",
+    "pos": "名",
+    "m": "Khách sạn"
+   },
+   {
+    "h": "太太",
+    "p": "tàitài",
+    "pos": "名",
+    "m": "Bà"
+   },
+   {
+    "h": "男",
+    "p": "nán",
+    "pos": "名",
+    "m": "Nam, con trai"
+   },
+   {
+    "h": "矮",
+    "p": "ǎi",
+    "pos": "形",
+    "m": "Thấp, lùn"
+   },
+   {
+    "h": "高",
+    "p": "gāo",
+    "pos": "形",
+    "m": "Cao"
+   },
+   {
+    "h": "弟弟",
+    "p": "dìdi",
+    "pos": "名",
+    "m": "Em trai"
+   },
+   {
+    "h": "乾淨",
+    "p": "gānjìng",
+    "pos": "形",
+    "m": "Sạch, sạch sẽ"
+   },
+   {
+    "h": "窗戶",
+    "p": "chuānghù",
+    "pos": "名",
+    "m": "Cửa sổ"
+   },
+   {
+    "h": "往",
+    "p": "wǎng",
+    "pos": "介",
+    "m": "Hướng , phía"
+   },
+   {
+    "h": "藍色",
+    "p": "lán sè",
+    "pos": "名",
+    "m": "Màu xanh lam"
+   },
+   {
+    "h": "因為",
+    "p": "yīnwèi",
+    "pos": "聯",
+    "m": "Bởi vì"
+   },
+   {
+    "h": "住",
+    "p": "zhù",
+    "pos": "動",
+    "m": "Ở, sống"
+   },
+   {
+    "h": "上個月",
+    "p": "shàng gè yuè",
+    "pos": "",
+    "m": "Tháng trước"
+   },
+   {
+    "h": "這些",
+    "p": "zhèxiē",
+    "pos": "",
+    "m": "Những cái này"
+   }
+  ],
+  "dial": [
+   [
+    "明華:你跟你女朋友上個月去花蓮玩，好玩嗎？",
+    "田中:很好玩。你看，這些是我拍的照片。",
+    "明華:你們笑得很開心！哪一個是你女朋友？",
+    "田中:穿紅衣服的這個。穿黃衣服的是旅館老闆的太太。",
+    "明華:她們兩個都很漂亮。這兩個男的是誰？",
+    "田中:矮的是旅館的老闆，高的是他弟弟。",
+    "明華:那家旅館怎麼樣？",
+    "田中:很乾淨。從窗戶往外看，是藍色的大海。",
+    "明華:真不錯！那家旅館貴嗎？",
+    "田中:因為現在去玩的人比較少，所以旅館不太貴。",
+    "明華:下次我也想去住。"
+   ],
+   [
+    "Míng Huá: Nǐ gēn nǐ nǚ péngyǒu shàng gè yuè qù huālián wán, hǎowán ma?",
+    "Tiánzhōng: Hěn hǎowán. nǐ kàn, zhèxiē shì wǒ pāi de zhàopiàn.",
+    "Míng Huá: Nǐmen xiào de hěn kāixīn! nǎ yīgè shì nǐ nǚ péngyǒu?",
+    "Tiánzhōng: Chuān hóng yīfú de zhège. chuān huáng yīfú de shì lǚguǎn lǎobǎn    de tàitài.",
+    "Míng Huá: Tāmen liǎng gè dōu hěn piàoliang. zhè liǎng gè nán de shì shéi?",
+    "Tiánzhōng: Ǎi de shì lǚguǎn de lǎobǎn, gāo de shì tā dìdi.",
+    "Míng Huá: Nà jiā lǚguǎn zěnme yàng?",
+    "Tiánzhōng: Hěn gānjìng. cóng chuānghù wǎngwài kàn, shì lán sè de dàhǎi.",
+    "Míng Huá: Zhēn bùcuò! nà jiā lǚguǎn guì ma?",
+    "Tiánzhōng: Yīnwèi xiànzài qù wán de rén bǐjiào shǎo, suǒyǐ lǚguǎn bù tài guì.",
+    "Míng Huá: Xià cì wǒ yě xiǎng qù zhù."
+   ]
+  ],
+  "gram": [
+   [
+    "因為...所以....: Bởi vì ...cho nên...",
+    "1. 因為現在去玩的人比較少，所以旅館不太貴。",
+    "2. 因為火車太慢了，所以我想坐高鐵。",
+    "3. 因為我不會做飯，所以常去餐廳吃飯。",
+    "4. 因為我不知道在哪裡買票，所以想請你幫我買。"
+   ],
+   [
+    "因為...所以....: Bởi vì ...cho nên...",
+    "Yīnwèi xiànzài qù wán de rén bǐjiào shǎo, suǒyǐ lǚguǎn bú tài guì.",
+    "Yīnwèi huǒchē tài màn le, suǒyǐ wǒ xiǎng zuò gāotiě.",
+    "Yīnwèi wǒ bú huì zuòfàn, suǒyǐ cháng qù cāntīng chīfàn.",
+    "Yīnwèi wǒ bù zhīdào zài nǎlǐ mǎi piào, suǒyǐ xiǎng qǐng nǐ bāng wǒ mǎi."
+   ]
+  ]
+ },
+ "21": {
+  "title": [
+   "我要租房子 ",
+   "【第二十一課】",
+   "Bài 21: ",
+   "Tôi muốn thuê nhà",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "租",
+    "p": "zū",
+    "pos": "動",
+    "m": "Thuê"
+   },
+   {
+    "h": "房東",
+    "p": "fángdōng",
+    "pos": "名",
+    "m": "Chủ nhà"
+   },
+   {
+    "h": "客廳",
+    "p": "kètīng",
+    "pos": "动",
+    "m": "Phòng khách"
+   },
+   {
+    "h": "廚房",
+    "p": "chúfáng",
+    "pos": "",
+    "m": "Nhà bếp"
+   },
+   {
+    "h": "左邊",
+    "p": "zuǒbiān",
+    "pos": "名",
+    "m": "Bên trái"
+   },
+   {
+    "h": "右邊",
+    "p": "yòubiān",
+    "pos": "名",
+    "m": "Bên phải"
+   },
+   {
+    "h": "浴室",
+    "p": "yùshì",
+    "pos": "名",
+    "m": "Phòng tắm"
+   },
+   {
+    "h": "超市",
+    "p": "chāoshì",
+    "pos": "名",
+    "m": "Siêu thị"
+   },
+   {
+    "h": "走路",
+    "p": "zǒulù",
+    "pos": "動賓",
+    "m": "Đi bộ"
+   },
+   {
+    "h": "分鐘",
+    "p": "fēnzhōng",
+    "pos": "名",
+    "m": "Phút"
+   },
+   {
+    "h": "就",
+    "p": "jiù",
+    "pos": "代",
+    "m": "Thì , liền"
+   },
+   {
+    "h": "到",
+    "p": "dào",
+    "pos": "動",
+    "m": "Đến"
+   },
+   {
+    "h": "間",
+    "p": "jiān",
+    "pos": "量",
+    "m": "Gian, phòng"
+   },
+   {
+    "h": "空",
+    "p": "kōng",
+    "pos": "形",
+    "m": "Trống, rỗng"
+   },
+   {
+    "h": "房間",
+    "p": "fángjiān",
+    "pos": "名",
+    "m": "Phòng, căn phòng"
+   },
+   {
+    "h": "套房",
+    "p": "tàofáng",
+    "pos": "名",
+    "m": "Căn hộ"
+   },
+   {
+    "h": "回去",
+    "p": "huíqù",
+    "pos": "动",
+    "m": "Về"
+   },
+   {
+    "h": "想",
+    "p": "xiǎng",
+    "pos": "动",
+    "m": "Muốn, nghĩ, nhớ"
+   },
+   {
+    "h": "再",
+    "p": "zài",
+    "pos": "形",
+    "m": "Lại"
+   },
+   {
+    "h": "電話",
+    "p": "diànhuà",
+    "pos": "名",
+    "m": "Điện thoại"
+   },
+   {
+    "h": "給",
+    "p": "gěi",
+    "pos": "介",
+    "m": "Cho, đưa"
+   },
+   {
+    "h": "林",
+    "p": "lín",
+    "pos": "名",
+    "m": "Lâm"
+   },
+   {
+    "h": "打電話",
+    "p": "dǎ diànhuà",
+    "pos": "",
+    "m": "Gọi điện thoại"
+   }
+  ],
+  "dial": [
+   [
+    "如玉：林先生，你好，我是白如玉，來看房子。Rúyù: Lín xiānshēng, nǐ hǎo, wǒ shì Bái Rúyù, lái kàn fángzi.Như Ngọc: Chào anh Lâm, tôi là Bạch Như Ngọc, đến xem nhà.",
+    "房東：白小姐，妳好，請進。Fángdōng: Bái xiǎojiě, nǐ hǎo, qǐng jìn.Chủ nhà: Chào cô Bạch, mời vào.",
+    "如玉：這裡是客廳，廚房在左邊，右邊有浴室。Rúyù: Zhèlǐ shì kètīng, chúfáng zài zuǒbiān, yòubiān yǒu yùshì.Như Ngọc: Đây là phòng khách, bếp ở bên trái, bên phải có phòng tắm.",
+    "房東：房子很不錯。Fángdōng: Fángzi hěn búcuò.Chủ nhà: Căn nhà rất ổn.",
+    "如玉：這裡很方便，附近有超市和捷運站，走路五分鐘就到了。Rúyù: Zhèlǐ hěn fāngbiàn, fùjìn yǒu chāoshì hé jiéyùn zhàn, zǒulù wǔ fēnzhōng jiù dào le.Như Ngọc: Ở đây rất tiện, gần đó có siêu thị và trạm tàu điện ngầm, đi bộ 5 phút là tới.",
+    "房東：現在有人住嗎？Fángdōng: Xiànzài yǒu rén zhù ma?Chủ nhà: Hiện tại có người ở không?",
+    "如玉：有。還有兩間空房間，一間是套房，一間不是。Rúyù: Yǒu. Hái yǒu liǎng jiān kōng fángjiān, yì jiān shì tàofáng, yì jiān bú shì.Như Ngọc: Có. Vẫn còn hai phòng trống, một phòng là phòng khép kín, một phòng thì không.",
+    "房東：我想看套房。房間裡面可以上網嗎？Fángdōng: Wǒ xiǎng kàn tàofáng. Fángjiān lǐmiàn kěyǐ shàngwǎng ma?Chủ nhà: Tôi muốn xem phòng khép kín. Trong phòng có thể dùng internet không?",
+    "如玉：可以。妳覺得這間房間怎麼樣？妳想租嗎？Rúyù: Kěyǐ. Nǐ juéde zhè jiān fángjiān zěnmeyàng? Nǐ xiǎng zū ma?Như Ngọc: Có thể. Anh thấy phòng này thế nào? Muốn thuê không?",
+    "房東：我回去想想，再打電話給你。Fángdōng: Wǒ huíqù xiǎngxiang, zài dǎ diànhuà gěi nǐ.Chủ nhà: Để tôi về suy nghĩ rồi gọi điện lại cho cô nhé."
+   ]
+  ],
+  "gram": [
+   [
+    "來 + động từ + tân ngữ",
+    "Đến làm...............",
+    "我來學中文。Wǒ lái xué Zhōngwén.",
+    "他來打籃球。Tā lái dǎ lánqiú.",
+    "我和朋友來逛夜市。Wǒ hé péngyǒu lái guàng yèshì."
+   ],
+   [
+    "Câu phủ định",
+    "1.  我明天有事不來上課。",
+    "2.  她不跟我來看電影。",
+    "3.  我很忙，不來幫你裝有線電視了。",
+    "Câu nghi vấn",
+    "1.  他不來吃晩飯嗎？",
+    "2.  你們常來游泳嗎？",
+    "3.  你要來參觀故宮博物院嗎？"
+   ],
+   [
+    "Câu phủ định",
+    "Câu nghi vấn",
+    "Wǒ míngtiān yǒu shì bù lái shàngkè.",
+    "Tā bù gēn wǒ lái kàn diànyǐng.",
+    "Wǒ hěn máng, bù lái bāng nǐ zhuāng yǒuxiàn diànshì le.",
+    "Tā bù lái chī wǎnfàn ma?",
+    "Nǐmen cháng lái yóuyǒng ma?",
+    "Nǐ yào lái cānguān Gùgōng Bówùyuàn ma?"
+   ],
+   [
+    "就 biểu thị thời gian, địa điểm",
+    "sớm hơn so với dự kiến",
+    "學校很近。走路十分鐘就到了。Xuéxiào hěn jìn. Zǒulù shí fēnzhōng jiù dào le.",
+    "那個地方不遠。很快就到了。Nà ge dìfāng bù yuǎn. Hěn kuài jiù dào le.",
+    "他等一下就來。Tā děng yíxià jiù lái."
+   ]
+  ]
+ },
+ "22": {
+  "title": [
+   "我要租房子 ",
+   "【第二是二課】",
+   "Bài 22: ",
+   "Tôi muốn thuê nhà",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "喂",
+    "p": "wéi",
+    "pos": "叹",
+    "m": "alo"
+   },
+   {
+    "h": "房租",
+    "p": "fángzū",
+    "pos": "名",
+    "m": "Tiền thuê nhà"
+   },
+   {
+    "h": "已經",
+    "p": "yǐjīng",
+    "pos": "狀",
+    "m": "Đã, đã từng"
+   },
+   {
+    "h": "習慣",
+    "p": "xíguàn",
+    "pos": "",
+    "m": "動 / 名 Quen, thói quen"
+   },
+   {
+    "h": "問題",
+    "p": "wèntí",
+    "pos": "名",
+    "m": "Vấn đề"
+   },
+   {
+    "h": "熱水器",
+    "p": "rèshuǐqì",
+    "pos": "名",
+    "m": "Bình nóng lạnh"
+   },
+   {
+    "h": "好像",
+    "p": "hǎoxiàng",
+    "pos": "狀",
+    "m": "hình như, dường như"
+   },
+   {
+    "h": "等",
+    "p": "děng",
+    "pos": "动",
+    "m": "Đợi, chờ đợi"
+   },
+   {
+    "h": "那",
+    "p": "nà",
+    "pos": "代",
+    "m": "Kia, đó"
+   },
+   {
+    "h": "裝",
+    "p": "zhuāng",
+    "pos": "動",
+    "m": "Đựng"
+   },
+   {
+    "h": "不過",
+    "p": "búguò",
+    "pos": "連",
+    "m": "Có điều, chẳng qua"
+   },
+   {
+    "h": "付",
+    "p": "fù",
+    "pos": "動",
+    "m": "Trả, thanh toán"
+   },
+   {
+    "h": "收到",
+    "p": "shōu dào",
+    "pos": "",
+    "m": "Nhận được"
+   },
+   {
+    "h": "不好意思",
+    "p": "bù hǎoyìsi",
+    "pos": "",
+    "m": "Xin lỗi, thật ngại quá"
+   },
+   {
+    "h": "沒關係",
+    "p": "méiguānxi",
+    "pos": "",
+    "m": "Không có gì"
+   },
+   {
+    "h": "有線電視",
+    "p": "yǒuxiàn diànshì",
+    "pos": "",
+    "m": "Truyền hình cáp"
+   }
+  ],
+  "dial": [
+   [
+    "如玉：喂，房東先生，你好，我是白如玉，你收到我的房租了嗎？Rúyù: Wéi, fángdōng xiānshēng, nǐ hǎo, wǒ shì Bái Rúyù, nǐ shōudào wǒ de fángzū le ma?Như Ngọc: A lô, chào ông chủ nhà, tôi là Bạch Như Ngọc, ông đã nhận được tiền thuê nhà của tôi chưa?",
+    "房東：我已經收到了，謝謝。妳習慣了嗎？Fángdōng: Wǒ yǐjīng shōudào le, xièxie. Nǐ xíguàn le ma?Chủ nhà: Tôi đã nhận được rồi, cảm ơn. Cô quen (với chỗ ở) chưa?",
+    "如玉：習慣了。可是，有一個問題，熱水器的水好像不熱。Rúyù: Xíguàn le. Kěshì, yǒu yí ge wèntí, rèshuǐqì de shuǐ hǎoxiàng bú rè.Như Ngọc: Quen rồi. Nhưng mà, có một vấn đề, nước của máy nước nóng hình như không nóng.",
+    "房東：今天我會去看看。妳什麼時候有空？晚上可以嗎？Fángdōng: Jīntiān wǒ huì qù kànkan. Nǐ shénme shíhòu yǒu kòng? Wǎnshàng kěyǐ ma?Chủ nhà: Hôm nay tôi sẽ đến xem thử. Khi nào cô rảnh? Tối nay được không?",
+    "如玉：不好意思，今天晚上我有事。Rúyù: Bù hǎoyìsi, jīntiān wǎnshàng wǒ yǒu shì.Như Ngọc: Xin lỗi, tối nay tôi có việc rồi.",
+    "房東：沒關係，明天下午呢？Fángdōng: Méi guānxi, míngtiān xiàwǔ ne?Chủ nhà: Không sao, còn chiều mai thì sao?",
+    "如玉：好，我在家等你。Rúyù: Hǎo, wǒ zài jiā děng nǐ.Như Ngọc: Được, tôi sẽ ở nhà chờ anh.",
+    "房東：那我明天下午兩點到。還有問題嗎？Fángdōng: Nà wǒ míngtiān xiàwǔ liǎng diǎn dào. Hái yǒu wèntí ma?Chủ nhà: Vậy thì tôi sẽ đến vào 2 giờ chiều mai. Còn vấn đề gì không?",
+    "如玉：我想買電視。請問可以幫我裝有線電視嗎？Rúyù: Wǒ xiǎng mǎi diànshì. Qǐngwèn kěyǐ bāng wǒ zhuāng yǒuxiàn diànshì ma?Như Ngọc: Tôi muốn mua tivi. Xin hỏi có thể giúp tôi lắp truyền hình cáp không?",
+    "房東：可以，不過妳得自己付錢。Fángdōng: Kěyǐ, búguò nǐ děi zìjǐ fù qián.Chủ nhà: Được, nhưng cô phải tự trả tiền.",
+    "如玉：好的，謝謝你。Rúyù: Hǎo de, xièxie nǐ.Như Ngọc: Vâng, cảm ơn anh."
+   ]
+  ],
+  "gram": [
+   [
+    "有 thể hiện sự tồn tại",
+    "1. 有人住這裡。",
+    "2. 有兩個學生來找你 。",
+    "3. 早上有一個小姐打電話給你。",
+    "4. 昨天有一個先生來裝有線電視。",
+    "5. 有一個人在外面唱歌。"
+   ],
+   [
+    "有 thể hiện sự tồn tại",
+    "Yǒu rén zhù zhèlǐ.",
+    "Yǒu liǎng ge xuéshēng lái zhǎo nǐ.",
+    "Zǎoshang yǒu yí ge xiǎojiě dǎ diànhuà gěi nǐ.",
+    "Zuótiān yǒu yí ge xiānshēng lái zhuāng yǒuxiàn diànshì.",
+    "Yǒu yí ge rén zài wàimiàn chànggē."
+   ],
+   [
+    "Câu phủ định dùng 沒",
+    "1.這間沒有人住。",
+    "2. 沒有人要跟我去逛夜市。",
+    "3. 沒有學生要去故宮。",
+    "Câu nghi vấn",
+    "1.有人在裡面看書嗎？",
+    "2. 有沒有人想去KTV唱歌？",
+    "3. 有沒有人要跟我一起去花蓮玩？",
+    "4.有沒有人不喜歡吃日本麵？"
+   ],
+   [
+    "Câu phủ định dùng 沒",
+    "Câu nghi vấn",
+    "Zhè jiān méiyǒu rén zhù.",
+    "Méiyǒu rén yào gēn wǒ qù guàng yèshì.",
+    "Méiyǒu xuéshēng yào qù Gùgōng.",
+    "Yǒu rén zài lǐmiàn kàn shū ma?",
+    "Yǒu méiyǒu rén xiǎng qù KTV chànggē?",
+    "Yǒu méiyǒu rén yào gēn wǒ yìqǐ qù Huālián wán?",
+    "Yǒu méiyǒu rén bù xǐhuan chī Rìběn miàn?"
+   ],
+   [
+    "有 + số lượng từ + 在",
+    "1. A：地上有一支手機。",
+    "B：是誰的？",
+    "2. A：有一支手機在地上。",
+    "B：地上？為什麼在地上？"
+   ],
+   [
+    "有 + số lượng từ + 在",
+    "A: Dìshàng yǒu yì zhī shǒujī.  B: Shì shéi de?",
+    "A: Yǒu yì zhī shǒujī zài dìshàng.  B: Dìshàng? Wèishéme zài dìshàng?"
+   ],
+   [
+    "會",
+    "(1) biểu thị năng lực",
+    "(2) biểu thị khả năng có được",
+    "1. 他會做飯 。(會1)",
+    "2. 我不會打籃球。(會1)",
+    "3. 我明天會去看看他。(會2)",
+    "4. 他明天不會去上書法課。(會2)"
+   ],
+   [
+    "會",
+    "(1) biểu thị năng lực",
+    "(2) biểu thị khả năng có được",
+    "Tā huì zuòfàn.",
+    "Wǒ bú huì dǎ lánqiú.",
+    "Wǒ míngtiān huì qù kànkan tā.",
+    "Tā míngtiān bú huì qù shàng shūfǎ kè."
+   ],
+   [
+    "Yếu tố thường bị bỏ qua nhất là chủ thể và đối tượng",
+    "1.  chủ đề có thể dự đoán được ngữ cảnh",
+    "a,  請進！",
+    "b,  Nhân viên bán hàng đang hỏi khách",
+    "要買什麼？",
+    "請問 Ø 外帶還是內用？（L4）",
+    "c, A gọi điện cho B",
+    "今天晩上 Ø 要一起吃晩飯嗎？（L3）",
+    "d, Nhân viên bán hàng đang hỏi khách",
+    "Ø  聽說臺灣有很多小吃。（L5）"
+   ],
+   [
+    "Yếu tố thường bị bỏ qua nhất là chủ thể và đối tượng",
+    "1.  chủ đề có thể dự đoán được ngữ cảnh",
+    "a,Qǐng jìn!",
+    "b,  Nhân viên bán hàng đang hỏi khách",
+    "Yào mǎi shénme?        Qǐngwèn, wàidài háishì nèiyòng?（L4）",
+    "c, A gọi điện cho B",
+    "Jīntiān wǎnshàng yào yìqǐ chī wǎnfàn ma？（L3）",
+    "d, Nhân viên bán hàng đang hỏi khách",
+    "Ø  Tīng shuō Táiwān yǒu hěn duō xiǎochī.（L5）"
+   ],
+   [
+    "Yếu tố thường bị bỏ qua nhất là chủ thể và đối tượng",
+    "2.  Chủ đề đã đề cập trước đó:",
+    "a, 我姓王，Ø叫開文。（L1）",
+    "b, 我常打籃球，Ø也常踢足球。（L3）",
+    "3.  Đối tượng đã đề cập trước:",
+    "昨天朋友給我一個芒果，我不想吃Ø。"
+   ],
+   [
+    "Yếu tố thường bị bỏ qua nhất là chủ thể và đối tượng",
+    "2.  Chủ đề đã đề cập trước đó:",
+    "a. Wǒ xìng Wáng, jiào Kāiwén.b. Wǒ cháng dǎ lánqiú, yě cháng tī zúqiú.。（L3）",
+    "Đối tượng đã đề cập trước:",
+    "Zuótiān péngyǒu gěi wǒ yí ge mángguǒ, wǒ bù xiǎng chī."
+   ]
+  ]
+ },
+ "23": {
+  "title": [
+   "你在臺灣學多久的中文 ",
+   "【第二十三課】",
+   "Bài 23: ",
+   "Bạn học Tiếng Trung ở Đài Loan bao lâu?",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "計畫",
+    "p": "jì huà",
+    "pos": "名",
+    "m": "Kế hoạch"
+   },
+   {
+    "h": "年",
+    "p": "nián",
+    "pos": "名",
+    "m": "Năm"
+   },
+   {
+    "h": "久",
+    "p": "jiǔ",
+    "pos": "形",
+    "m": "Lâu"
+   },
+   {
+    "h": "時間",
+    "p": "shíjiān",
+    "pos": "名",
+    "m": "Thời gian"
+   },
+   {
+    "h": "先",
+    "p": "xiān",
+    "pos": "状",
+    "m": "Trước tiên"
+   },
+   {
+    "h": "念",
+    "p": "niàn",
+    "pos": "動",
+    "m": "Đọc, học"
+   },
+   {
+    "h": "大學",
+    "p": "dàxué",
+    "pos": "名",
+    "m": "Đại học"
+   },
+   {
+    "h": "需要",
+    "p": "xūyào",
+    "pos": "名",
+    "m": "Cần thiết, nhu cầu"
+   },
+   {
+    "h": "花",
+    "p": "huā",
+    "pos": "助",
+    "m": "Hoa, tiêu(tiền)"
+   },
+   {
+    "h": "獎學金",
+    "p": "jiǎngxuéjīn",
+    "pos": "動",
+    "m": "Học bổng"
+   },
+   {
+    "h": "成績",
+    "p": "chéngjī",
+    "pos": "形/狀",
+    "m": "Thành tích"
+   },
+   {
+    "h": "學費",
+    "p": "xuéfèi",
+    "pos": "名",
+    "m": "Học phí"
+   },
+   {
+    "h": "公司",
+    "p": "gōngsī",
+    "pos": "名，動",
+    "m": "Công ty"
+   },
+   {
+    "h": "替",
+    "p": "tì",
+    "pos": "連",
+    "m": "Thay, thay thế"
+   },
+   {
+    "h": "希望",
+    "p": "xīwàng",
+    "pos": "名",
+    "m": "Hi vọng"
+   },
+   {
+    "h": "以後",
+    "p": "yǐhòu",
+    "pos": "連",
+    "m": "Sau này"
+   },
+   {
+    "h": "到",
+    "p": "dào",
+    "pos": "名",
+    "m": "Đến"
+   },
+   {
+    "h": "上班",
+    "p": "shàngbān",
+    "pos": "名",
+    "m": "Vào ca"
+   },
+   {
+    "h": "念書",
+    "p": "niànshū",
+    "pos": "名",
+    "m": "đi học"
+   },
+   {
+    "h": "累",
+    "p": "lèi",
+    "pos": "名",
+    "m": "đi học"
+   },
+   {
+    "h": "語言中心",
+    "p": "yǔyán zhōngxīn",
+    "pos": "名",
+    "m": "đi học"
+   },
+   {
+    "h": "加油",
+    "p": "jiāyóu",
+    "pos": "名",
+    "m": "đi học"
+   }
+  ],
+  "dial": [
+   [
+    "田中:安同，你計畫在臺灣學多久的中文？",
+    "安同:五年。",
+    "田中:為什麼要這麼久的時間？",
+    "安同:我先在語言中心念一年，再念四年大學所以需要五年。",
+    "田中:這得花不少錢！",
+    "安同:對，不過我有獎學金。要是成績不好，就沒獎學金了。你呢？",
+    "田中:我的學費是公司替我付的。",
+    "安同:你打算學多久呢？",
+    "田中:大概兩年，是公司決定的。",
+    "安同:希望我以後也可以到這麼好的公司上班。",
+    "田中:我又要上班，又要念書，真的很累。",
+    "安同:我們一起加油吧！"
+   ],
+   [
+    "Tiánzhōng: Ān tóng, nǐ jì huà zài táiwān xué duōjiǔ de zhōngwén?",
+    "Ān tóng:  Wǔ nián.",
+    "Tiánzhōng: Wèishéme yào zhème jiǔ de shíjiān?",
+    "Ān tóng: Wǒ xiān zài yǔyán zhōngxīn niàn yī nián, zài niàn sì nián dàxué suǒyǐ xūyào wǔ nián.",
+    "Tiánzhōng: Zhè dé huā bu shǎo qián!",
+    "Ān tóng: Duì, bùguò wǒ yǒu jiǎngxuéjīn. Yàoshi chéngjī bù hǎo,jiù méi jiǎngxuéjīn le. Nǐ ne?",
+    "Tiánzhōng: Wǒ de xuéfèi shì gōngsī tì wǒ fù de.",
+    "Ān tóng: Nǐ dǎsuàn xué duōjiǔ ne?",
+    "Tiánzhōng: Dàgài liǎng nián, shì gōngsī juédìng de.",
+    "Ān tóng: Xīwàng wǒ yǐhòu yě kěyǐ dào zhème hǎo de gōngsī shàngbān.",
+    "Tiánzhōng: Wǒ yòu yào shàngbān, yòu yào niànshū, zhēn de hěn lèi.",
+    "Ān tóng: Wǒmen yīqǐ jiāyóu ba!"
+   ]
+  ],
+  "gram": [
+   [
+    "先.....再....: Trước tiên.....lại",
+    "Thể hiện chuỗi động tác liên tiếp xảy ra.",
+    "1. 弟弟打算先去旅行再找工作。",
+    "2. 我想先吃晩飯再給媽媽打電話。",
+    "3. 他計畫在臺灣先學語言再念大學。",
+    "Cho biết thứ tự của hai sự kiện trong quá khứ hoặc là tương lai.",
+    "1. 我昨天晩上先寫功課，再看電視。",
+    "2. 我明天先去圖書館看書，再去超市買東西。"
+   ],
+   [
+    "先.....再....: Trước tiên.....lại",
+    "Thể hiện chuỗi động tác liên tiếp xảy ra.",
+    "dì di dǎ suàn xiān qù lǚ xíng zài zhǎo gōng zuò.",
+    "wǒ xiǎng xiān chī wǎn fàn zài gěi mā ma dǎ diàn huà.",
+    "tā jì huà zài Tái wān xiān xué yǔ yán zài niàn dà xué.",
+    "Cho biết thứ tự của hai sự kiện trong quá khứ hoặc là tương lai.",
+    "wǒ zuó tiān wǎn shàng xiān xiě gōng kè, zài kàn diàn shì.",
+    "wǒ míng tiān xiān qù tú shū guǎn kàn shū, zài qù chāo shì mǎi dōng xi."
+   ],
+   [
+    "是.....的: Nhấn mạnh nội dung trong câu trong quá khứ",
+    "Chủ ngữ + 是 + hoạt động nhấn mạnh +的",
+    "1. 他是昨天晩上到臺灣的。",
+    "2. 他是在學校附近吃晩飯的。",
+    "3. 我是坐捷運來學校的。",
+    "Chủ ngữ thường được đưa lên đầu",
+    "1. 學費是公司替我付的。",
+    "2. 這支手機是在夜市買的。"
+   ],
+   [
+    "是.....的: Nhấn mạnh nội dung trong câu trong quá khứ",
+    "Chủ ngữ + 是 + hoạt động nhấn mạnh +的",
+    "tā shì zuó tiān wǎn shàng dào Tái wān de.",
+    "tā shì zài xué xiào fù jìn chī wǎn fàn de.",
+    "wǒ shì zuò jié yùn lái xué xiào de.",
+    "Chủ ngữ thường được đưa lên đầu",
+    "xué fèi shì gōng sī tì wǒ fù de.",
+    "zhè zhī shǒu jī shì zài yè shì mǎi de."
+   ],
+   [
+    "Nội dung cần nhấn mạnh có thể là chủ ngữ, biểu thị thời gian, địa điểm, cách thức, có lúc là động từ nhưng không phải là tân ngữ.",
+    "1. 是我打電話給房東的。( chủ ngữ )",
+    "2. 我是昨天晩上去看電影的。( thời gian )",
+    "3. 他是在那家便利商店買咖啡的。( nơi chốn )",
+    "4. 我是坐公車來上課的。(cách thức)",
+    "* Không nói: 我是這間房間最近租的。"
+   ],
+   [
+    "Nội dung cần nhấn mạnh có thể là chủ ngữ, biểu thị thời gian, địa điểm, cách thức, có lúc là động từ nhưng không phải là tân ngữ.",
+    "shì wǒ dǎ diàn huà gěi fáng dōng de. （chủ ngữ）",
+    "wǒ shì zuó tiān wǎn shàng qù kàn diàn yǐng de. （thời gian）",
+    "tā shì zài nà jiā biàn lì shāng diàn mǎi kā fēi de. （nơi chốn）",
+    "wǒ shì zuò gōng chē lái shàng kè de. （cách thức）",
+    "Bù shuō: wǒ shì zhè jiān fáng jiān zuì jìn zū de."
+   ],
+   [
+    "Câu phủ định",
+    "1. 他不是今天早上去美國的。",
+    "2.  不是我打電話給房東的。",
+    "3.  我不是在圖書館看書的。",
+    "Câu nghi vấn",
+    "1. 你是一個人來的嗎？",
+    "2.  他是坐高鐵去臺南的嗎？",
+    "3.  你的房租是自己付的嗎？"
+   ],
+   [
+    "Câu phủ định",
+    "tā bú shì jīn tiān zǎo shàng qù Měi guó de.",
+    "bú shì wǒ dǎ diàn huà gěi fáng dōng de.",
+    "wǒ bú shì zài tú shū guǎn kàn shū de.",
+    "Câu nghi vấn",
+    "nǐ shì yí gè rén lái de ma?",
+    "tā shì zuò gāo tiě qù Tái nán de ma?",
+    "nǐ de fáng zū shì zì jǐ fù de ma?"
+   ],
+   [
+    "Có lúc 是 có thể lược bỏ trong câu",
+    "我(是)跟朋友一起來的。wǒ (shì) gēn péng yǒu yì qǐ lái de.",
+    "我(是)坐計程車來的。wǒ (shì) zuò jì chéng chē lái de."
+   ],
+   [
+    "Thành phần này dùng  để trả lời cho câu hỏi (ai, khi nào, thế nào, ở đâu)trong quá khứ. Tuy nhiên nó sẽ không hoạt động khi “cái gì” làm tân ngữ",
+    "1. 是誰打電話給你的？ ( ai )",
+    "2. 他是什麼時候來學校的？ ( khi nào )",
+    "3. 你是怎麼去的。( thế nào )",
+    "4. 你是在哪裡吃飯的？(ở đâu)",
+    "* Không nói: 你是什麼東西看的？(tân ngữ)"
+   ],
+   [
+    "Thành phần này dùng  để trả lời cho câu hỏi (ai, khi nào, thế nào, ở đâu)trong quá khứ. Tuy nhiên nó sẽ không hoạt động khi “cái gì” làm tân ngữ",
+    "shì shéi dǎ diàn huà gěi nǐ de? ( ai )",
+    "tā shì shén me shí hòu lái xué xiào de? ( khi nào )",
+    "nǐ shì zěn me qù de? (thế nào )",
+    "nǐ shì zài nǎ lǐ chī fàn de? (ở đâu)",
+    "bù shuō: nǐ shì shén me dōng xī kàn de? (tân ngữ)"
+   ]
+  ]
+ },
+ "24": {
+  "title": [
+   "你在臺灣學多久的中文 ",
+   "【第二十四課】",
+   "Bài 24: ",
+   "Bạn học Tiếng Trung ở Đài Loan bao lâu?",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "工作",
+    "p": "gōngzuò",
+    "pos": "動",
+    "m": "Làm việc"
+   },
+   {
+    "h": "去年",
+    "p": "qùnián",
+    "pos": "名",
+    "m": "Năm ngoái"
+   },
+   {
+    "h": "做",
+    "p": "zuò",
+    "pos": "名",
+    "m": "Làm"
+   },
+   {
+    "h": "生意",
+    "p": "shēngyì",
+    "pos": "動",
+    "m": "Làm ăn, Kinh doanh"
+   },
+   {
+    "h": "以後",
+    "p": "yǐhòu",
+    "pos": "代",
+    "m": "Sau này, sau khi"
+   },
+   {
+    "h": "好",
+    "p": "hǎo",
+    "pos": "狀",
+    "m": "Dễ"
+   },
+   {
+    "h": "找",
+    "p": "zhǎo",
+    "pos": "名",
+    "m": "Tìm, tìm kiếm"
+   },
+   {
+    "h": "工作",
+    "p": "gōngzuò",
+    "pos": "名",
+    "m": "Công việc"
+   },
+   {
+    "h": "這樣",
+    "p": "zhèyàng",
+    "pos": "助",
+    "m": "Như thế này"
+   },
+   {
+    "h": "國家",
+    "p": "guójiā",
+    "pos": "動",
+    "m": "Quốc gia, đất nước"
+   },
+   {
+    "h": "試",
+    "p": "shì",
+    "pos": "形/狀",
+    "m": "thử"
+   },
+   {
+    "h": "難",
+    "p": "nán",
+    "pos": "名",
+    "m": "khó"
+   },
+   {
+    "h": "那麼",
+    "p": "nàme",
+    "pos": "名，動",
+    "m": "Như thế, như vậy"
+   },
+   {
+    "h": "再",
+    "p": "zài",
+    "pos": "連",
+    "m": "Lại"
+   },
+   {
+    "h": "試試看",
+    "p": "shìshi kàn",
+    "pos": "名",
+    "m": "thử xem"
+   }
+  ],
+  "dial": [
+   [
+    "月美:田中，你是什麼時候來臺灣工作的？",
+    "田中:去年，我已經在臺灣工作一年了。",
+    "月美:為什麼你們公司要替你付學費？",
+    "田中:因為我們公司跟臺灣人做生意。老闆希望我們 都會說中文。",
+    "月美:我覺得你們公司真好。",
+    "田中:對了，妳回國以後，打算做什麼？",
+    "月美:我回國以後，也想找個有機會說中文的工作。",
+    "田中：不錯，這樣的工作在你們國家好找嗎？",
+    "田中:不知道好不好找，我試試看。",
+    "月美:要是難找呢？",
+    "田中:那麼我再來臺灣學中文。",
+    "月美:太好了 ！那我們就可以再見面了。"
+   ],
+   [
+    "Yuè měi: Tiánzhōng, nǐ shì shénme shíhòu lái Táiwān gōngzuò de?",
+    "Tiánzhōng: Qùnián, wǒ yǐjīng zài Táiwān gōngzuò yī nián le.",
+    "Yuè měi: Wèishénme nǐmen gōngsī yào tì nǐ fù xuéfèi?",
+    "Tiánzhōng: Yīnwèi wǒmen gōngsī gēn Táiwān rén zuò shēngyì. Lǎobǎn xīwàng wǒmen dūhuì shuō zhōngwén.",
+    "Yuè měi: Wǒ juéde nǐmen gōngsī zhēn hǎo.",
+    "Tiánzhōng: Duì le, nǎi huíguó yǐhòu, dǎsuàn zuò shénme?",
+    "Yuè měi: Wǒ huíguó yǐhòu, yě xiǎng zhǎo gè yǒu jīhuì shuō zhōngwén de gōngzuò.",
+    "Tiánzhōng: Bùcuò, zhèyàng de gōngzuò zài nǐmen guójiā hǎo zhǎo ma?",
+    "Tiánzhōng: Bù zhīdào hǎo bù hǎo zhǎo, wǒ shìshi kàn.",
+    "Yuè měi: Yàoshi nán zhǎo ne?",
+    "Tiánzhōng: Nàme wǒ zài lái Táiwān xué zhōngwén.",
+    "Yuè měi: Tài hǎo le! Nà wǒmen jiù kěyǐ zài jiànmiàn le."
+   ]
+  ],
+  "gram": [
+   [
+    "以後： Sau này, sau khi",
+    "Đứng độc lập, có ý nghĩa một lúc nào đó trong tương lai.",
+    "1. 我們以後都得上班。",
+    "2. 他們以後還要再到臺南去。",
+    "Kết nối hai sự kiện, sau đó theo thứ tự",
+    "1. 回國以後，我要找個有機會說中文的工作。",
+    "2. 來臺灣以後，我每星期上五天的中文課。",
+    "3. 我下課以後，常在圖書館上網。"
+   ],
+   [
+    "以後： Sau này, sau khi",
+    "Đứng độc lập, có ý nghĩa một lúc nào đó trong tương lai.",
+    "wǒ men yǐ hòu dōu děi shàng bān.",
+    "tā men yǐ hòu hái yào zài dào Tái nán qù.",
+    "Kết nối hai sự kiện, sau đó theo thứ tự",
+    "huí guó yǐ hòu, wǒ yào zhǎo gè yǒu jī huì shuō zhōng wén de gōng zuò.",
+    "lái Tái wān yǐ hòu, wǒ měi xīng qī shàng wǔ tiān de zhōng wén kè.",
+    "wǒ xià kè yǐ hòu, cháng zài tú shū guǎn shàng wǎng."
+   ],
+   [
+    "Khi 好/ 難 kết hợp với động từ chỉ tri giác chúng trở thành từ đơn",
+    "好吃",
+    "難吃",
+    "好喝",
+    "難喝",
+    "好看",
+    "難看",
+    "好聽",
+    "難聽"
+   ],
+   [
+    "Khi 好/ 難 kết hợp với động từ chỉ hành động có nghĩa là dễ/ khó.",
+    "好學",
+    "難學",
+    "好寫",
+    "難寫",
+    "好做",
+    "難做",
+    "好找",
+    "難找",
+    "1. 日本菜好吃也好看。",
+    "2. 好工作很難找。",
+    "3. 這個歌好聽也好唱。"
+   ],
+   [
+    "Các từ như 很 có thể sửa cho cả hai dạng câu trên",
+    "我媽媽做的菜很好吃。wǒ mā ma zuò de cài hěn hǎo chī.",
+    "有人覺得中文很難學。yǒu rén jué de zhōng wén hěn nán xué."
+   ],
+   [
+    "Câu phủ định",
+    "Với động từ tri giác:",
+    "1.  便宜的咖啡不好喝。",
+    "2.  學校餐廳的菜不難吃。",
+    "3.  這個歌，唱得太慢不好聽。",
+    "Với động từ chỉ hành động:",
+    "1.  這家店賣的小籠包不好做。",
+    "2.  老師常常說中文不難學。",
+    "3.  學校附近便宜的套房不好找。"
+   ],
+   [
+    "Câu phủ định",
+    "Với động từ tri giác:",
+    "pián yí de kā fēi bù hǎo hē.",
+    "xué xiào cān tīng de cài bù nán chī.",
+    "zhè ge gē, chàng de tài màn bù hǎo tīng.",
+    "Với động từ chỉ hành động:",
+    "zhè jiā diàn mài de xiǎo lóng bāo bù hǎo zuò.",
+    "lǎo shī cháng cháng shuō zhōng wén bù nán xué.",
+    "xué xiào fù jìn pián yí de tào fáng bù hǎo zhǎo."
+   ],
+   [
+    "Câu nghi vấn",
+    "Với động từ tri giác",
+    "1.  旅館老闆買的水果好吃嗎？",
+    "2.  你覺得那個電影好看不好看？",
+    "3.  點烏龍茶的那個先生唱歌唱得好聽嗎？",
+    "Với động từ chỉ hành động",
+    "1.  說中文的工作在你的國家好找嗎？",
+    "2.  又大又貴的房子好不好賣？",
+    "3.  老師今天教的甜點難不難學？"
+   ],
+   [
+    "Câu nghi vấn",
+    "Với động từ tri giác",
+    "lǚ guǎn lǎo bǎn mǎi de shuǐ guǒ hǎo chī ma?",
+    "nǐ jué de nà ge diàn yǐng hǎo kàn bù hǎo kàn?",
+    "diǎn wū lóng chá de nà ge xiān shēng chàng gē chàng de hǎo tīng ma?",
+    "Với động từ chỉ hành động",
+    "shuō zhōng wén de gōng zuò zài nǐ de guó jiā hǎo zhǎo ma?",
+    "yòu dà yòu guì de fáng zi hǎo bù hǎo mài?",
+    "lǎo shī jīn tiān jiāo de tián diǎn nán bù nán xué?"
+   ],
+   [
+    "Câu phủ định",
+    "1.便宜的咖啡不好喝。",
+    "2. 學校餐廳的菜不難吃。",
+    "3. 這個歌，唱得太慢不好聽。",
+    "Câu nghi vấn",
+    "1.你是一個人來的嗎？",
+    "2. 他是坐高鐵去臺南的嗎？",
+    "3. 你的房租是自己付的嗎？"
+   ],
+   [
+    "Câu phủ định",
+    "pián yí de kā fēi bù hǎo hē.",
+    "xué xiào cān tīng de cài bù nán chī.",
+    "zhè ge gē, chàng de tài màn bù hǎo tīng.",
+    "Câu nghi vấn",
+    "nǐ shì yí gè rén lái de ma?",
+    "tā shì zuò gāo tiě qù Tái nán de ma?",
+    "nǐ de fáng zū shì zì jǐ fù de ma?"
+   ]
+  ]
+ },
+ "25": {
+  "title": [
+   "生日快樂 ",
+   "【第二十五課】",
+   "Bài 25: ",
+   "Chúc Mừng Sinh Nhật",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "生日",
+    "p": "shēngrì",
+    "pos": "名",
+    "m": "Sinh nhật"
+   },
+   {
+    "h": "快樂",
+    "p": "kuàilè",
+    "pos": "形",
+    "m": "Vui vẻ"
+   },
+   {
+    "h": "回來",
+    "p": "huílái",
+    "pos": "動",
+    "m": "Quay về, quay lại"
+   },
+   {
+    "h": "啊",
+    "p": "a",
+    "pos": "助",
+    "m": "a"
+   },
+   {
+    "h": "怎麼",
+    "p": "zěnme",
+    "pos": "形",
+    "m": "Làm sao, thế nào"
+   },
+   {
+    "h": "忘（了）",
+    "p": "wàng (le)",
+    "pos": "形",
+    "m": "Quên ( rồi)"
+   },
+   {
+    "h": "記得",
+    "p": "jìdé",
+    "pos": "動",
+    "m": "Nhớ"
+   },
+   {
+    "h": "當然",
+    "p": "dāngrán",
+    "pos": "助",
+    "m": "Đương nhiên"
+   },
+   {
+    "h": "語言",
+    "p": "yǔyán",
+    "pos": "名",
+    "m": "Ngôn ngữ"
+   },
+   {
+    "h": "交換",
+    "p": "jiāohuàn",
+    "pos": "動",
+    "m": "Thay đổi, hoán đổi"
+   },
+   {
+    "h": "那麼",
+    "p": "nàme",
+    "pos": "狀",
+    "m": "Như vậy, như thế"
+   },
+   {
+    "h": "熱心",
+    "p": "rèxīn",
+    "pos": "助/形",
+    "m": "Nhiệt huyết, nhiệt tình"
+   },
+   {
+    "h": "西班牙文",
+    "p": "xībānyá wén",
+    "pos": "名",
+    "m": "Tiếng Tây Ban Nha 14 西班牙 xībānyá 名 Tây Ban Nha"
+   },
+   {
+    "h": "一樣",
+    "p": "yí yàng",
+    "pos": "助/形",
+    "m": "Giống nhau"
+   },
+   {
+    "h": "過",
+    "p": "guò",
+    "pos": "動",
+    "m": "Qua, quá"
+   },
+   {
+    "h": "左右",
+    "p": "zuǒyòu",
+    "pos": "名",
+    "m": "Khoảng"
+   },
+   {
+    "h": "門口",
+    "p": "ménkǒu",
+    "pos": "名",
+    "m": "Cửa, cổng"
+   },
+   {
+    "h": "生日快樂",
+    "p": "shēngrì kuàilè",
+    "pos": "",
+    "m": "Sinh nhật vui vẻ,"
+   },
+   {
+    "h": "我就是",
+    "p": "wǒ jiùshì",
+    "pos": "",
+    "m": "Tôi là"
+   },
+   {
+    "h": "好久不見",
+    "p": "hǎojiǔ bùjiàn",
+    "pos": "",
+    "m": "Lâu ngày không gặp"
+   },
+   {
+    "h": "不必客氣",
+    "p": "bùbì kèqì",
+    "pos": "",
+    "m": "không cần phải khách sáo"
+   },
+   {
+    "h": "太客氣",
+    "p": "tài kèqì",
+    "pos": "",
+    "m": "Khách sáo quá"
+   }
+  ],
+  "dial": [
+   [
+    "怡君:喂，安同嗎？",
+    "安同:是，我就是。怡君，好久不見，聽說妳去花蓮?",
+    "怡君:我沒去花蓮，我剛從臺東回來。",
+    "安同:找我有什麼事？",
+    "怡君:明天是你的生日，對不對？",
+    "安同:啊，我怎麼忘了！最近太忙了，謝謝妳還記得。",
+    "怡君:當然記得！語言交換的時候，你那麼熱心教我西班牙文。",
+    "安同:不必客氣，妳也一樣。",
+    "怡君:明天我想請你吃晚飯，給你過生日。",
+    "安同:妳太客氣了！我們在哪裡見面呢？",
+    "怡君:明天我一下課，就去你們學校找你。",
+    "安同:大概幾點？",
+    "怡君:五點左右。",
+    "安同:好，我會在學校門口等妳。"
+   ],
+   [
+    "Yí jūn: Wèi, ān tóng ma?",
+    "Ān tóng: Shì, wǒ jiùshì. Yí jūn, hǎojiǔ bùjiàn, tīng shuō nǐ qù huālián?",
+    "Yí jūn: Wǒ méi qù huālián, wǒ gāng cóng tái dōng huílái.",
+    "Ān tóng: Zhǎo wǒ yǒu shén me shì?",
+    "Yí jūn: Míngtiān shì nǐ de shēngrì, duì bùduì?",
+    "Ān tóng: A, wǒ zěnme wàng le! Zuìjìn tài mángle, xièxiè nǐ hái jìdé.",
+    "Yí jūn: Dāngrán jìdé! Yǔyán jiāohuàn de shíhòu, nǐ nàme rèxīn jiào wǒ xībānyá wén.",
+    "Ān tóng: Bùbì kèqì, nǐ yě yīyàng.",
+    "Yí jūn: Míngtiān wǒ xiǎng qǐng nǐ chī wǎnfàn, gěi nǐguò shēngrì.",
+    "Ān tóng: Nǐ tài kèqì le! Wǒmen zài nǎlǐ jiànmiàn ne?",
+    "Yí jūn: Míngtiān wǒ yī xiàkè, jiù qù nǐmen xuéxiào zhǎo nǐ.",
+    "Ān tóng: Dàgài jǐ diǎn?",
+    "Yí jūn: Wǔ diǎn zuǒyòu.",
+    "Ān tóng: Hǎo, wǒ huì zài xuéxiào ménkǒu děng nǐ."
+   ]
+  ],
+  "gram": [
+   [
+    "一 .....就: Hễ .....thì.....",
+    "Chỉ ra chuỗi các sự kiện.",
+    "我一下課，就回來。wǒ yí xià kè, jiù huí lái.",
+    "他一回國，就找工作。tā yí huí guó, jiù zhǎo gōng zuò.",
+    "我妹妹一回去，就給媽媽打電話。wǒ mèi mèi yí huí qù, jiù gěi mā ma dǎ diàn huà."
+   ],
+   [
+    "一 .....就: Hễ .....thì.....",
+    "Hai sự kiện có thể là thể khẳng định hoặc thể phủ định.Cả 一 và 就 đều là trạng từ đứng sau chủ ngữ. Lưu ý rằng chủ ngữ lặp lại có thể lược bỏ.",
+    "1. 我一下課，就去吃晩飯。",
+    "2. 他打算等那裡一沒人，就去拍照。",
+    "3. 老闆今天早上一到公司、就不開心。"
+   ],
+   [
+    "一 .....就: Hễ .....thì.....",
+    "Hai sự kiện có thể là thể khẳng định hoặc thể phủ định.Cả 一 và 就 đều là trạng từ đứng sau chủ ngữ. Lưu ý rằng chủ ngữ lặp lại có thể lược bỏ.",
+    "wǒ yí xià kè, jiù qù chī wǎn fàn.",
+    "tā dǎ suàn děng nà lǐ yí méi rén, jiù qù pāi zhào.",
+    "lǎo bǎn jīn tiān zǎo shang yí dào gōng sī, jiù bù kāi xīn."
+   ],
+   [
+    "Câu hỏi",
+    "他一下課，就去學校找你嗎？tā yí xià kè, jiù qù xué xiào zhǎo nǐ ma?",
+    "我們今天是不是比賽一結束，就一起去KTV唱歌？wǒ men jīn tiān shì bú shì bǐ sài yí jié shù, jiù yì qǐ qù KTV chàng gē?"
+   ]
+  ]
+ },
+ "26": {
+  "title": [
+   "生日快樂 ",
+   "【第二十六課】",
+   "Bài 26: ",
+   "Chúc Mừng Sinh Nhật",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "禮物",
+    "p": "lǐwù",
+    "pos": "名",
+    "m": "Quà"
+   },
+   {
+    "h": "今年",
+    "p": "jīnnián",
+    "pos": "名",
+    "m": "Năm nay"
+   },
+   {
+    "h": "訂",
+    "p": "dìng",
+    "pos": "動",
+    "m": "Đặt"
+   },
+   {
+    "h": "了",
+    "p": "le",
+    "pos": "助",
+    "m": "Rồi"
+   },
+   {
+    "h": "豬腳",
+    "p": "zhū jiǎo",
+    "pos": "名",
+    "m": "Chân lợn"
+   },
+   {
+    "h": "麵線",
+    "p": "miàn xiàn",
+    "pos": "名",
+    "m": "Mì sợi"
+   },
+   {
+    "h": "蛋",
+    "p": "dàn",
+    "pos": "名",
+    "m": "Trứng"
+   },
+   {
+    "h": "一點",
+    "p": "yīdiǎn",
+    "pos": "形",
+    "m": "Một chút, ít"
+   },
+   {
+    "h": "傳統",
+    "p": "chuántǒng",
+    "pos": "名",
+    "m": "Truyền thống"
+   },
+   {
+    "h": "年輕",
+    "p": "niánqīng",
+    "pos": "形",
+    "m": "Trẻ"
+   },
+   {
+    "h": "蛋糕",
+    "p": "dàngāo",
+    "pos": "名",
+    "m": "Bánh gato"
+   },
+   {
+    "h": "對",
+    "p": "duì",
+    "pos": "介",
+    "m": "Đúng, đối với"
+   },
+   {
+    "h": "祝",
+    "p": "zhù",
+    "pos": "動",
+    "m": "Chúc"
+   },
+   {
+    "h": "哪裡，哪裡",
+    "p": "nǎlǐ, nǎlǐ",
+    "pos": "",
+    "m": "Đâu có, đâu có"
+   },
+   {
+    "h": "大部分",
+    "p": "dà bùfèn",
+    "pos": "",
+    "m": "Phần lớn"
+   },
+   {
+    "h": "萬事如意",
+    "p": "wànshì rúyì",
+    "pos": "",
+    "m": "Vạn sự như ý"
+   },
+   {
+    "h": "心想事成",
+    "p": "xīn xiǎng shì chéng",
+    "pos": "",
+    "m": "Cầu được ước thấy"
+   }
+  ],
+  "dial": [
+   [
+    "安同:怡君，謝謝妳請我到這麼有名的餐廳吃飯",
+    "怡君:哪裡，哪裡！這是我給你的禮物。",
+    "安同:謝謝！真開心，今年有臺灣朋友給我過生日。",
+    "怡君:你想吃什麼？有沒有不吃的東西？",
+    "安同:我什麼都吃。",
+    "怡君:我已經訂了豬腳麵線和蛋。等一下你多吃一點。",
+    "安同:臺灣人過生日是不是都吃這些東西？",
+    "怡君:對啊！這是傳統，不過，現在大部分年輕人",
+    "過生日不吃這些東西了。",
+    "安同:那麼，你們過生日吃什麼呢？",
+    "怡君:跟你們一樣，吃蛋糕。今天我也訂了一個生日蛋糕。",
+    "安同:妳對我真好。",
+    "怡君:安同，祝你生日快樂、萬事如意、心想事成。",
+    "安同:謝謝！謝謝！"
+   ],
+   [
+    "Ān tóng: Yí jūn, xiè xiè nǐ qǐng wǒ dào zhè me yǒu míng de cān tīng chī fàn",
+    "Yí jūn:     Nǎ lǐ, nǎ lǐ! Zhè shì wǒ gěi nǐ de lǐ wù.",
+    "Ān tóng: Xièxiè! Zhēn kāi xīn, jīn nián yǒu tái wān péng you gěi wǒguò shēngrì.",
+    "Yí jūn:    Nǐ xiǎng chī shén me? Yǒu méi yǒu bù chī de dōng xi?",
+    "Ān tóng: Wǒ shén me dōu chī.",
+    "Yí jūn:    Wǒ yǐ jīng dìng le zhū jiǎo miàn xiàn hé dàn. Děng yīxià nǐ duō chī          yì diǎn.",
+    "Ān tóng: Tái wān rén guò shēng rì shì bù shì dōu chī zhè xiē dōng xī?",
+    "Yí jūn:    Duì a! Zhè shì chuán tǒng, bù guò, xiàn zài dà bù fèn nián qīng rén",
+    "guò shēng rì bù chī zhè xiē dōng xī le.",
+    "Ān tóng: Nà me, nǐ men guò shēng rì chī shén me ne?",
+    "Yí jūn:    Gēn nǐ men yī yàng, chī dàn gāo. Jīn tiān wǒ yě dìng le yī gè shēng rì",
+    "dàn gāo.",
+    "Ān tóng: Nǎi duì wǒ zhēn hǎo.",
+    "Yí jūn:    Ān tóng, zhù nǐ shēng rì kuài lè, wàn shì rú yì, xīn xiǎng shì chéng.",
+    "Ān tóng: Xièxiè! Xièxiè!"
+   ]
+  ],
+  "gram": [
+   [
+    "Động tác đã hoàn thành với 了",
+    "Động từ + 了 biểu thị động tác đã hoàn thành hoặc đã xảy ra.so sánh các câu dưới đây.",
+    "我買了三張車票。          我要買三張車票。",
+    "1. 我剛在便利商店喝了咖啡。",
+    "2. 我昨天吃了很多東西",
+    "3. 今天早上我喝了一杯咖啡。",
+    "4. 他租了一個漂亮的房子。"
+   ],
+   [
+    "Câu phủ định",
+    "1.我今天沒吃午餐。",
+    "2. 我最近很忙，一星期都沒看電視。",
+    "3.昨天跟朋友去過生日，所以我沒寫功課。",
+    "Câu nghi vấn",
+    "1.弟弟吃了午餐沒有？",
+    "2. 下個月的學費，他付了沒有？",
+    "3. 今晚的籃球比賽開始了沒有？"
+   ],
+   [
+    "了 không xuất hiện trong câu phủ định",
+    "* Không nói :  我沒吃了晚飯。",
+    "Mà nói       :  我沒吃晚飯。"
+   ],
+   [
+    "Phủ định 不 và 沒",
+    "Đều là từ dùng để phủ định nhưng có cách sử dụng khác nhau",
+    "Loại động từ",
+    "不",
+    "沒（有）",
+    "Động từ chỉ hành động",
+    "✓",
+    "✓",
+    "Động từ chỉ trạng thái",
+    "✓",
+    "X",
+    "Động từ chỉ quá trình",
+    "X",
+    "✓",
+    "Phủ định"
+   ],
+   [
+    "Thể phủ định của động từ chỉ hành động",
+    "I.  不 Có hai cách",
+    "1. Thói quen",
+    "a. 我們星期六不上課。",
+    "b. 學生常不吃早餐。",
+    "2. Ý định không",
+    "a. 我不去圖書館。",
+    "b. 他不找工作。"
+   ],
+   [
+    "Thể phủ định của động từ chỉ hành động",
+    "II.  沒 phủ định điều không xảy ra trong quá khứ",
+    "a. 昨天我沒打電話給他。",
+    "b. 上個星期我沒跟同學去KTV。",
+    "c. 今天我沒坐捷運來上課。我坐公車。"
+   ],
+   [
+    "Thể phủ định của động từ chỉ trạng thái",
+    "Có thể bị phủ định bởi 不 , cho thấy điều ngược lại",
+    "a. 今天不熱，我想出去逛逛。",
+    "b. 他說中文不難學，可是中國字不好寫。",
+    "c. 我不舒服，今天不想出去。"
+   ],
+   [
+    "Thể phủ định của động từ chỉ quá trình",
+    "Biểu thị không xảy ra",
+    "a. 中文課還沒結束，所以我不能回國。",
+    "b. 我沒忘。你先去學校，我等一下去找你。",
+    "c. 我還沒決定要不要去旅行。"
+   ],
+   [
+    "Từ để hỏi thường gặp trong Tiếng Trung, khi nào chúng làm, chúng thường hay kết hợp với 都, biểu thị thống nhất hoàn toàn khẳng định hoặc hoàn toàn phủ định.",
+    "1.誰都喜歡去旅行。",
+    "2. 哪裡都有好吃的東西。",
+    "3. 他什麼都想買。",
+    "4.弟弟什麼時候都在上網。",
+    "5.他們學校很方便，怎麼去都能到。"
+   ],
+   [
+    "Thể phủ định",
+    "1.誰也不喜歡難看的東西。",
+    "2. 昨天我哪裡都沒去，在家看電視。",
+    "3. 我今天什麼也不想吃。",
+    "4.下個星期，我什麼時候都不在家，我要去旅行。",
+    "5.中國菜很難做，我怎麼做都不好吃。"
+   ],
+   [
+    "Câu hỏi chỉ có thể kết hợp với 嗎",
+    "1.  這家餐廳的東西什麼都好吃嗎？",
+    "2.  你今天什麼時候都在公司嗎？"
+   ],
+   [
+    "Nhiều hoặc ít hơn kế hoạch 多/少 + động từ",
+    "1.  我最近沒錢了，應該少買東西。",
+    "2.  我中文不好，應該多看書，少看電視。",
+    "3.  我們明天應該多穿衣服嗎？",
+    "一點 Một chút ít",
+    "1.  他喜歡臺灣，想多學一點中文。",
+    "2.  昨天我朋友來我家，我多做了一點菜。"
+   ],
+   [
+    "是不是 Xác nhận thông tin đã có từ ngữ cảnh",
+    "1.  你是不是在家等我？",
+    "2.  那家餐廳是不是很有名？",
+    "3.  你是不是剛旅行回來？",
+    "Chủ ngữ + 是不是 + VP",
+    "1.  你銀行有錢嗎？",
+    "2.  你銀行有沒有錢？",
+    "3.  你銀行是不是有錢？",
+    "Yêu cầu xác nhận thông tin"
+   ],
+   [
+    "Trong các câu sau không dùng A不A, có thể dùng 是不是 hoặc 嗎",
+    "1.  你比他高：*你比不比他高？ *你比他高不高？",
+    "Phải nói: 你是不是比他高？",
+    "2.  你最近太忙了 ： *你最近太忙不忙？",
+    "Phải nói: 你是不是最近太忙了 ？"
+   ],
+   [
+    "So sánh với 跟.....一樣",
+    "1.  這支手機跟那支手機一樣。",
+    "2.  我的生日跟她的生日一樣，都是八月十七日。",
+    "3. 他跟我一樣，都常游泳。",
+    "A 跟B一樣(động từ chỉ trạng thái)",
+    "1.  你點的菜跟我點的一樣。",
+    "2.  我跟我妹妹一樣高。",
+    "3. 姐姐租的房子跟我租的一樣貴。",
+    "4. 我跟我朋友一樣喜歡看電視。"
+   ],
+   [
+    "Thể phủ định",
+    "1. 中國茶跟日本茶不一樣。",
+    "2. 我跟妹妹不一樣高。",
+    "3. 他不跟我一樣高，跟小王一樣高。"
+   ],
+   [
+    "Câu hỏi",
+    "1.  小籠包跟包子一樣不一樣？",
+    "2.  小籠包跟包子是不是一樣？",
+    "3.  今年的生意是不是跟去年的一樣好？",
+    "4.  說中文跟寫中文是不是一樣難？"
+   ]
+  ]
+ },
+ "27": {
+  "title": [
+   "天氣這麼冷 ",
+   "【第二十七課】",
+   "Bài 27: ",
+   "Thời tiết lạnh như thế này!",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "天氣",
+    "p": "tiānqì",
+    "pos": "名",
+    "m": "Thời tiết"
+   },
+   {
+    "h": "冷",
+    "p": "lěng",
+    "pos": "形",
+    "m": "Lạnh"
+   },
+   {
+    "h": "風",
+    "p": "fēng",
+    "pos": "名",
+    "m": "Gió"
+   },
+   {
+    "h": "滑雪",
+    "p": "huáxuě",
+    "pos": "",
+    "m": "Trượt tuyết"
+   },
+   {
+    "h": "春天",
+    "p": "chūntiān",
+    "pos": "",
+    "m": "Mùa xuân"
+   },
+   {
+    "h": "想",
+    "p": "xiǎng",
+    "pos": "能源",
+    "m": "Muốn"
+   },
+   {
+    "h": "新年",
+    "p": "xīnnián",
+    "pos": "名",
+    "m": "Năm mới"
+   },
+   {
+    "h": "快",
+    "p": "kuài",
+    "pos": "形",
+    "m": "Nhanh"
+   },
+   {
+    "h": "父母",
+    "p": "fùmǔ",
+    "pos": "名",
+    "m": "Bố mẹ"
+   },
+   {
+    "h": "冬天",
+    "p": "dōngtiān",
+    "pos": "名",
+    "m": "Mùa đông"
+   },
+   {
+    "h": "明年",
+    "p": "míngnián",
+    "pos": "名",
+    "m": "Sang năm"
+   },
+   {
+    "h": "秋天",
+    "p": "qiūtiān",
+    "pos": "名",
+    "m": "Mùa thu"
+   },
+   {
+    "h": "紅葉",
+    "p": "hóngyè",
+    "pos": "名",
+    "m": "Lá đỏ"
+   },
+   {
+    "h": "只",
+    "p": "zhǐ",
+    "pos": "狀",
+    "m": "Chỉ"
+   },
+   {
+    "h": "玉山",
+    "p": "yùshān",
+    "pos": "名",
+    "m": "Ngọc Sơn"
+   },
+   {
+    "h": "紐約",
+    "p": "niǔyuē",
+    "pos": "名",
+    "m": "Newyork"
+   },
+   {
+    "h": "下雪",
+    "p": "xià xuě",
+    "pos": "",
+    "m": "Mưa"
+   },
+   {
+    "h": "十二月底",
+    "p": "shí èr yuè dǐ",
+    "pos": "",
+    "m": "cuối tháng 12"
+   }
+  ],
+  "dial": [
+   [
+    "如玉:外面風那麼大，我覺得今天比昨天冷。臺灣會不會下雪？",
+    "明華:很高的山會下雪。玉山常下雪。美國呢？開始下雪了吧？",
+    "如玉:還沒有。每年差不多十二月開始。下雪的時候，我常去山上滑雪。",
+    "明華:我怕冷。我比較喜歡春天。",
+    "如玉:我春天不錯，天氣很舒服。",
+    "明華:我去年五月在紐約玩了兩個星期。那個時候，天氣很好，風景也很漂亮，我玩得非常開心。",
+    "如玉:我在臺灣住了半年多了。有一點想家。",
+    "明華:新年快到了。想回去看父母嗎？",
+    "如玉:我打算十二月底回去。想跟我去美國玩嗎？",
+    "明華:冬天太冷了。不過，我想明年秋天去看紅葉。對了，妳什麼時候回來？",
+    "如玉:因為我們只放十天的假，所以一月五號回來。"
+   ],
+   [
+    "Rú yù:       Wài miàn fēng nà me dà, wǒ jué dé jīn tiān bǐ zuó tiān lěng.",
+    "Tái wān huì bù huì xià xuě?",
+    "Míng huá: Hěn gāo de shān huì xià xuě. Yù shān cháng xià xuě.",
+    "Měi guó ne? Kāi shǐ xià xuě le ba?",
+    "Rú yù:       Hái méi yǒu. Měi nián chà bù duō shí'èr yuè kāi shǐ.",
+    "Xià xuě de shí hòu, wǒ cháng qù shān shàng huá xuě.",
+    "Míng huá:  Wǒ pà lěng. Wǒ bǐ jiào xǐ huān chūn tiān.",
+    "Rú yù:        Wǒ chūn tiān bù cuò, tiān qì hěn shū fú.",
+    "Míng huá:  Wǒ qù nián wǔ yuè zài niǔ yuē wán le liǎng gè xīng qí. Nà gè shí hòu,",
+    "tiān qì hěn hǎo, fēng jǐng yě hěn piào liang, wǒ wán de fēi cháng kāi xīn.",
+    "Rú yù:       Wǒ zài tái wān zhù le bàn nián duō le. Yǒu yī diǎn xiǎng jiā.",
+    "Míng huá: Xīn nián kuài dào le. Xiǎng huí qù kàn fù mǔ ma?",
+    "Rú yù:       Wǒ dǎ suàn shí'èr yuè dǐ huí qù. Xiǎng gēn wǒ qù měi guó wán ma?",
+    "Míng huá: Dōng tiān tài lěng le. Bù guò, wǒ xiǎng míng nián qiū tiān qù kàn hóng yè.",
+    "Duì le, nǐ shén me shí hòu huí lái?",
+    "Rú yù:       Yīn wèi wǒ men zhǐ fàng shí tiān de jià, suǒyǐ yī yuè wǔ hào huílái."
+   ]
+  ],
+  "gram": [
+   [
+    "Thời gian- thời lượng đứng sau 了",
+    "Cho biết mẫu thời lượng được hoàn thành",
+    "媽媽的朋友在臺北玩了三天。mā ma de péng yǒu zài Tái běi wán le sān tiān.",
+    "老師在美國住了一年。lǎo shī zài Měi guó zhù le yì nián.",
+    "李小姐在語言中心工作了一個月。Lǐ xiǎo jiě zài yǔ yán zhōng xīn gōng zuò le yí gè yuè."
+   ],
+   [
+    "Động từ + thời lượng đứng sau 了",
+    "Nếu động từ có tính chất bắc cầu , sau nó có mangtheo tân ngữ thì phải lặp lại động từ đó",
+    "他租房子租了半年。tā zū fáng zi zū le bàn nián.",
+    "他住臺北住了三年。tā zhù Tái běi zhù le sān nián."
+   ],
+   [
+    "Động từ + thời lượng đứng sau 了",
+    "Nếu tân ngữ nằm ở vị trí khác thì không phải chia động từ",
+    "1. 房子他只租了半年。",
+    "2. 臺北他只住了三年。",
+    "Câu hỏi",
+    "1. 那間房子你租了一年半嗎？",
+    "2. 你是不是在這裡等了一個鐘頭？",
+    "3. 陳老闆去年是不是在紐約住了半年？"
+   ],
+   [
+    "Động từ + thời lượng đứng sau 了",
+    "Nếu tân ngữ nằm ở vị trí khác thì không phải chia động từ",
+    "fáng zi tā zhǐ zū le bàn nián.",
+    "Tái běi tā zhǐ zhù le sān nián.",
+    "Câu hỏi",
+    "nà jiān fáng zi nǐ zū le yì nián bàn ma?",
+    "nǐ shì bú shì zài zhè lǐ děng le yí gè zhōng tóu?",
+    "Chén lǎo bǎn qù nián shì bú shì zài Niǔ yuē zhù le bàn nián?"
+   ],
+   [
+    "Hai chữ 了kết hợp với thời lượng biểu thị đông tác hoàn thành tới thời điểm nóivà nó có thể tiếp tục hoặc dừng lại.",
+    "Cho biết mẫu thời lượng được hoàn thành",
+    "1. 她已經在臺灣玩了一年了。",
+    "2. 陳小姐在美國住了五年了。",
+    "3. 我工作了兩個月了。",
+    "4. 這間房子，他已經租了半年了。",
+    "5. 他們學中文學了三個星期了。"
+   ],
+   [
+    "Hai chữ 了kết hợp với thời lượng biểu thị đông tác hoàn thành tới thời điểm nóivà nó có thể tiếp tục hoặc dừng lại.",
+    "Cho biết mẫu thời lượng được hoàn thành",
+    "Tā yǐjīng zài Táiwān wán le yī nián le.",
+    "Chén xiǎojiě zài Měiguó zhù le wǔ nián le.",
+    "Wǒ gōngzuò le liǎng gè yuè le.",
+    "Zhè jiān fángzi, tā yǐjīng zū le bàn nián le.",
+    "Tāmen xué Zhōngwén xué le sān gè xīngqī le."
+   ]
+  ]
+ },
+ "28": {
+  "title": [
+   "天氣這麼冷",
+   "【第二十三課】",
+   "Bài 28: ",
+   "Thời tiết lạnh như thế này!",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "雨",
+    "p": "yǔ",
+    "pos": "名",
+    "m": "Mưa"
+   },
+   {
+    "h": "傘",
+    "p": "sǎn",
+    "pos": "名",
+    "m": "Ô, dù"
+   },
+   {
+    "h": "颱風",
+    "p": "táifēng",
+    "pos": "名",
+    "m": "Bão"
+   },
+   {
+    "h": "要",
+    "p": "yào",
+    "pos": "能源",
+    "m": "Cần, muốn, phải"
+   },
+   {
+    "h": "夏天",
+    "p": "xiàtiān",
+    "pos": "名",
+    "m": "Mùa hè"
+   },
+   {
+    "h": "濕",
+    "p": "shī",
+    "pos": "形",
+    "m": "Ẩm ướt"
+   },
+   {
+    "h": "討厭",
+    "p": "tǎoyàn",
+    "pos": "形",
+    "m": "Ghét"
+   },
+   {
+    "h": "新聞",
+    "p": "xīnwén",
+    "pos": "名",
+    "m": "Tin tức, Thời sự"
+   },
+   {
+    "h": "更",
+    "p": "gèng",
+    "pos": "形",
+    "m": "Càng"
+   },
+   {
+    "h": "大家",
+    "p": "dàjiā",
+    "pos": "名",
+    "m": "Mọi người"
+   },
+   {
+    "h": "小心",
+    "p": "xiǎoxīn",
+    "pos": "形",
+    "m": "Cẩn thận"
+   },
+   {
+    "h": "可怕",
+    "p": "kěpà",
+    "pos": "形",
+    "m": "Đáng sợ"
+   },
+   {
+    "h": "停",
+    "p": "tíng",
+    "pos": "動",
+    "m": "Dừng"
+   },
+   {
+    "h": "下雨",
+    "p": "xià yǔ",
+    "pos": "",
+    "m": "Mưa"
+   },
+   {
+    "h": "這次",
+    "p": "zhè cì",
+    "pos": "",
+    "m": "Lần này 16 上次 shàng cì Lần trước"
+   },
+   {
+    "h": "慢走",
+    "p": "màn zǒu",
+    "pos": "",
+    "m": "Đi từ từ, đi thong thả"
+   }
+  ],
+  "dial": [
+   [
+    "明華:如玉,雨下得這麼大，妳怎麼沒帶傘呢？",
+    "如玉:我昨天帶了，可是今天忘了帶。",
+    "月美:颱風快要來了。",
+    "田中:我已經聽說了。",
+    "月美:這裡每年夏天都有颱風。颱風來的時候，風和雨都很大，做什麼都很不方便。",
+    "田中:是啊！哪裡都濕濕的。真討厭。",
+    "月美:電視新聞說，這次的颱風會比上次的更大，請大家多小心。",
+    "田中:希望這次的沒有上次的那麼可怕。",
+    "月美:如玉，妳看！雨停了",
+    "田中:太好了！謝謝你的傘，再見。",
+    "月美:不客氣。小心慢走。"
+   ],
+   [
+    "Míng huá:    Rú yù, yǔ xià dé zhè me dà, nǐ zěn me mò dài sǎn ne?",
+    "Rú yù:          Wǒ zuó tiān dài le, kě shì jīn tiān wàng le dài.",
+    "Míng huá:     Tái fēng kuài yào lái le.",
+    "Rú yù:          Wǒ yǐ jīng tīng shuō le.",
+    "Míng huá:     Zhè lǐ měi nián xià tiān dū yǒu tái fēng. Tái fēng lái de shí hòu,",
+    "fēng hé yǔ dōu hěn dà, zuò shén me dōu hěn bù fāng biàn.",
+    "Rú yù:          Shì a! Nǎ lǐ dōu shī shī de. Zhēn tǎoyàn.",
+    "Míng huá:     Diàn shì xīn wén shuō, zhè cì de tái fēng huì bǐ shàng cì",
+    "de gèng dà,qǐng dà jiā duō xiǎo xīn.",
+    "Rú yù:          Xī wàng zhè cì de méi yǒu shàng cì dì nà me kě pà.",
+    "Míng huá:    Rú yù, nǐ kàn! Yǔ tíng le",
+    "Rú yù:          Tài hǎo le! Xiè xiè nǐ de sǎn, zài jiàn.",
+    "Míng huá:    Bù kè qì. Xiǎo xīn màn zǒu."
+   ]
+  ],
+  "gram": [
+   [
+    "快…了: Sắp....",
+    "快下雨了。",
+    "Kuài xià yǔ le.",
+    "2. 電影要結束了。",
+    "Diànyǐng yào jié shù le.",
+    "3. 爸爸快要到家了。Bàba kuài yào dào jiā le."
+   ],
+   [
+    "Câu hỏi",
+    "1. 你媽媽的生日快到了嗎？",
+    "2. 比賽要開始了嗎？",
+    "3. 哥哥的女朋友快要回法國了嗎？",
+    "Ở Đài Loan âm tiết 快要 được sử dụng ưu tiên hơn so với快...了, 要...了"
+   ],
+   [
+    "Câu hỏi",
+    "Nǐ māma de shēngrì kuài dào le ma?",
+    "Bǐsài yào kāishǐ le ma?",
+    "Gēge de nǚpéngyǒu kuài yào huí Fǎguó le ma?",
+    "Ở Đài Loan âm tiết 快要 được sử dụng ưu tiên hơn so với快...了, 要...了"
+   ],
+   [
+    "更: Càng....",
+    "1. 他很局，他哥哥比他更高。",
+    "2. 今年比去年更冷。",
+    "3. 我覺得芒果比西瓜更好吃。",
+    "Câu hỏi",
+    "1. 這次的颱風是不是比上次的更大？",
+    "2. 在學校上網是不是比在家裡更快？"
+   ],
+   [
+    "更: Càng....",
+    "Tā hěn gāo, tā gēge bǐ tā gèng gāo.",
+    "Jīnnián bǐ qùnián gèng lěng.",
+    "Wǒ juéde mángguǒ bǐ xīguā gèng hǎochī.",
+    "Câu hỏi",
+    "Zhè cì de táifēng shì bù shì bǐ shàng cì de gèng dà?",
+    "Zài xuéxiào shàngwǎng shì bù shì bǐ zài jiālǐ gèng kuài?"
+   ],
+   [
+    "So sánh thấp hơn với 沒有",
+    "1. 哥哥沒有爸爸那麼高。",
+    "2. 火車沒有高鐵那麼快。",
+    "3. 我的中文沒有老師的那麼好。",
+    "4. 臭豆腐沒有牛肉麵這麼好吃。",
+    "5. 甜點沒有小籠包那麼好做。",
+    "6. 這次的颱風沒有上次的那麼可怕。"
+   ],
+   [
+    "So sánh thấp hơn với 沒有",
+    "Gēge méiyǒu bàba nàme gāo.",
+    "Huǒchē méiyǒu gāotiě nàme kuài.",
+    "Wǒ de zhōngwén méiyǒu lǎoshī de nàme hǎo.",
+    "Chòu dòufu méiyǒu niúròu miàn zhème hǎochī.",
+    "Tiándiǎn méiyǒu xiǎolóngbāo nàme hǎo zuò.",
+    "Zhè cì de táifēng méiyǒu shàng cì de nàme kěpà."
+   ],
+   [
+    "Câu hỏi",
+    "1. 妹妹有沒有姐姐那麼漂亮？",
+    "2. 花蓮的房租有沒有臺北的那麼貴？",
+    "3. 日本的工作有沒有美國的那麼難找？",
+    "4. 夏天的天氣有沒有春天的舒服？"
+   ],
+   [
+    "Câu hỏi",
+    "Mèimei yǒu méiyǒu jiějie nàme piàoliang?",
+    "Huālián de fángzū yǒu méiyǒu Táiběi de nàme guì?",
+    "Rìběn de gōngzuò yǒu méiyǒu Měiguó de nàme nán zhǎo?",
+    "Xiàtiān de tiānqì yǒu méiyǒu chūntiān de shūfu?"
+   ],
+   [
+    "Biểu thị mức độ không giống nhau",
+    "今天跟昨天一樣熱。Jīntiān gēn zuótiān yīyàng rè.",
+    "今天沒有昨天那麼熱。Jīntiān méiyǒu zuótiān nàme rè.",
+    "今天比昨天熱。Jīntiān bǐ zuótiān rè."
+   ]
+  ]
+ },
+ "29": {
+  "title": [
+   "我很不舒服 ",
+   "【第二十九課】",
+   "Bài 29: ",
+   "Tôi rất không khỏe",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "醫生",
+    "p": "yīshēng",
+    "pos": "名",
+    "m": "Bác sĩ"
+   },
+   {
+    "h": "流",
+    "p": "liú",
+    "pos": "動",
+    "m": "Chảy"
+   },
+   {
+    "h": "一直",
+    "p": "yīzhí",
+    "pos": "形",
+    "m": "Luôn, mãi"
+   },
+   {
+    "h": "鼻水",
+    "p": "bíshuǐ",
+    "pos": "名",
+    "m": "Nước mũi"
+   },
+   {
+    "h": "頭",
+    "p": "tóu",
+    "pos": "名",
+    "m": "Đầu"
+   },
+   {
+    "h": "痛",
+    "p": "tòng",
+    "pos": "形",
+    "m": "Đau"
+   },
+   {
+    "h": "胃口",
+    "p": "wèikǒu",
+    "pos": "名",
+    "m": "Mùi vị"
+   },
+   {
+    "h": "差",
+    "p": "chà",
+    "pos": "形",
+    "m": "Kém"
+   },
+   {
+    "h": "喉嚨",
+    "p": "hóulóng",
+    "pos": "名",
+    "m": "Họng"
+   },
+   {
+    "h": "發炎",
+    "p": "fā yán",
+    "pos": "動",
+    "m": "Viêm"
+   },
+   {
+    "h": "生病",
+    "p": "shēng bìng",
+    "pos": "動",
+    "m": "Ốm, bị bệnh"
+   },
+   {
+    "h": "發燒",
+    "p": "fā shāo",
+    "pos": "動",
+    "m": "Sốt"
+   },
+   {
+    "h": "感冒",
+    "p": "gǎn mào",
+    "pos": "名",
+    "m": "Cảm cúm"
+   },
+   {
+    "h": "藥",
+    "p": "yào",
+    "pos": "名",
+    "m": "Thuốc"
+   },
+   {
+    "h": "藥局",
+    "p": "yào jú",
+    "pos": "名",
+    "m": "Hiệu thuốc"
+   },
+   {
+    "h": "拿",
+    "p": "ná",
+    "pos": "動",
+    "m": "Cầm, nắm"
+   },
+   {
+    "h": "把",
+    "p": "bǎ",
+    "pos": "量",
+    "m": "Mang, đem"
+   },
+   {
+    "h": "水",
+    "p": "shuǐ",
+    "pos": "名",
+    "m": "Nước"
+   },
+   {
+    "h": "休息",
+    "p": "xiū xí",
+    "pos": "動",
+    "m": "Nghỉ, nghỉ ngơi"
+   },
+   {
+    "h": "睡覺",
+    "p": "shuì jiào",
+    "pos": "動",
+    "m": "Ngủ"
+   }
+  ],
+  "dial": [
+   [
+    "醫生:白小姐，妳哪裡不舒服？",
+    "如王:我一直流鼻水，頭很痛，胃口很差。",
+    "什麼東西都不想吃。",
+    "醫生:大概多久了？",
+    "如王:已經四、五天了。",
+    "醫生:我看看妳的喉嚨。喉嚨有一點發炎。",
+    "如王:請問我生的是什麼病？",
+    "醫生:妳有一點發燒，是感冒，不過沒有什麼關係。",
+    "如王:請問我得吃藥嗎？",
+    "醫生:要，妳到藥局去拿藥。",
+    "如王:好的。請問我的病什麼時候會好？",
+    "醫生:回去把藥吃了，多喝水，多休息，早一點 睡覺，很快就會好。"
+   ],
+   [
+    "Yīshēng:  Bái xiǎo jiě, nǐ nǎ lǐ bú shū fú?",
+    "Rú wáng: Wǒ yī zhí liú bí shuǐ, tóu hěn tòng, wèi kǒu hěn chà.",
+    "Shén me dōng xī dū bù xiǎng chī.",
+    "Yīshēng: Dà gài duō jiǔ le?",
+    "Rú wáng: Yǐ jīng sì, wǔ tiān le.",
+    "Yīshēng: Wǒ kàn kàn nǐ de hóu lóng. Hóu lóng yǒu yī diǎn fā yán.",
+    "Rú wáng: Qǐng wèn wǒ shēng de shì shén me bìng?",
+    "Yīshēng: Nǐ yǒu yī diǎn fā shāo, shì gǎn mào, bù guò méi yǒu shén me guānxì",
+    "Rú wáng: Qǐng wèn wǒ děi chī yào ma?",
+    "Yīshēng: Yào, nǐ dào yào jú qù ná yào.",
+    "Rú wáng: Hǎo de. Qǐng wèn wǒ de bìng shén me shí hou huì hǎo?",
+    "Yīshēng: Huí qù bǎ yào chī le, duō hē shuǐ, duō xiū xí,zǎo yī diǎn shuì jiào, hěn kuài jiù huì hǎo."
+   ]
+  ],
+  "gram": [
+   [
+    "Lập trường không cam kết từ câu hỏi",
+    "Khi các câu hỏi (什麼, 多少, 幾, 哪裡, 什麼地方, 在什麼時候 biểu thị thái độ không cam tâm của người nói đang lảng tránh câu trả lời",
+    "1. 我沒有多少錢。",
+    "2. 你的感冒沒有什麼關係。",
+    "3. 他不打算買什麼。",
+    "Wǒ méiyǒu duōshǎo qián.",
+    "Nǐ de gǎnmào méiyǒu shénme guānxi.",
+    "Tā bù dǎsuàn mǎi shénme.",
+    "4. 她沒有幾個朋友。",
+    "5. 我沒去哪裡",
+    "6. 我昨天沒跟誰去看電影",
+    "Tā méiyǒu jǐ ge péngyǒu.",
+    "Wǒ méi qù nǎlǐ.",
+    "Wǒ zuótiān méi gēn shuí qù kàn diànyǐng",
+    "。"
+   ],
+   [
+    "Câu chữ 把 , 把  + tân ngữ + động từ + 了",
+    "1. 我把牛肉麵吃了。",
+    "2. 他把我的湯喝了。",
+    "3. 房東把房子賣了。",
+    "Wǒ bǎ niúròumiàn chī le.",
+    "Tā bǎ wǒ de tāng hē le.",
+    "Fángdōng bǎ fángzi mài le."
+   ],
+   [
+    "Câu phủ định",
+    "1.我沒把豬腳麵線吃了。",
+    "2. 別把我的藥吃了。",
+    "3. 他沒把書賣了。",
+    "Wǒ méi bǎ zhūjiǎo miànxiàn chī le.",
+    "Bié bǎ wǒ de yào chī le.",
+    "Tā méi bǎ shū mài le.",
+    "Câu nghi vấn",
+    "1.你把功課寫了沒有？",
+    "2. 你是不是把機車賣了？",
+    "3. 你是不是把他的早飯吃了",
+    "Nǐ bǎ gōngkè xiě le méiyǒu?",
+    "Nǐ shì bu shì bǎ jīchē mài le?",
+    "Nǐ shì bu shì bǎ tā de zǎofàn chī le?"
+   ],
+   [
+    "Đối tượng của 把 phải là đối tượng được xác định",
+    "1. 我想把手機賣了。",
+    "2. 我想把那支手機賣了。",
+    "không nói: 我想把一支手機賣了。",
+    "Wǒ xiǎng bǎ shǒujī mài le.",
+    "Wǒ xiǎng bǎ nà zhī shǒujī mài le."
+   ],
+   [
+    "Động từ phải hướng ra ngoài có tính chất chuyển tiếp:",
+    "賣, 吃,喝,寫 nhưng không phải là những động từ hướng nội như là: 買, 學,",
+    "* không nói:*我把中文學了"
+   ],
+   [
+    "Câu phủ định",
+    "1.我沒把豬腳麵線吃了。",
+    "2.  別把我的藥吃了。",
+    "3. 他沒把書賣了。",
+    "Wǒ méi bǎ zhūjiǎo miànxiàn chī le.",
+    "Bié bǎ wǒ de yào chī le.",
+    "Tā méi bǎ shū mài le.",
+    "Câu nghi vấn",
+    "1. 你把功課寫了沒有？",
+    "2.  你是不是把機車賣了？",
+    "你是不是把他的早飯吃了",
+    "Nǐ bǎ gōngkè xiě le méiyǒu?",
+    "Nǐ shì bu shì bǎ jīchē mài le?",
+    "Nǐ shì bu shì bǎ tā de zǎofàn chī le?"
+   ]
+  ]
+ },
+ "30": {
+  "title": [
+   "我很不舒服 ",
+   "【第三十課】",
+   "Bài 30: ",
+   "Tôi rất không khỏe",
+   ""
+  ],
+  "vocab": [
+   {
+    "h": "臉色",
+    "p": "liǎnsè",
+    "pos": "名",
+    "m": "Sắc mặt"
+   },
+   {
+    "h": "難看",
+    "p": "nánkàn",
+    "pos": "名",
+    "m": "Khó coi"
+   },
+   {
+    "h": "肚子",
+    "p": "dùzi",
+    "pos": "名",
+    "m": "bụng"
+   },
+   {
+    "h": "吐",
+    "p": "tǔ",
+    "pos": "動",
+    "m": "nôn mửa"
+   },
+   {
+    "h": "幾",
+    "p": "jǐ",
+    "pos": "代",
+    "m": "mấy"
+   },
+   {
+    "h": "次",
+    "p": "cì",
+    "pos": "量",
+    "m": "lần"
+   },
+   {
+    "h": "陪",
+    "p": "péi",
+    "pos": "動",
+    "m": "cùng"
+   },
+   {
+    "h": "看病",
+    "p": "kànbìng",
+    "pos": "動賓",
+    "m": "khám bệnh"
+   },
+   {
+    "h": "健康",
+    "p": "jiànkāng",
+    "pos": "名",
+    "m": "khoẻ mạnh"
+   },
+   {
+    "h": "保險",
+    "p": "bǎoxiǎn",
+    "pos": "名",
+    "m": "bảo hiểm"
+   },
+   {
+    "h": "跟",
+    "p": "gēn",
+    "pos": "介",
+    "m": "Cùng, với"
+   },
+   {
+    "h": "油",
+    "p": "yóu",
+    "pos": "名",
+    "m": "Dầu mỡ"
+   },
+   {
+    "h": "冰",
+    "p": "bīng",
+    "pos": "名",
+    "m": "Lạnh"
+   },
+   {
+    "h": "別",
+    "p": "bié",
+    "pos": "形",
+    "m": "đừng"
+   },
+   {
+    "h": "關心",
+    "p": "guānxīn",
+    "pos": "動",
+    "m": "quan tâm"
+   },
+   {
+    "h": "包",
+    "p": "bāo",
+    "pos": "量",
+    "m": "bao"
+   },
+   {
+    "h": "睡",
+    "p": "shuì",
+    "pos": "動",
+    "m": "ngủ"
+   },
+   {
+    "h": "小時",
+    "p": "xiǎoshí",
+    "pos": "名",
+    "m": "Tiếng đồng hồ"
+   },
+   {
+    "h": "怎麼了",
+    "p": "zěn me le",
+    "pos": "",
+    "m": "Làm sao thế"
+   },
+   {
+    "h": "不用了",
+    "p": "bùyòngle",
+    "pos": "",
+    "m": "Không cần nữa"
+   },
+   {
+    "h": "健康中心",
+    "p": "jiànkāng zhōngxīn",
+    "pos": "",
+    "m": "Trung tâm chăm sóc sức khỏe"
+   },
+   {
+    "h": "回家",
+    "p": "huí jiā",
+    "pos": "",
+    "m": "Về nhà"
+   },
+   {
+    "h": "最好",
+    "p": "zuì hǎo",
+    "pos": "",
+    "m": "Tốt nhất"
+   }
+  ],
+  "dial": [
+   [
+    "如王:你怎麼了？臉色這麼難看。",
+    "安同:昨天晚上肚子很不舒服，吃了東西就吐，還吐了好幾次。",
+    "如王:你這麼不舒服，我陪你去看病，好不好？",
+    "安同:不用了。我在臺灣沒有健康保險。",
+    "如王:那麼，我陪你去學校的健康中心。那裡的醫生很好，對學生也很客氣。",
+    "安同:謝謝妳。我想去藥局買藥就好了。",
+    "如王:你真的不去看病嗎？",
+    "安同:我想回家休息。請妳跟老師說,我生病了, 不能上課。",
+    "如王:好。你自己要多小心。油的、冰的東西最好都別吃。",
+    "安同:謝謝妳的關心。",
+    "如王:我來看你了。現在覺得怎麼樣？好一點了嗎？",
+    "安同:謝謝妳，好多了。我吃了一包藥以後，睡得比昨天好。",
+    "如王:不錯。你睡了幾個小時的覺以後,現在臉色比早上好得多了。"
+   ],
+   [
+    "Rú wáng: Nǐ zěn me le? Liǎn sè zhè me nán kàn.",
+    "Ān tóng: Zuó tiān wǎn shàng dù zi hěn bù shū fú, chī le dōng xī jiù tǔ, hái tǔle hǎo jǐ cì.",
+    "Rú wáng: Nǐ zhè me bù shū fú, wǒ péi nǐ qù kànbìng, hǎobù hǎo?",
+    "Ān tóng: Bù yòn gle. Wǒ zài tái wān méi yǒu jiàn kāng bǎo xiǎn.",
+    "Rú wáng: Nà me, wǒ péi nǐ qù xué xiào de jiàn kāng zhōngxīn. Nà lǐ de yī shēng hěn hǎo, duì xué shēng yě hěn kè qì.",
+    "Ān tóng: Xiè xiè nǐ. Wǒ xiǎng qù yào jú mǎi yào jiù hǎo le.",
+    "Rú wáng: Nǐ zhēn de bù qù kàn bìng ma?",
+    "Ān tóng: Wǒ xiǎng huí jiā xiū xí. Qǐng nǐ gēn lǎo shī shuō, wǒ shēng bìng le, bù néng shàng kè.",
+    "Rú wáng: Hǎo. Nǐ zì jǐ yào duō xiǎo xīn. Yóu de, bīng de dōngxī zuì hǎo dōu bié chī.",
+    "Ān tóng: Xiè xiè nǐ de guān xīn.",
+    "Rú wáng: Wǒ lái kàn nǐ le. Xiàn zài jué de zěn me yàng? Hǎo yī diǎn le ma?",
+    "Ān tóng: Xiè xiè nǐ, hǎo duō le. Wǒ chī le yī bāo yào yǐ hòu, shuì dé bǐ zuó tiān hǎo.",
+    "Rú wáng: Bù cuò. Nǐ shuì le jǐ gè xiǎo shí de jué yǐ hòu, xiàn zài liǎn sè bǐ zǎo shang hǎo de duō le."
+   ]
+  ],
+  "gram": [
+   [
+    "Độngtừ + 了…就… biểu thị sự kiện thứ 2 xảy ra ngay sau khi sự kiện thứ nhất hoàn thành",
+    "我放了假就去旅行。",
+    "Wǒ fàng le jià jiù qù lǚxíng.",
+    "2. 他吃了藥就睡覺。",
+    "Tā chī le yào jiù shuìjiào.",
+    "3. 爸爸回了家就喝了兩杯烏龍茶。",
+    "Bàba huí le jiā jiù hē le liǎng bēi wūlóngchá."
+   ],
+   [
+    "Độngtừ + 了…就… hai sự kiện có thể tương đương hoặc phủ định",
+    "1. 他到了臺北，就去臺北101看看。",
+    "Tā dào le Táiběi, jiù qù Táiběi yī líng yī kànkan.",
+    "2. 妹妹喝了一碗熱湯，就不覺得冷了。",
+    "Mèimei hē le yì wǎn rè tāng, jiù bù juéde lěng le.",
+    "3. 姐姐吃了臭豆腐，肚子就不舒服。",
+    "Jiějie chī le chòu dòufu, dùzi jiù bù shūfu."
+   ],
+   [
+    "Câu nghi vấn",
+    "1. 他們見了面，就去喝咖啡嗎？",
+    "Tāmen jiàn le miàn, jiù qù hē kāfēi ma?",
+    "你弟弟是不是下了課，就去KTV唱歌？",
+    "Nǐ dìdi shì bu shì xià le kè, jiù qù KTV chànggē?",
+    "3.  他是不是去紐約玩了兩個星期，就不想回來了 ？",
+    "Tā shì bu shì qù Niǔyuē wán le liǎng ge xīngqī, jiù bù xiǎng huílái le?"
+   ],
+   [
+    "“以後” có thể kết hợp với V 了 …就…",
+    "nhưng không thể kết hợp được với 就",
+    "他吃了藥以後，就去睡覺。",
+    "Tā chī le yào yǐhòu, jiù qù shuìjiào.",
+    "*không thể nói:",
+    "他一吃了藥以後，就去睡覺。",
+    "Tā yì chī le yào yǐhòu, jiù qù shuìjiào."
+   ],
+   [
+    "一點 Chỉ số lượng hoặc mức độ tối thiểu",
+    "1.他喝了一點咖啡。",
+    "Tā hē le yì diǎn kāfēi.",
+    "這一點錢太少了。",
+    "Zhè yì diǎn qián tài shǎo le",
+    "她要吃一點麵線。",
+    "Tā yào chī yì diǎn miànxiàn."
+   ],
+   [
+    "一點 Chỉ số lượng hoặc mức độ tối thiểu",
+    "Đứng trước danh từ làm bổ ngữ",
+    "1. 她在超市買了一點東西。",
+    "Tā zài chāoshì mǎi le yì diǎn dōngxi.",
+    "我只喝了一點烏龍茶。",
+    "Wǒ zhǐ hē le yì diǎn wūlóngchá.",
+    "昨天下了 一點雨。",
+    "Zuótiān xià le yì diǎn yǔ."
+   ],
+   [
+    "Đứng sau động từ biểu thị sự so sánh",
+    "他比我年輕一點。Tā bǐ wǒ niánqīng yì diǎn.",
+    "請你早一點來！Qǐng nǐ zǎo yì diǎn lái!",
+    "明天我會晩一點回家。Míngtiān wǒ huì wǎn yì diǎn huí jiā.",
+    "Đứng sau  không biểu thị trạng thái mà biểu thị ước lượng",
+    "1. 牛肉麵有一點辣。  Niúròumiàn yǒu yìdiǎn là.",
+    "2.  這裡，冬天有一點冷。Zhèlǐ, dōngtiān yǒu yìdiǎn lěng.",
+    "3.  這支手機有一點貴。Zhè zhī shǒujī yǒu yìdiǎn guì.",
+    "4. 他有(一)點想睡。Tā yǒu (yì)diǎn xiǎng shuì."
+   ],
+   [
+    "So sánh với 得",
+    "so sánh hành động",
+    "1. 哥哥吃牛肉麵吃得比弟弟多。Gēge chī niúròumiàn chī de bǐ dìdi duō.",
+    "2. 這種手機賣得比那種好。Zhè zhǒng shǒujī mài de bǐ nà zhǒng hǎo."
+   ],
+   [
+    "So sánh + hành động + 得+ trạng thái",
+    "1. 他比我做得快。Tā bǐ wǒ zuò de kuài.",
+    "2. 我比他走得快。Wǒ bǐ tā zǒu de kuài.",
+    "3. 弟弟比哥哥念得好。Dìdi bǐ gēge niàn de hǎo.",
+    "Hành động + 得+So sánh+  trạng thái",
+    "1. 他做飯做得比我快。Tā zuòfàn zuò de bǐ wǒ kuài.",
+    "2. 我走路走得比他快。Wǒ zǒulù zǒu de bǐ tā kuài.",
+    "3. 弟弟念書念得比哥哥好。Dìdi niànshū niàn de bǐ gēge hǎo."
+   ],
+   [
+    "Câu phủ định",
+    "1. 他做飯不比我做得快。Tā zuòfàn bù bǐ wǒ zuò de kuài.",
+    "2.  走路，我不比他走得快。Zǒulù, wǒ bù bǐ tā zǒu de kuài.",
+    "3.  弟弟念書念得不比哥哥好。Dìdi niànshū niàn de bù bǐ gēge hǎo.",
+    "Câu nghi vấn",
+    "1. 你做飯做得比媽媽好嗎？Nǐ zuòfàn zuò de bǐ māma hǎo ma?       2.  他是不是走路走得比你快？Tā shì bu shì zǒulù zǒu de bǐ nǐ kuài?",
+    "3.  弟弟打網球打得比哥哥好嗎？Dìdi dǎ wǎngqiú dǎ de bǐ gēge hǎo ma?"
+   ],
+   [
+    "Bổ sung trình độ 一點, 得多, 多了",
+    "1. 他的房間比我的大一點。Tā de fángjiān bǐ wǒ de dà yìdiǎn.",
+    "2. 捷運站比公車站遠得多。Jiéyùn zhàn bǐ gōngchē zhàn yuǎn de duō.",
+    "3. 我覺得晩上比早上舒服多了。Wǒ juéde wǎnshàng bǐ zǎoshàng shūfu duō le.",
+    "Câu hỏi",
+    "1. 哥哥是不是比弟弟高一點？Gēge shì bu shì bǐ dìdi gāo yìdiǎn?",
+    "2. 房租可以便宜一點嗎？Fángzū kěyǐ piányi yìdiǎn ma?",
+    "3. 春天去旅行是不是比夏天舒服得多？Chūntiān qù lǚxíng shì bu shì bǐ xiàtiān shūfu de duō?",
+    "4. 高鐵票比火車票貴多了嗎？Gāotiě piào bǐ huǒchē piào guì duō le ma?"
+   ],
+   [
+    "Động từ li hợp là loại động từ đặc biệt, bản thân nó không mang theo tân ngữ mà sẽ tách động từ ra đặt tân ngữ vào giữa của động từ đó.",
+    "Ví dụ như:",
+    "唱歌，上班，上網，上課，生病，睡覺，看書，念書,滑雪，游 泳，照相，",
+    "吃飯，做飯，見面."
+   ],
+   [
+    "1. Thêm了 vào giữa",
+    "他回了家以後，就開始工作。",
+    "Tā huí le jiā yǐhòu, jiù kāishǐ gōngzuò.",
+    "2. 我昨天下了課就跟朋友去看電影。",
+    "Wǒ zuótiān xià le kè jiù gēn péngyǒu qù kàn diànyǐng.",
+    "2. Tân ngữ được chèn nhận một hành động",
+    "1. 我想見你一面。Wǒ xiǎng jiàn nǐ yí miàn.",
+    "2. 他照了你一張相。Tā zhào le nǐ yì zhāng xiàng."
+   ],
+   [
+    "3. Thời gian đưa ra",
+    "我們每天上八個鐘頭的班。",
+    "Wǒmen měitiān shàng bā ge zhōngtóu de bān.",
+    "2. 你們新年的時候，放幾天的假？",
+    "Nǐmen Xīnnián de shíhou, fàng jǐ tiān de jià?",
+    "3. 他唱了三小時的歌，有一點累。",
+    "Tā chàng le sān xiǎoshí de gē, yǒu yìdiǎn lèi."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+
+/* ===== Dịch: bộ gõ pinyin + luyện đọc ===== */
+.ime{margin:8px 0 4px;padding:10px 12px;border:1px dashed var(--line);border-radius:12px;background:var(--surface2)}
+.ime.closed{padding:6px 8px}
+.ime-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.ime-in{flex:1;min-width:180px;font-size:18px}
+.ime-keys{justify-content:flex-start}
+.ime-cands{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;min-height:44px;align-items:center}
+.ime-c{position:relative;display:flex;flex-direction:column;align-items:center;min-width:56px;min-height:52px;padding:4px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);touch-action:manipulation}
+.ime-c .zh{font-size:24px;line-height:1.15}
+.ime-c .small{color:var(--muted);font-size:11.5px}
+.ime-c .tr-src{position:absolute;top:2px;right:4px;font-size:9.5px;color:var(--accent)}
+.ime-c:hover,.ime-c:focus-visible{border-color:var(--accent);background:var(--accent-soft)}
+.trp{margin-top:8px}

@@ -1,0 +1,13 @@
+
+/* ===== Mẹo nhớ & nghe lại ===== */
+.mnline{grid-column:1/-1;display:flex;flex-direction:column;gap:4px;margin-top:4px;padding:8px 10px;background:var(--surface2);border-radius:10px;font-size:13.5px}
+.mn{display:flex;gap:8px;align-items:baseline;line-height:1.45}
+.mn.auto{color:var(--muted)}
+.mnicon{font-size:18px;line-height:1;flex:none}
+.mnicon.big{font-size:40px}
+.mnc{border:0;background:none;padding:0;font-size:19px;color:var(--accent);flex:none}
+.mnbox{display:flex;gap:12px;align-items:flex-start;background:var(--accent-soft);border-radius:12px;padding:10px 12px;margin:0 0 12px}
+.vrow.speaking{background:var(--accent-soft);box-shadow:inset 4px 0 0 var(--accent)}
+.listenbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:14px;padding:12px 16px}
+.listenbar label{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--muted)}
+.listenbar .sel{font-family:var(--f-ui);font-size:14px}

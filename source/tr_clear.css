@@ -1,0 +1,6 @@
+
+/* ===== nút xóa trong ô nhập ===== */
+.ta-wrap{position:relative}
+.ta-wrap textarea{padding-right:76px}
+.ta-clear{position:absolute;top:8px;right:8px;min-height:34px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:13px;font-weight:600;z-index:2;box-shadow:0 1px 3px rgba(0,0,0,.12);touch-action:manipulation}
+.ta-clear:hover{border-color:var(--bad);color:var(--bad)}
