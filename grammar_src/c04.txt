@@ -1,0 +1,309 @@
+@L 13
+#0
+u: Khi nói giờ, hẹn giờ gặp, hỏi mấy giờ.
+nt: Hỏi giờ: 現在幾點？ Hỏi giờ làm việc gì: 幾點 + V？
+nt: 2 giờ là 兩點, 12 giờ là 十二點. Phút dưới 10 có thể thêm 零: 八點零五分.
+ex: 現在幾點？ | Xiànzài jǐ diǎn? | Bây giờ mấy giờ? | h
+qa: 現在幾點？ | Xiànzài jǐ diǎn? | Bây giờ mấy giờ?
+ a: 現在兩點十分。 | Xiànzài liǎng diǎn shí fēn. | Bây giờ là 2 giờ 10 phút.
+qa: 你朋友晚上幾點去KTV唱歌？ | Nǐ péngyǒu wǎnshang jǐ diǎn qù KTV chànggē? | Tối nay mấy giờ bạn của bạn đi KTV hát?
+ a: 他晚上八點去。 | Tā wǎnshang bā diǎn qù. | Anh ấy đi lúc 8 giờ tối.
+
+#1
+u: Khi kể một việc có cả thời gian và nơi chốn. Trật tự luôn là: (Chủ ngữ) + Thời gian + Nơi chốn + Hành động.
+nt: Sai: 我在家晚上吃飯 → Đúng: 我晚上在家吃飯.
+ex: 他和他朋友下午在教室寫書法。 | Tā hé tā péngyǒu xiàwǔ zài jiàoshì xiě shūfǎ. | Buổi chiều anh ấy và bạn viết thư pháp ở lớp học. | k
+ex: 我昨天晚上到我家附近的咖啡店喝咖啡。 | Wǒ zuótiān wǎnshang dào wǒ jiā fùjìn de kāfēi diàn hē kāfēi. | Tối qua tôi đến quán cà phê gần nhà uống cà phê. | k
+ex: 我晚上不在家吃飯。 | Wǒ wǎnshang bú zài jiā chī fàn. | Tối nay tôi không ăn cơm ở nhà. | p
+ex: 他們這個週末不去山上看風景。 | Tāmen zhè ge zhōumò bú qù shān shàng kàn fēngjǐng. | Cuối tuần này họ không lên núi ngắm cảnh. | p
+ex: 你下午要不要來學校打籃球？ | Nǐ xiàwǔ yào bu yào lái xuéxiào dǎ lánqiú? | Chiều nay bạn có muốn đến trường chơi bóng rổ không? | h
+qa: 你和你妹妹明天早上要去哪裡看電影？ | Nǐ hé nǐ mèimei míngtiān zǎoshang yào qù nǎlǐ kàn diànyǐng? | Sáng mai bạn và em gái định đi đâu xem phim?
+ a: 我們明天早上要去學校附近的電影院看電影。 | Wǒmen míngtiān zǎoshang yào qù xuéxiào fùjìn de diànyǐngyuàn kàn diànyǐng. | Sáng mai chúng tôi đi xem phim ở rạp gần trường.
+qa: 他們什麼時候到花蓮看籃球比賽？ | Tāmen shénme shíhou dào Huālián kàn lánqiú bǐsài? | Khi nào họ đến Hoa Liên xem thi đấu bóng rổ?
+ a: 他們這個週末到花蓮看比賽。 | Tāmen zhè ge zhōumò dào Huālián kàn bǐsài. | Cuối tuần này họ đến Hoa Liên xem thi đấu.
+
+#2
+u: Khi nói khoảng thời gian hoặc quãng đường từ điểm này đến điểm kia: từ 9 giờ đến 11 giờ, từ nhà đến trường.
+nt: 從 … 到 … đặt trước động từ chính: 我從九點到十一點上課.
+ex: 我從早上十點二十分到下午一點十分有中文課。 | Wǒ cóng zǎoshang shí diǎn èrshí fēn dào xiàwǔ yì diǎn shí fēn yǒu Zhōngwén kè. | Tôi có lớp tiếng Trung từ 10 giờ 20 sáng đến 1 giờ 10 chiều. | k
+ex: 我今天從早上到晚上都有空，歡迎你們來我家。 | Wǒ jīntiān cóng zǎoshang dào wǎnshang dōu yǒu kòng, huānyíng nǐmen lái wǒ jiā. | Hôm nay tôi rảnh từ sáng đến tối, mời các bạn đến nhà tôi. | k
+ex: 從這棟大樓到那家KTV不遠。 | Cóng zhè dòng dàlóu dào nà jiā KTV bù yuǎn. | Từ tòa nhà này đến quán KTV kia không xa. | p
+ex: 我們的書法課不是從九點到十一點。 | Wǒmen de shūfǎ kè bú shì cóng jiǔ diǎn dào shíyī diǎn. | Lớp thư pháp của chúng tôi không phải từ 9 giờ đến 11 giờ. | p
+qa: 請問從圖書館到你們宿舍遠不遠？ | Qǐngwèn cóng túshūguǎn dào nǐmen sùshè yuǎn bu yuǎn? | Xin hỏi từ thư viện đến ký túc xá các bạn có xa không?
+ a: 不遠，走路五分鐘。 | Bù yuǎn, zǒulù wǔ fēnzhōng. | Không xa, đi bộ năm phút.
+qa: 你們老師後天從早上到下午都有空嗎？ | Nǐmen lǎoshī hòutiān cóng zǎoshang dào xiàwǔ dōu yǒu kòng ma? | Ngày kia thầy các bạn rảnh từ sáng đến chiều không?
+ a: 他早上有課，下午有空。 | Tā zǎoshang yǒu kè, xiàwǔ yǒu kòng. | Buổi sáng thầy có tiết, buổi chiều rảnh.
+qa: 我什麼時候可以去你家？ | Wǒ shénme shíhou kěyǐ qù nǐ jiā? | Khi nào tôi có thể đến nhà bạn?
+ a: 我今天從早上到晚上都沒有空，可是明天可以。 | Wǒ jīntiān cóng zǎoshang dào wǎnshang dōu méiyǒu kòng, kěshì míngtiān kěyǐ. | Hôm nay tôi bận từ sáng đến tối, nhưng ngày mai thì được.
+
+#3
+u: Khi nói việc bắt buộc phải làm, thường để giải thích vì sao không làm được việc khác.
+nt: 得 có ba cách đọc: děi (phải), de (bổ ngữ 做得很好), dé (得到). Phủ định của 得 (phải) là 不用 (không cần), không nói 不得.
+ex: 明天有考試，我得看書。 | Míngtiān yǒu kǎoshì, wǒ děi kàn shū. | Ngày mai có bài thi, tôi phải đọc sách. | k
+qa: 今天晚上一起去看電影，好不好？ | Jīntiān wǎnshang yìqǐ qù kàn diànyǐng, hǎo bu hǎo? | Tối nay cùng đi xem phim nhé?
+ a: 對不起，我得去銀行。 | Duìbuqǐ, wǒ děi qù yínháng. | Xin lỗi, tôi phải đi ngân hàng.
+ a: 我得問問我媽媽。 | Wǒ děi wèn wèn wǒ māma. | Tôi phải hỏi mẹ tôi đã.
+
+#4
+u: Khi hỏi thời điểm xảy ra việc gì: khi nào, lúc nào.
+nt: 什麼時候 đứng ở vị trí của từ chỉ thời gian: trước động từ, không đứng cuối câu.
+qa: 你什麼時候有空？ | Nǐ shénme shíhou yǒu kòng? | Khi nào bạn rảnh?
+ a: 我後天有空。 | Wǒ hòutiān yǒu kòng. | Ngày kia tôi rảnh.
+ a: 我週末都有空。 | Wǒ zhōumò dōu yǒu kòng. | Cuối tuần tôi đều rảnh.
+qa: 我們什麼時候見面？ | Wǒmen shénme shíhou jiànmiàn? | Khi nào chúng ta gặp nhau?
+ a: 明天晚上七點，怎麼樣？ | Míngtiān wǎnshang qī diǎn, zěnmeyàng? | 7 giờ tối mai, thấy sao?
+
+@L 14
+#0
+u: Khi nói một hành động đang diễn ra ngay lúc nói hoặc vào một thời điểm nào đó: đang học, đang hát, đang nấu cơm.
+nt: Phủ định thường dùng 不是在 + V để đính chính: 他不是在看書，他在看比賽.
+ex: 你看！陳先生在唱歌。 | Nǐ kàn! Chén xiānshēng zài chànggē. | Bạn xem! Anh Trần đang hát. | k
+ex: 昨天下午五點我在做飯。 | Zuótiān xiàwǔ wǔ diǎn wǒ zài zuò fàn. | 5 giờ chiều qua tôi đang nấu cơm. | k
+ex: 我不是在照相，我的手機不能照相。 | Wǒ bú shì zài zhàoxiàng, wǒ de shǒujī bù néng zhàoxiàng. | Tôi không phải đang chụp ảnh, điện thoại của tôi không chụp được. | p
+ex: 他們在打籃球嗎？ | Tāmen zài dǎ lánqiú ma? | Họ đang chơi bóng rổ à? | h
+qa: 你們在喝什麼？ | Nǐmen zài hē shénme? | Các bạn đang uống gì vậy?
+ a: 我們在喝烏龍茶。 | Wǒmen zài hē wūlóngchá. | Chúng tôi đang uống trà ô long.
+qa: 他們老師在上課嗎？ | Tāmen lǎoshī zài shàngkè ma? | Thầy của họ đang dạy à?
+ a: 對，老師在上課。 | Duì, lǎoshī zài shàngkè. | Đúng, thầy đang dạy.
+ a: 不是，老師在吃飯。 | Bú shì, lǎoshī zài chī fàn. | Không, thầy đang ăn cơm.
+
+#1
+u: Khi nói "mỗi ... đều ...", không có ngoại lệ: mỗi ngày, mỗi người, mỗi tòa nhà.
+nt: 每天, 每年 không cần lượng từ; 每個人, 每棟大樓, 每支手機 cần lượng từ.
+nt: Phủ định một phần: 不是每天都 … (không phải ngày nào cũng). Phủ định hoàn toàn: 每天都不 … (ngày nào cũng không).
+ex: 他妹妹每天都有空。 | Tā mèimei měi tiān dōu yǒu kòng. | Em gái anh ấy ngày nào cũng rảnh. | k
+ex: 每一棟大樓都可以上網。 | Měi yí dòng dàlóu dōu kěyǐ shàngwǎng. | Tòa nhà nào cũng có thể lên mạng. | k
+ex: 他每天都不忙。 | Tā měi tiān dōu bù máng. | Ngày nào anh ấy cũng không bận. | p
+ex: 我們不是每天都有書法課。 | Wǒmen bú shì měi tiān dōu yǒu shūfǎ kè. | Không phải ngày nào chúng tôi cũng có lớp thư pháp. | p
+qa: 你爸爸每天都在家吃晚飯嗎？ | Nǐ bàba měi tiān dōu zài jiā chī wǎnfàn ma? | Bố bạn ngày nào cũng ăn tối ở nhà à?
+ a: 對，他每天都回家吃晚飯。 | Duì, tā měi tiān dōu huí jiā chī wǎnfàn. | Đúng, ngày nào bố cũng về nhà ăn tối.
+ a: 不是每天，他有時候很忙。 | Bú shì měi tiān, tā yǒu shíhou hěn máng. | Không phải ngày nào, có lúc bố rất bận.
+qa: 他每個週末都去哪裡運動？ | Tā měi ge zhōumò dōu qù nǎlǐ yùndòng? | Cuối tuần nào anh ấy cũng đi đâu tập thể thao?
+ a: 他每個週末都去學校附近的游泳池游泳。 | Tā měi ge zhōumò dōu qù xuéxiào fùjìn de yóuyǒngchí yóuyǒng. | Cuối tuần nào anh ấy cũng đi bơi ở hồ bơi gần trường.
+
+#2
+u: Khi xin phép (我可以 … 嗎？), cho phép (你可以 …) hoặc cấm (不可以 …).
+nt: Từ chối lời xin phép: 不可以 / 不行. Đồng ý: 可以 / 可以啊 / 沒問題.
+ex: 爸爸說，我可以買這支手機。 | Bàba shuō, wǒ kěyǐ mǎi zhè zhī shǒujī. | Bố nói tôi có thể mua chiếc điện thoại này. | k
+ex: 我叫馬安同，你可以叫我小馬。 | Wǒ jiào Mǎ Āntóng, nǐ kěyǐ jiào wǒ Xiǎo Mǎ. | Tôi tên Mã An Đồng, bạn có thể gọi tôi là Tiểu Mã. | k
+ex: 媽媽說，我不可以賣這支手機。 | Māma shuō, wǒ bù kěyǐ mài zhè zhī shǒujī. | Mẹ nói tôi không được bán chiếc điện thoại này. | p
+qa: 我可以不可以去看你們的籃球比賽？ | Wǒ kěyǐ bu kěyǐ qù kàn nǐmen de lánqiú bǐsài? | Tôi có thể đến xem trận bóng rổ của các bạn không?
+ a: 沒問題！ | Méi wèntí! | Không vấn đề gì!
+qa: 我想吃你的包子，可以嗎？ | Wǒ xiǎng chī nǐ de bāozi, kěyǐ ma? | Tôi muốn ăn bánh bao của bạn, được không?
+ a: 可以啊。 | Kěyǐ a. | Được chứ.
+qa: 這是你的書嗎？我可以看看嗎？ | Zhè shì nǐ de shū ma? Wǒ kěyǐ kàn kan ma? | Đây là sách của bạn à? Tôi xem được không?
+ a: 對不起，那不是我的書。 | Duìbuqǐ, nà bú shì wǒ de shū. | Xin lỗi, đó không phải sách của tôi.
+
+#3
+u: Khi nói việc vừa mới xảy ra cách đây không lâu.
+nt: 剛 đứng trước động từ. Câu có 剛 thường không cần 了.
+qa: 你吃飯了嗎？ | Nǐ chī fàn le ma? | Bạn ăn cơm chưa?
+ a: 我剛吃。 | Wǒ gāng chī. | Tôi vừa mới ăn.
+qa: 你的中文說得真好！ | Nǐ de Zhōngwén shuō de zhēn hǎo! | Bạn nói tiếng Trung giỏi thật!
+ a: 哪裡，我剛開始學。 | Nǎlǐ, wǒ gāng kāishǐ xué. | Đâu có, tôi mới bắt đầu học.
+
+#4
+u: Khi nói giờ rưỡi: 6 giờ rưỡi, 4 giờ rưỡi.
+qa: 比賽幾點開始？ | Bǐsài jǐ diǎn kāishǐ? | Trận đấu mấy giờ bắt đầu?
+ a: 下午四點半。 | Xiàwǔ sì diǎn bàn. | 4 giờ rưỡi chiều.
+
+@L 15
+#0
+u: Khi nói cùng ai làm việc gì: đi cùng anh trai, ăn cơm với bạn.
+nt: Phủ định: 不跟 (không làm cùng ai). Không nói 跟他不去.
+ex: 我跟朋友在餐廳吃飯。 | Wǒ gēn péngyǒu zài cāntīng chī fàn. | Tôi ăn cơm với bạn ở nhà hàng. | k
+ex: 妹妹不跟我去吃越南菜。 | Mèimei bù gēn wǒ qù chī Yuènán cài. | Em gái không đi ăn món Việt với tôi. | p
+ex: 你跟不跟我去圖書館看書？ | Nǐ gēn bu gēn wǒ qù túshūguǎn kàn shū? | Bạn có đi thư viện đọc sách với tôi không? | h
+qa: 你常跟誰去看電影？ | Nǐ cháng gēn shéi qù kàn diànyǐng? | Bạn hay đi xem phim với ai?
+ a: 我常跟我姐姐去看電影。 | Wǒ cháng gēn wǒ jiějie qù kàn diànyǐng. | Tôi hay đi xem phim với chị gái.
+qa: 你想跟我去打網球嗎？ | Nǐ xiǎng gēn wǒ qù dǎ wǎngqiú ma? | Bạn muốn đi chơi quần vợt với tôi không?
+ a: 好啊，什麼時候？ | Hǎo a, shénme shíhou? | Được, khi nào?
+
+#1
+u: Khi hỏi cách làm, cách đi, phương tiện: đi bằng gì, làm thế nào.
+nt: Ở bài 25, 怎麼 còn có nghĩa "sao lại" (ngạc nhiên).
+ex: 這支新手機怎麼上網？ | Zhè zhī xīn shǒujī zěnme shàngwǎng? | Chiếc điện thoại mới này lên mạng thế nào? | h
+qa: 你們怎麼去臺南？ | Nǐmen zěnme qù Táinán? | Các bạn đi Đài Nam bằng gì?
+ a: 我們坐火車去。 | Wǒmen zuò huǒchē qù. | Chúng tôi đi tàu hỏa.
+ a: 我們坐高鐵去，比較快。 | Wǒmen zuò gāotiě qù, bǐjiào kuài. | Chúng tôi đi tàu cao tốc, nhanh hơn.
+qa: 這個菜怎麼做？ | Zhè ge cài zěnme zuò? | Món này làm thế nào?
+ a: 我教你，很容易。 | Wǒ jiāo nǐ, hěn róngyì. | Tôi dạy bạn, dễ lắm.
+
+#2
+u: Khi so sánh ngầm (không cần nói so với cái gì) hoặc nói "khá ...", "tương đối ...". Cũng dùng khi chọn giữa hai thứ: 比較喜歡 (thích hơn).
+ex: 越南餐廳很遠，坐捷運比較快。 | Yuènán cāntīng hěn yuǎn, zuò jiéyùn bǐjiào kuài. | Nhà hàng Việt rất xa, đi tàu điện ngầm nhanh hơn. | k
+ex: 我們家，姐姐比較會做飯。 | Wǒmen jiā, jiějie bǐjiào huì zuò fàn. | Nhà chúng tôi, chị gái nấu ăn giỏi hơn. | k
+ex: 我最近比較沒有空。 | Wǒ zuìjìn bǐjiào méiyǒu kòng. | Dạo này tôi khá bận. | p
+qa: 咖啡和茶，你比較喜歡喝什麼？ | Kāfēi hé chá, nǐ bǐjiào xǐhuān hē shénme? | Cà phê và trà, bạn thích uống cái nào hơn?
+ a: 我比較喜歡喝茶。 | Wǒ bǐjiào xǐhuān hē chá. | Tôi thích uống trà hơn.
+qa: 他比較想去看美國電影還是日本電影？ | Tā bǐjiào xiǎng qù kàn Měiguó diànyǐng háishì Rìběn diànyǐng? | Anh ấy muốn xem phim Mỹ hay phim Nhật hơn?
+ a: 他比較想看日本電影。 | Tā bǐjiào xiǎng kàn Rìběn diànyǐng. | Anh ấy muốn xem phim Nhật hơn.
+
+#3
+u: Khi nói một người, một vật có cùng lúc hai đặc điểm (cùng tốt hoặc cùng xấu): vừa rẻ vừa ngon, vừa nhanh vừa thoải mái.
+nt: Hai đặc điểm phải cùng chiều. Không nói 又便宜又難吃.
+ex: 我又想喝茶又想喝咖啡。 | Wǒ yòu xiǎng hē chá yòu xiǎng hē kāfēi. | Tôi vừa muốn uống trà vừa muốn uống cà phê. | k
+ex: 我的舊手機又不能照相又不能上網。 | Wǒ de jiù shǒujī yòu bù néng zhàoxiàng yòu bù néng shàngwǎng. | Điện thoại cũ của tôi vừa không chụp ảnh được vừa không lên mạng được. | p
+qa: 坐高鐵怎麼樣？ | Zuò gāotiě zěnmeyàng? | Đi tàu cao tốc thế nào?
+ a: 又快又舒服，可是有一點貴。 | Yòu kuài yòu shūfu, kěshì yǒu yìdiǎn guì. | Vừa nhanh vừa thoải mái, nhưng hơi đắt.
+qa: 你為什麼常來這家餐廳？ | Nǐ wèishénme cháng lái zhè jiā cāntīng? | Sao bạn hay đến nhà hàng này?
+ a: 因為這裡的菜又便宜又好吃。 | Yīnwèi zhèlǐ de cài yòu piányí yòu hǎochī. | Vì món ăn ở đây vừa rẻ vừa ngon.
+
+#4
+u: Khi liệt kê các khả năng trong câu kể (không phải câu hỏi): hoặc ... hoặc ...
+nt: Câu hỏi lựa chọn dùng 還是: 你要坐火車還是高鐵？ Câu kể dùng 或是: 坐火車或是高鐵都可以.
+qa: 週末你常做什麼？ | Zhōumò nǐ cháng zuò shénme? | Cuối tuần bạn thường làm gì?
+ a: 我在家看書或是去游泳。 | Wǒ zài jiā kàn shū huòshì qù yóuyǒng. | Tôi ở nhà đọc sách hoặc đi bơi.
+qa: 在哪裡可以買高鐵票？ | Zài nǎlǐ kěyǐ mǎi gāotiě piào? | Mua vé tàu cao tốc ở đâu?
+ a: 在高鐵站、網路上或是便利商店都可以買。 | Zài gāotiě zhàn, wǎnglù shàng huòshì biànlì shāngdiàn dōu kěyǐ mǎi. | Ở ga tàu cao tốc, trên mạng hoặc cửa hàng tiện lợi đều mua được.
+
+@L 16
+#0
+u: Khi so sánh hai người, hai vật: A hơn B (nhanh hơn, đẹp hơn, xa hơn).
+nt: Sau 比 không dùng 很, 非常, 真. Sai: 我比他很高 → Đúng: 我比他高 / 我比他高一點 / 我比他高得多.
+ex: 坐捷運比坐火車快。 | Zuò jiéyùn bǐ zuò huǒchē kuài. | Đi tàu điện ngầm nhanh hơn đi tàu hỏa. | k
+ex: 這種手機比那種貴嗎？ | Zhè zhǒng shǒujī bǐ nà zhǒng guì ma? | Loại điện thoại này đắt hơn loại kia không? | h
+qa: 騎機車比坐公車快嗎？ | Qí jīchē bǐ zuò gōngchē kuài ma? | Đi xe máy nhanh hơn đi xe buýt không?
+ a: 對，騎機車比坐公車快。 | Duì, qí jīchē bǐ zuò gōngchē kuài. | Đúng, đi xe máy nhanh hơn đi xe buýt.
+qa: 他們學校比你們學校遠嗎？ | Tāmen xuéxiào bǐ nǐmen xuéxiào yuǎn ma? | Trường họ xa hơn trường các bạn à?
+ a: 不，我們學校比他們學校遠。 | Bù, wǒmen xuéxiào bǐ tāmen xuéxiào yuǎn. | Không, trường chúng tôi xa hơn trường họ.
+
+#1
+u: Khi muốn nói A không hơn B (có thể bằng hoặc kém), thường để phản bác ý người khác.
+nt: Muốn nói rõ "A kém B" thì dùng 沒有 (bài 28): 我沒有他高.
+ex: 坐公車不是比坐計程車快。 | Zuò gōngchē bú shì bǐ zuò jìchéngchē kuài. | Đi xe buýt không phải nhanh hơn đi taxi. | p
+qa: 你的車比他的車貴嗎？ | Nǐ de chē bǐ tā de chē guì ma? | Xe của bạn đắt hơn xe của anh ấy à?
+ a: 我的車不比他的車貴。 | Wǒ de chē bù bǐ tā de chē guì. | Xe của tôi không đắt hơn xe của anh ấy.
+
+#2
+u: Khi nói đi lại bằng phương tiện gì. 坐 cho phương tiện ngồi bên trong (tàu, xe buýt, taxi, máy bay). 騎 cho xe phải ngồi lên lái (xe máy, xe đạp).
+nt: Đi bộ: 走路. Lái xe hơi: 開車.
+nt: Trật tự: Chủ ngữ + 坐/騎 + phương tiện + 去 + nơi: 我坐火車去臺南.
+ex: 我每天騎機車去學校。 | Wǒ měi tiān qí jīchē qù xuéxiào. | Ngày nào tôi cũng đi xe máy đến trường. | k
+qa: 你每天怎麼來學校？ | Nǐ měi tiān zěnme lái xuéxiào? | Hằng ngày bạn đến trường bằng gì?
+ a: 我坐捷運來學校。 | Wǒ zuò jiéyùn lái xuéxiào. | Tôi đi tàu điện ngầm đến trường.
+ a: 我騎腳踏車來。 | Wǒ qí jiǎotàchē lái. | Tôi đi xe đạp.
+
+#3
+u: Khi nói hai thứ gần như giống nhau, hoặc một con số xấp xỉ.
+qa: 騎機車快還是坐公車快？ | Qí jīchē kuài háishì zuò gōngchē kuài? | Đi xe máy nhanh hay đi xe buýt nhanh?
+ a: 差不多。 | Chàbùduō. | Gần như nhau.
+qa: 從這裡到火車站要多久？ | Cóng zhèlǐ dào huǒchē zhàn yào duōjiǔ? | Từ đây đến ga tàu mất bao lâu?
+ a: 差不多二十分鐘。 | Chàbùduō èrshí fēnzhōng. | Khoảng hai mươi phút.
+
+@L 17
+#0
+u: Khi nói một việc kéo dài bao lâu: chơi một tuần, xem phim ba tiếng, học một năm rưỡi.
+nt: Khoảng thời gian (bao lâu) đứng SAU động từ: 我學一年. Mốc thời gian (khi nào) đứng TRƯỚC động từ: 我明年學.
+nt: Hỏi bao lâu: V + 多久？ / 幾天？ / 幾個月？
+ex: 這個電影很有意思，可是要看三個鐘頭。 | Zhè ge diànyǐng hěn yǒu yìsi, kěshì yào kàn sān ge zhōngtóu. | Bộ phim này rất hay, nhưng phải xem ba tiếng. | k
+ex: 我想坐高鐵去臺南玩兩天。 | Wǒ xiǎng zuò gāotiě qù Táinán wán liǎng tiān. | Tôi muốn đi tàu cao tốc đến Đài Nam chơi hai ngày. | k
+qa: 你去日本玩多久？ | Nǐ qù Rìběn wán duōjiǔ? | Bạn đi Nhật chơi bao lâu?
+ a: 我去日本玩一個多星期。 | Wǒ qù Rìběn wán yí ge duō xīngqí. | Tôi đi Nhật chơi hơn một tuần.
+qa: 中文，你想學多久？ | Zhōngwén, nǐ xiǎng xué duōjiǔ? | Tiếng Trung, bạn muốn học bao lâu?
+ a: 我想學一年半。 | Wǒ xiǎng xué yì nián bàn. | Tôi muốn học một năm rưỡi.
+
+#1
+u: Khi câu có cả tân ngữ và khoảng thời gian: học tiếng Trung một năm, lên lớp năm ngày.
+nt: Cách 1: lặp động từ: 學中文學一年. Cách 2: chèn thời lượng (+ 的) giữa động từ và tân ngữ: 學一年的中文.
+nt: Động từ li hợp (上課, 放假, 唱歌) dùng cách 2: 上五天的課, 放三天的假, 唱三個鐘頭的歌.
+ex: 我每個星期學書法學兩天。 | Wǒ měi ge xīngqí xué shūfǎ xué liǎng tiān. | Mỗi tuần tôi học thư pháp hai ngày. | k
+ex: 我們打算明天去KTV唱三個鐘頭的歌。 | Wǒmen dǎsuàn míngtiān qù KTV chàng sān ge zhōngtóu de gē. | Chúng tôi định ngày mai đi KTV hát ba tiếng. | k
+qa: 你決定在臺灣學多久的中文？ | Nǐ juédìng zài Táiwān xué duōjiǔ de Zhōngwén? | Bạn quyết định học tiếng Trung ở Đài Loan bao lâu?
+ a: 我決定學一年的中文。 | Wǒ juédìng xué yì nián de Zhōngwén. | Tôi quyết định học tiếng Trung một năm.
+qa: 你每個星期上幾天的課？ | Nǐ měi ge xīngqí shàng jǐ tiān de kè? | Mỗi tuần bạn lên lớp mấy ngày?
+ a: 我每個星期上五天的課。 | Wǒ měi ge xīngqí shàng wǔ tiān de kè. | Mỗi tuần tôi lên lớp năm ngày.
+
+#2
+u: Khi nói "lúc ..., khi ...": việc gì xảy ra trong lúc một việc khác đang diễn ra.
+ex: 你有空的時候，請到我家來玩。 | Nǐ yǒu kòng de shíhou, qǐng dào wǒ jiā lái wán. | Lúc nào bạn rảnh, mời đến nhà tôi chơi. | k
+qa: 放假的時候，你常去旅行嗎？ | Fàngjià de shíhou, nǐ cháng qù lǚxíng ma? | Lúc được nghỉ, bạn có hay đi du lịch không?
+ a: 放假的時候，我喜歡去逛夜市。 | Fàngjià de shíhou, wǒ xǐhuān qù guàng yèshì. | Lúc được nghỉ, tôi thích đi dạo chợ đêm.
+qa: 你不高興的時候做什麼？ | Nǐ bù gāoxìng de shíhou zuò shénme? | Lúc không vui bạn làm gì?
+ a: 我不高興的時候喜歡聽音樂。 | Wǒ bù gāoxìng de shíhou xǐhuān tīng yīnyuè. | Lúc không vui tôi thích nghe nhạc.
+
+#3
+u: Khi kể những việc làm không cố định: lúc thì làm việc này, lúc thì làm việc kia.
+ex: 在圖書館的時候，我有時候看書，有時候上網。 | Zài túshūguǎn de shíhou, wǒ yǒu shíhou kàn shū, yǒu shíhou shàngwǎng. | Lúc ở thư viện, tôi lúc thì đọc sách, lúc thì lên mạng. | k
+qa: 你中午吃什麼？ | Nǐ zhōngwǔ chī shénme? | Buổi trưa bạn ăn gì?
+ a: 我有時候吃中國菜，有時候吃越南菜。 | Wǒ yǒu shíhou chī Zhōngguó cài, yǒu shíhou chī Yuènán cài. | Tôi lúc thì ăn món Trung, lúc thì ăn món Việt.
+
+#4
+u: Khi nói kế hoạch, dự định trong tương lai.
+qa: 放假的時候，你打算做什麼？ | Fàngjià de shíhou, nǐ dǎsuàn zuò shénme? | Lúc nghỉ bạn định làm gì?
+ a: 我打算去花蓮玩一個星期。 | Wǒ dǎsuàn qù Huālián wán yí ge xīngqí. | Tôi định đi Hoa Liên chơi một tuần.
+qa: 你打算學多久？ | Nǐ dǎsuàn xué duōjiǔ? | Bạn định học bao lâu?
+ a: 我打算學兩年。 | Wǒ dǎsuàn xué liǎng nián. | Tôi định học hai năm.
+
+#+ Mốc thời gian và khoảng thời gian
+f: Mốc thời gian + V ／ V + khoảng thời gian
+k: 個
+n: Mốc thời gian trả lời câu hỏi "khi nào": 去年, 上個月, 這個星期, 明天, 2014年, 三月, 星期一, 六點. Khoảng thời gian trả lời câu hỏi "bao lâu": 一年, 兩個月, 一個星期, 三天, 兩個鐘頭, 半年.
+u: Khi nói về năm, tháng, tuần, ngày, giờ. Cần phân biệt để đặt đúng vị trí trong câu.
+nt: Năm và ngày: 兩年, 三天 không có 個. Tháng, tuần, giờ: 兩個月, 兩個星期, 兩個鐘頭 phải có 個.
+nt: 二月 = tháng hai (mốc). 兩個月 = hai tháng (khoảng).
+nt: Quá khứ - hiện tại - tương lai: 去年 / 今年 / 明年; 上個月 / 這個月 / 下個月; 上個星期 / 這個星期 / 下個星期; 昨天 / 今天 / 明天.
+ex: 我明年去臺灣。 | Wǒ míngnián qù Táiwān. | Năm sau tôi đi Đài Loan. | k
+ex: 我去臺灣一年。 | Wǒ qù Táiwān yì nián. | Tôi đi Đài Loan một năm. | k
+ex: 他下個月回國。 | Tā xià ge yuè huíguó. | Tháng sau anh ấy về nước. | k
+ex: 他回國兩個月。 | Tā huíguó liǎng ge yuè. | Anh ấy về nước hai tháng. | k
+qa: 你什麼時候去花蓮？ | Nǐ shénme shíhou qù Huālián? | Khi nào bạn đi Hoa Liên?
+ a: 下個星期。 | Xià ge xīngqí. | Tuần sau.
+qa: 你要去花蓮多久？ | Nǐ yào qù Huālián duōjiǔ? | Bạn sẽ đi Hoa Liên bao lâu?
+ a: 一個星期。 | Yí ge xīngqí. | Một tuần.
+
+#+ Thời lượng + phủ định
+f: Chủ ngữ + thời lượng + 不 / 沒 + V
+k: 不能
+n: Khi nói trong suốt một khoảng thời gian không làm (hoặc không làm được) việc gì, khoảng thời gian đứng TRƯỚC từ phủ định.
+u: Khi giải thích vì sao một thời gian dài sẽ không làm được việc gì: ốm hai ngày không đi học, về nước một tháng không lên lớp.
+nt: So sánh: 我學兩天 (học hai ngày) / 我兩天不能來 (hai ngày không đến được).
+ex: 他太忙了，所以他兩天不能來上課。 | Tā tài máng le, suǒyǐ tā liǎng tiān bù néng lái shàngkè. | Anh ấy bận quá nên hai ngày không thể đến lớp. | p
+ex: 這裡沒有網路，所以我兩個星期不能上網。 | Zhèlǐ méiyǒu wǎnglù, suǒyǐ wǒ liǎng ge xīngqí bù néng shàngwǎng. | Ở đây không có mạng nên hai tuần tôi không lên mạng được. | p
+ex: 她要回美國，所以一個月不能上課。 | Tā yào huí Měiguó, suǒyǐ yí ge yuè bù néng shàngkè. | Cô ấy phải về Mỹ nên một tháng không thể lên lớp. | p
+qa: 你為什麼不來上課？ | Nǐ wèishénme bù lái shàngkè? | Sao bạn không đến lớp?
+ a: 我生病了，三天不能來上課。 | Wǒ shēngbìng le, sān tiān bù néng lái shàngkè. | Tôi bị ốm, ba ngày không đến lớp được.
+
+@L 18
+#0
+u: Khi nói ngày tháng, sinh nhật, lịch hẹn.
+nt: Trật tự từ lớn đến nhỏ: 2026年12月20號星期日. Khác tiếng Việt (chủ nhật, ngày 20 tháng 12 năm 2026).
+nt: Hỏi thứ: 今天星期幾？ Hỏi ngày: 今天幾號？ / 今天幾月幾號？
+ex: 今天星期幾？ | Jīntiān xīngqí jǐ? | Hôm nay thứ mấy? | h
+qa: 今天幾月幾號？ | Jīntiān jǐ yuè jǐ hào? | Hôm nay ngày mấy tháng mấy?
+ a: 今天十二月二十號。 | Jīntiān shí'èr yuè èrshí hào. | Hôm nay ngày 20 tháng 12.
+qa: 你的生日是幾月幾號？ | Nǐ de shēngrì shì jǐ yuè jǐ hào? | Sinh nhật bạn là ngày mấy tháng mấy?
+ a: 我的生日是八月十七號。 | Wǒ de shēngrì shì bā yuè shíqī hào. | Sinh nhật tôi là ngày 17 tháng 8.
+qa: 你什麼時候回來？ | Nǐ shénme shíhou huílái? | Khi nào bạn về?
+ a: 一月五號回來。 | Yī yuè wǔ hào huílái. | Ngày 5 tháng 1 tôi về.
+
+#1
+u: Khi nói điều kiện và kết quả: nếu ... thì ...
+nt: 要是 đứng trước hoặc sau chủ ngữ vế 1. 就 luôn đứng sau chủ ngữ vế 2, trước động từ: 我就去, không nói 就我去.
+ex: 我要是不回國，我就跟你們一起去玩。 | Wǒ yàoshì bù huíguó, wǒ jiù gēn nǐmen yìqǐ qù wán. | Nếu tôi không về nước thì tôi sẽ đi chơi cùng các bạn. | k
+ex: 你要是沒空，我們就不要去逛夜市。 | Nǐ yàoshì méi kòng, wǒmen jiù bú yào qù guàng yèshì. | Nếu bạn không rảnh thì chúng ta đừng đi dạo chợ đêm. | p
+qa: 要是你有很多錢，你想做什麼？ | Yàoshì nǐ yǒu hěn duō qián, nǐ xiǎng zuò shénme? | Nếu bạn có nhiều tiền, bạn muốn làm gì?
+ a: 要是我有錢，我就買大房子。 | Yàoshì wǒ yǒu qián, wǒ jiù mǎi dà fángzi. | Nếu tôi có tiền thì tôi sẽ mua nhà to.
+qa: 明天下雨，我們還去嗎？ | Míngtiān xià yǔ, wǒmen hái qù ma? | Ngày mai mưa, chúng ta còn đi không?
+ a: 要是下雨，我們就不去了。 | Yàoshì xià yǔ, wǒmen jiù bú qù le. | Nếu mưa thì chúng ta không đi nữa.
+
+#2
+u: Khi khuyên ai nên làm gì, hoặc nói điều nên làm.
+ex: 你不應該每天都喝咖啡。 | Nǐ bù yīnggāi měi tiān dōu hē kāfēi. | Bạn không nên ngày nào cũng uống cà phê. | p
+qa: 第一次去臺北，我應該去哪裡玩？ | Dì yī cì qù Táiběi, wǒ yīnggāi qù nǎlǐ wán? | Lần đầu đến Đài Bắc, tôi nên đi chơi ở đâu?
+ a: 你應該去故宮和夜市看看。 | Nǐ yīnggāi qù Gùgōng hé yèshì kàn kan. | Bạn nên đi xem Cố Cung và chợ đêm.
+
+#3
+u: Khi nói dẫn ai đó đi đâu (thường là để chơi, giới thiệu).
+qa: 你想帶她去哪裡玩？ | Nǐ xiǎng dài tā qù nǎlǐ wán? | Bạn muốn đưa cô ấy đi chơi ở đâu?
+ a: 我想帶她去貓空喝茶。 | Wǒ xiǎng dài tā qù Māokōng hē chá. | Tôi muốn đưa cô ấy đến Miêu Không uống trà.
+qa: 週末你要帶你的朋友去哪裡？ | Zhōumò nǐ yào dài nǐ de péngyǒu qù nǎlǐ? | Cuối tuần bạn sẽ đưa bạn mình đi đâu?
+ a: 我要帶他們去逛夜市。 | Wǒ yào dài tāmen qù guàng yèshì. | Tôi sẽ đưa họ đi dạo chợ đêm.
+
+#4
+u: Khi nói một tình trạng vẫn còn tiếp tục (還不 / 還沒: vẫn chưa) hoặc thêm vào (還有: còn có).
+ex: 我還沒吃飯。 | Wǒ hái méi chī fàn. | Tôi vẫn chưa ăn cơm. | p
+qa: 你決定去哪裡了嗎？ | Nǐ juédìng qù nǎlǐ le ma? | Bạn quyết định đi đâu chưa?
+ a: 還不知道。 | Hái bù zhīdào. | Vẫn chưa biết.
+qa: 臺北還有什麼好玩的地方？ | Táiběi hái yǒu shénme hǎowán de dìfāng? | Đài Bắc còn có chỗ nào vui nữa?
+ a: 還有淡水，那裡的風景很漂亮。 | Hái yǒu Dànshuǐ, nàlǐ de fēngjǐng hěn piàoliang. | Còn có Đạm Thủy, phong cảnh ở đó rất đẹp.

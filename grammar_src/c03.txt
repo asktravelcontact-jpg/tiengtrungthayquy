@@ -1,0 +1,177 @@
+@L 9
+#0
+u: Khi cảm thán, khen một cách mạnh mẽ: ngon thật, xa thật, đẹp thật.
+nt: 真 dùng trong câu cảm thán, không dùng để bổ nghĩa danh từ. Sai: 他是真好的人.
+ex: 這家的包子真好吃！ | Zhè jiā de bāozi zhēn hǎochī! | Bánh bao của quán này ngon thật! | k
+qa: 這家的牛肉麵怎麼樣？ | Zhè jiā de niúròumiàn zěnmeyàng? | Mì bò của quán này thế nào?
+ a: 真好吃！ | Zhēn hǎochī! | Ngon thật!
+
+#1
+u: Khi so sánh bậc nhất: thích nhất, rẻ nhất, ngon nhất.
+ex: 我最喜歡吃牛肉麵。 | Wǒ zuì xǐhuān chī niúròumiàn. | Tôi thích ăn mì bò nhất. | k
+qa: 你最喜歡吃什麼？ | Nǐ zuì xǐhuān chī shénme? | Bạn thích ăn gì nhất?
+ a: 我最喜歡吃越南菜。 | Wǒ zuì xǐhuān chī Yuènán cài. | Tôi thích ăn món Việt nhất.
+qa: 什麼時候最便宜？ | Shénme shíhou zuì piányí? | Lúc nào rẻ nhất?
+ a: 從早上七點到中午十二點，最便宜。 | Cóng zǎoshang qī diǎn dào zhōngwǔ shí'èr diǎn, zuì piányí. | Từ 7 giờ sáng đến 12 giờ trưa là rẻ nhất.
+
+#2
+u: Khi nhấn mạnh mức độ của điều đang thấy, đang ở gần: ngon thế này, đắt thế này.
+nt: Gần, đang thấy: 這麼. Xa hoặc đã nói đến: 那麼 (bài 25).
+ex: 你的房子這麼大！ | Nǐ de fángzi zhème dà! | Nhà bạn to thế này! | k
+qa: 這碗牛肉麵這麼大，你吃得完嗎？ | Zhè wǎn niúròumiàn zhème dà, nǐ chī de wán ma? | Bát mì bò to thế này, bạn ăn hết được không?
+ a: 沒問題，我很餓。 | Méi wèntí, wǒ hěn è. | Không vấn đề, tôi đói lắm.
+
+#3
+u: Khi khuyên hoặc dặn mạnh: nhất định phải làm, nhất định phải thử.
+ex: 臺灣的小吃，你一定要吃吃看。 | Táiwān de xiǎochī, nǐ yídìng yào chī chī kàn. | Đồ ăn vặt Đài Loan, bạn nhất định phải ăn thử. | k
+qa: 下次你一定要來我家，好嗎？ | Xià cì nǐ yídìng yào lái wǒ jiā, hǎo ma? | Lần sau bạn nhất định phải đến nhà tôi nhé?
+ a: 好，我一定去。 | Hǎo, wǒ yídìng qù. | Được, tôi nhất định sẽ đến.
+
+#4
+u: Khi đếm quán ăn, cửa hàng, công ty, nhà hàng.
+ex: 這家餐廳很有名。 | Zhè jiā cāntīng hěn yǒumíng. | Nhà hàng này rất nổi tiếng. | k
+qa: 你知道哪家牛肉麵店好吃嗎？ | Nǐ zhīdào nǎ jiā niúròumiàn diàn hǎochī ma? | Bạn có biết quán mì bò nào ngon không?
+ a: 我知道一家有名的牛肉麵店。 | Wǒ zhīdào yì jiā yǒumíng de niúròumiàn diàn. | Tôi biết một quán mì bò nổi tiếng.
+
+#5
+u: Khi chê nhẹ, phàn nàn nhẹ: hơi cay, hơi đắt, hơi xa. Dùng với tính từ mang ý không tốt (từ ngữ "trạng thái" không mong muốn).
+nt: Không dùng 有一點 với ý tốt. Sai: 這碗麵有一點好吃.
+nt: Khác với 一點 đứng sau tính từ để so sánh (bài 30): 便宜一點 = rẻ hơn một chút.
+ex: 他的房子有一點舊。 | Tā de fángzi yǒu yìdiǎn jiù. | Nhà của anh ấy hơi cũ. | k
+qa: 這碗牛肉麵辣不辣？ | Zhè wǎn niúròumiàn là bu là? | Bát mì bò này có cay không?
+ a: 有一點辣。 | Yǒu yìdiǎn là. | Hơi cay.
+qa: 那支手機怎麼樣？ | Nà zhī shǒujī zěnmeyàng? | Chiếc điện thoại kia thế nào?
+ a: 很好，可是有一點貴。 | Hěn hǎo, kěshì yǒu yìdiǎn guì. | Rất tốt, nhưng hơi đắt.
+
+@L 10
+#0
+u: Khi nhận xét, đánh giá một người làm việc gì đó ra sao: nấu ăn ngon, học giỏi, bán chạy.
+nt: Có tân ngữ thì lặp động từ: 學中文學得很好. Không nói 他學中文得很好.
+nt: Phủ định đặt 不 sau 得: 做得不好. Không nói 不做得好.
+ex: 王伯母做越南菜做得很好。 | Wáng bómǔ zuò Yuènán cài zuò de hěn hǎo. | Bác Vương nấu món Việt rất ngon. | k
+ex: 這種手機賣得很好。 | Zhè zhǒng shǒujī mài de hěn hǎo. | Loại điện thoại này bán rất chạy. | k
+ex: 王先生打網球打得不好。 | Wáng xiānshēng dǎ wǎngqiú dǎ de bù hǎo. | Anh Vương chơi quần vợt không giỏi. | p
+ex: 他打籃球打得好嗎？ | Tā dǎ lánqiú dǎ de hǎo ma? | Anh ấy chơi bóng rổ có giỏi không? | h
+qa: 他做飯做得怎麼樣？ | Tā zuò fàn zuò de zěnmeyàng? | Anh ấy nấu ăn thế nào?
+ a: 他做飯做得很好吃。 | Tā zuò fàn zuò de hěn hǎochī. | Anh ấy nấu ăn rất ngon.
+ a: 他做得不太好。 | Tā zuò de bú tài hǎo. | Anh ấy nấu không giỏi lắm.
+qa: 你說中文說得怎麼樣？ | Nǐ shuō Zhōngwén shuō de zěnmeyàng? | Bạn nói tiếng Trung thế nào?
+ a: 我說得還不錯。 | Wǒ shuō de hái búcuò. | Tôi nói cũng khá.
+
+#1
+u: Khi muốn đưa đồ vật, việc làm lên đầu câu để nhấn mạnh rồi mới nhận xét, khỏi lặp động từ.
+ex: 飯，他做得真好吃。 | Fàn, tā zuò de zhēn hǎochī. | Cơm, anh ấy nấu ngon thật. | k
+ex: 越南菜，這家店做得不好吃。 | Yuènán cài, zhè jiā diàn zuò de bù hǎochī. | Món Việt, quán này nấu không ngon. | p
+qa: 中文，他說得好不好？ | Zhōngwén, tā shuō de hǎo bu hǎo? | Tiếng Trung, anh ấy nói có tốt không?
+ a: 中文，他說得很好。 | Zhōngwén, tā shuō de hěn hǎo. | Tiếng Trung thì anh ấy nói rất tốt.
+
+#2
+u: Khi nói về kỹ năng phải học mới có: biết nấu ăn, biết bơi, biết nói tiếng Trung, biết chơi bóng.
+nt: Phủ định 不會 đọc bú huì.
+ex: 他們兄弟姐妹都會游泳。 | Tāmen xiōngdì jiěmèi dōu huì yóuyǒng. | Anh chị em nhà họ đều biết bơi. | k
+ex: 我的家人都不會打棒球。 | Wǒ de jiārén dōu bú huì dǎ bàngqiú. | Người nhà tôi đều không biết chơi bóng chày. | p
+qa: 你會不會說中文？ | Nǐ huì bu huì shuō Zhōngwén? | Bạn có biết nói tiếng Trung không?
+ a: 會，我會說一點中文。 | Huì, wǒ huì shuō yìdiǎn Zhōngwén. | Biết, tôi biết nói một chút tiếng Trung.
+ a: 不會。 | Bú huì. | Không biết.
+qa: 你會做甜點嗎？ | Nǐ huì zuò tiándiǎn ma? | Bạn có biết làm đồ ngọt không?
+ a: 我不會做甜點，可是我很喜歡吃。 | Wǒ bú huì zuò tiándiǎn, kěshì wǒ hěn xǐhuān chī. | Tôi không biết làm đồ ngọt, nhưng tôi rất thích ăn.
+
+#3
+u: Khi mời ai đến chỗ mình (到 … 來) hoặc nói ai đi đến chỗ khác (到 … 去).
+nt: Phủ định đặt 不 trước 到: 不到我家來.
+ex: 我可以教你中文，明天到我家來吧！ | Wǒ kěyǐ jiāo nǐ Zhōngwén, míngtiān dào wǒ jiā lái ba! | Tôi có thể dạy bạn tiếng Trung, ngày mai đến nhà tôi nhé! | k
+ex: 他晚上去看電影，不到我家來。 | Tā wǎnshang qù kàn diànyǐng, bú dào wǒ jiā lái. | Tối nay anh ấy đi xem phim, không đến nhà tôi. | p
+qa: 你妹妹到不到臺灣來？ | Nǐ mèimei dào bu dào Táiwān lái? | Em gái bạn có đến Đài Loan không?
+ a: 她下個月到臺灣來。 | Tā xià ge yuè dào Táiwān lái. | Tháng sau em ấy đến Đài Loan.
+qa: 這個週末，你到我家來吃飯，好不好？ | Zhè ge zhōumò, nǐ dào wǒ jiā lái chī fàn, hǎo bu hǎo? | Cuối tuần này bạn đến nhà tôi ăn cơm nhé?
+ a: 好啊，謝謝你！ | Hǎo a, xièxie nǐ! | Được, cảm ơn bạn!
+
+#4
+u: 可是 khi muốn nói ý ngược lại (nhưng). 所以 khi nói kết quả (cho nên).
+ex: 這家的菜很好吃，所以人很多。 | Zhè jiā de cài hěn hǎochī, suǒyǐ rén hěn duō. | Đồ ăn quán này rất ngon, cho nên rất đông người. | k
+qa: 你喜歡吃辣的嗎？ | Nǐ xǐhuān chī là de ma? | Bạn có thích ăn cay không?
+ a: 我很喜歡，可是我媽媽怕辣。 | Wǒ hěn xǐhuān, kěshì wǒ māma pà là. | Tôi rất thích, nhưng mẹ tôi sợ cay.
+
+@L 11
+#0
+u: Khi nói ai, cái gì đang ở đâu: tôi ở Đài Loan, trường ở Hoa Liên, nhà ăn ở tầng một.
+nt: 在 ở đây là động từ, không cần thêm 是. Sai: 我是在臺灣 (khi chỉ muốn nói vị trí).
+nt: Phủ định: 不在. Ví dụ: 他不在家.
+ex: 我在臺灣。 | Wǒ zài Táiwān. | Tôi ở Đài Loan. | k
+ex: 我爸爸早上在學校。 | Wǒ bàba zǎoshang zài xuéxiào. | Buổi sáng bố tôi ở trường. | k
+ex: 咖啡店在宿舍的旁邊，不在裡面。 | Kāfēi diàn zài sùshè de pángbiān, bú zài lǐmiàn. | Quán cà phê ở bên cạnh ký túc xá, không ở bên trong. | p
+qa: 你們學校在哪裡？ | Nǐmen xuéxiào zài nǎlǐ? | Trường các bạn ở đâu?
+ a: 我們學校在臺北。 | Wǒmen xuéxiào zài Táiběi. | Trường chúng tôi ở Đài Bắc.
+qa: 那家店在你家附近嗎？ | Nà jiā diàn zài nǐ jiā fùjìn ma? | Cửa hàng đó ở gần nhà bạn à?
+ a: 對，就在我家附近。 | Duì, jiù zài wǒ jiā fùjìn. | Đúng, ở ngay gần nhà tôi.
+ a: 不在，在學校附近。 | Bú zài, zài xuéxiào fùjìn. | Không, ở gần trường.
+
+#1
+u: Khi nói vị trí chính xác: trên, dưới, trước, sau, trong, ngoài, bên cạnh, gần.
+nt: Danh từ chung (房子, 學校, 圖書館) phải thêm phương vị từ: 他在房子裡面, không nói 他在房子.
+nt: Địa danh (臺灣, 花蓮) không thêm phương vị từ: 他在臺灣, không nói 他在臺灣裡面.
+nt: Thứ tự quan trọng: 房子的前面 (phía trước ngôi nhà) khác 前面的房子 (ngôi nhà phía trước).
+nt: Từ ghép ngắn không cần 的 và 面: 樓下 (dưới lầu), 房子裡 (trong nhà).
+ex: 我在宿舍裡面。 | Wǒ zài sùshè lǐmiàn. | Tôi ở trong ký túc xá. | k
+ex: 圖書館在後面。 | Túshūguǎn zài hòumiàn. | Thư viện ở phía sau. | k
+ex: 他和朋友在圖書館後面的咖啡店。 | Tā hé péngyǒu zài túshūguǎn hòumiàn de kāfēi diàn. | Anh ấy và bạn ở quán cà phê phía sau thư viện. | k
+qa: 游泳池在哪裡？ | Yóuyǒngchí zài nǎlǐ? | Hồ bơi ở đâu?
+ a: 游泳池在圖書館的後面，不在前面。 | Yóuyǒngchí zài túshūguǎn de hòumiàn, bú zài qiánmiàn. | Hồ bơi ở phía sau thư viện, không ở phía trước.
+
+#2
+u: Khi muốn nói làm thử, làm một chút, giọng nhẹ nhàng thoải mái. Rất hay dùng khi nhờ vả (請教教我) hoặc kể việc làm lúc rảnh.
+nt: Chỉ lặp động từ một âm tiết thường gặp: 看, 吃, 喝, 想, 做, 打, 找, 買, 教, 幫. Không lặp tân ngữ.
+nt: Dạng A一A chỉ dùng với động từ một âm tiết: 看一看, 想一想.
+ex: 他們學校很漂亮，我想去看（一）看。 | Tāmen xuéxiào hěn piàoliang, wǒ xiǎng qù kàn (yí) kàn. | Trường của họ rất đẹp, tôi muốn đi xem thử. | k
+ex: 在家看看書，喝喝咖啡，上上網。 | Zài jiā kàn kàn shū, hē hē kāfēi, shàng shàng wǎng. | Ở nhà đọc sách, uống cà phê, lên mạng. | k
+ex: 請幫幫我，好不好？ | Qǐng bāng bāng wǒ, hǎo bu hǎo? | Làm ơn giúp tôi một chút được không? | h
+ex: 我不會做甜點，你可不可以教教我？ | Wǒ bú huì zuò tiándiǎn, nǐ kě bu kěyǐ jiāo jiāo wǒ? | Tôi không biết làm đồ ngọt, bạn có thể dạy tôi không? | h
+qa: 我們今天晚上去哪裡吃飯？ | Wǒmen jīntiān wǎnshang qù nǎlǐ chī fàn? | Tối nay chúng ta đi đâu ăn cơm?
+ a: 我想（一）想。 | Wǒ xiǎng (yì) xiǎng. | Để tôi nghĩ một chút.
+qa: 你週末做什麼？ | Nǐ zhōumò zuò shénme? | Cuối tuần bạn làm gì?
+ a: 在家看看書，喝喝咖啡，也去學校打打籃球。 | Zài jiā kàn kàn shū, hē hē kāfēi, yě qù xuéxiào dǎ dǎ lánqiú. | Ở nhà đọc sách, uống cà phê, cũng đến trường chơi bóng rổ.
+
+#3
+u: Khi kể lại điều mình nghe người khác nói, không phải mình tận mắt thấy.
+ex: 聽說那家牛肉麵很好吃。 | Tīngshuō nà jiā niúròumiàn hěn hǎochī. | Nghe nói mì bò quán đó rất ngon. | k
+qa: 你聽說了嗎？他們學校在山上。 | Nǐ tīngshuō le ma? Tāmen xuéxiào zài shān shàng. | Bạn nghe nói chưa? Trường của họ ở trên núi.
+ a: 聽說了，風景很漂亮。 | Tīngshuō le, fēngjǐng hěn piàoliang. | Nghe nói rồi, phong cảnh rất đẹp.
+
+@L 12
+#0
+u: Khi miêu tả ở một nơi có cái gì, có ai: gần nhà có thư viện, dưới lầu có cửa hàng. Nơi chốn đứng đầu câu.
+nt: So sánh: 圖書館在學校後面 (biết rồi, hỏi nó ở đâu) / 學校後面有圖書館 (ở sau trường có gì).
+ex: 那棟大樓（的）前面有很多人。 | Nà dòng dàlóu (de) qiánmiàn yǒu hěn duō rén. | Phía trước tòa nhà đó có rất nhiều người. | k
+ex: 山上有兩家很有名的咖啡店。 | Shān shàng yǒu liǎng jiā hěn yǒumíng de kāfēi diàn. | Trên núi có hai quán cà phê rất nổi tiếng. | k
+ex: 教室裡面沒有學生。 | Jiàoshì lǐmiàn méiyǒu xuéshēng. | Trong lớp học không có học sinh. | p
+qa: 你家附近有海嗎？ | Nǐ jiā fùjìn yǒu hǎi ma? | Gần nhà bạn có biển không?
+ a: 有，我家附近有海。 | Yǒu, wǒ jiā fùjìn yǒu hǎi. | Có, gần nhà tôi có biển.
+ a: 沒有，我家附近沒有海。 | Méiyǒu, wǒ jiā fùjìn méiyǒu hǎi. | Không, gần nhà tôi không có biển.
+qa: 學校後面有沒有好吃的牛肉麵店？ | Xuéxiào hòumiàn yǒu méiyǒu hǎochī de niúròumiàn diàn? | Phía sau trường có quán mì bò ngon không?
+ a: 有一家，很便宜也很好吃。 | Yǒu yì jiā, hěn piányí yě hěn hǎochī. | Có một quán, rất rẻ và rất ngon.
+
+#1
+u: Khi nói làm việc gì ở đâu. Nơi chốn với 在 đứng trước động từ (ngược tiếng Việt).
+nt: Sai (kiểu tiếng Việt): 我做飯在家 → Đúng: 我在家做飯.
+nt: 到 + nơi + V: đi đến nơi đó để làm việc gì. 在 + nơi + V: làm việc tại nơi đó.
+ex: 他和他朋友到七樓的教室上網。 | Tā hé tā péngyǒu dào qī lóu de jiàoshì shàngwǎng. | Anh ấy và bạn đến phòng học tầng bảy lên mạng. | k
+ex: 他現在不在宿舍看書。 | Tā xiànzài bú zài sùshè kàn shū. | Bây giờ anh ấy không đọc sách ở ký túc xá. | p
+qa: 你們在哪裡打籃球？ | Nǐmen zài nǎlǐ dǎ lánqiú? | Các bạn chơi bóng rổ ở đâu?
+ a: 我們在學校旁邊的公園打籃球。 | Wǒmen zài xuéxiào pángbiān de gōngyuán dǎ lánqiú. | Chúng tôi chơi bóng rổ ở công viên cạnh trường.
+qa: 你常在哪裡吃午飯？ | Nǐ cháng zài nǎlǐ chī wǔfàn? | Bạn thường ăn trưa ở đâu?
+ a: 我常在學校的餐廳吃午飯。 | Wǒ cháng zài xuéxiào de cāntīng chī wǔfàn. | Tôi thường ăn trưa ở nhà ăn của trường.
+
+#2
+u: Khi muốn phủ nhận một ý mà người kia nghĩ, rồi nói lại cho đúng. Cũng dùng để nói nhẹ đi ý tiêu cực: 不是很貴 (không đắt lắm).
+ex: 他不是點大碗的牛肉麵，他點小碗的。 | Tā bú shì diǎn dà wǎn de niúròumiàn, tā diǎn xiǎo wǎn de. | Anh ấy không phải gọi mì bò bát lớn, anh ấy gọi bát nhỏ. | k
+ex: 我不是不來，我週末來。 | Wǒ bú shì bù lái, wǒ zhōumò lái. | Không phải tôi không đến, cuối tuần tôi đến. | k
+ex: 我不是不喜歡吃牛肉麵，可是這家的牛肉麵太辣了。 | Wǒ bú shì bù xǐhuān chī niúròumiàn, kěshì zhè jiā de niúròumiàn tài là le. | Không phải tôi không thích ăn mì bò, nhưng mì bò quán này cay quá. | k
+qa: 明華覺得那支手機很貴，你呢？ | Mínghuá juéde nà zhī shǒujī hěn guì, nǐ ne? | Minh Hoa thấy chiếc điện thoại đó rất đắt, còn bạn?
+ a: 我覺得不是很貴。 | Wǒ juéde bú shì hěn guì. | Tôi thấy không đắt lắm.
+qa: 餐廳在學校裡面嗎？ | Cāntīng zài xuéxiào lǐmiàn ma? | Nhà hàng ở trong trường à?
+ a: 不是在學校裡面，在學校外面。 | Bú shì zài xuéxiào lǐmiàn, zài xuéxiào wàimiàn. | Không phải ở trong trường, ở ngoài trường.
+
+#3
+u: Khi đếm hoặc chỉ tòa nhà.
+qa: 你們的教室在哪棟大樓？ | Nǐmen de jiàoshì zài nǎ dòng dàlóu? | Phòng học của các bạn ở tòa nhà nào?
+ a: 在旁邊的那棟大樓。 | Zài pángbiān de nà dòng dàlóu. | Ở tòa nhà bên cạnh kia.

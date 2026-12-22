@@ -1,0 +1,206 @@
+@L 5
+#0
+u: Khi nói việc gì xảy ra lúc nào: hôm nay, ngày mai, cuối tuần, buổi sáng. Từ thời gian đặt ở đầu câu hoặc ngay sau chủ ngữ, trước động từ.
+nt: Sai (theo kiểu tiếng Việt): 我們看電影今天 → Đúng: 我們今天看電影.
+nt: Nhiều mốc thời gian thì xếp từ lớn đến nhỏ: 明天早上 (sáng mai), 週末晚上.
+ex: 你明天想去游泳嗎？ | Nǐ míngtiān xiǎng qù yóuyǒng ma? | Ngày mai bạn muốn đi bơi không? | h
+ex: 明天你想做什麼？ | Míngtiān nǐ xiǎng zuò shénme? | Ngày mai bạn muốn làm gì? | h
+qa: 明天你想做什麼？ | Míngtiān nǐ xiǎng zuò shénme? | Ngày mai bạn muốn làm gì?
+ a: 明天我想去看電影。 | Míngtiān wǒ xiǎng qù kàn diànyǐng. | Ngày mai tôi muốn đi xem phim.
+qa: 週末你常做什麼？ | Zhōumò nǐ cháng zuò shénme? | Cuối tuần bạn thường làm gì?
+ a: 週末我常去打籃球。 | Zhōumò wǒ cháng qù dǎ lánqiú. | Cuối tuần tôi thường đi chơi bóng rổ.
+
+#1
+u: Khi nói đi đâu đó để làm một việc: đi xem phim, đi bơi, đi ăn. 去 đứng ngay trước động từ chỉ mục đích.
+nt: Phủ định đặt 不 trước 去: 我不去打籃球.
+ex: 他去踢足球。 | Tā qù tī zúqiú. | Anh ấy đi đá bóng. | k
+ex: 我們和老師都去看電影。 | Wǒmen hé lǎoshī dōu qù kàn diànyǐng. | Chúng tôi và thầy giáo đều đi xem phim. | k
+ex: 我不去打籃球。 | Wǒ bú qù dǎ lánqiú. | Tôi không đi chơi bóng rổ. | p
+ex: 你要去看電影嗎？ | Nǐ yào qù kàn diànyǐng ma? | Bạn có muốn đi xem phim không? | h
+ex: 他不去打棒球嗎？ | Tā bú qù dǎ bàngqiú ma? | Anh ấy không đi chơi bóng chày à? | h
+qa: 你們常去吃越南菜嗎？ | Nǐmen cháng qù chī Yuènán cài ma? | Các bạn có hay đi ăn món Việt không?
+ a: 常去，我們很喜歡吃越南菜。 | Cháng qù, wǒmen hěn xǐhuān chī Yuènán cài. | Hay đi, chúng tôi rất thích ăn món Việt.
+ a: 不常去。 | Bù cháng qù. | Không hay đi lắm.
+qa: 你要去看電影嗎？ | Nǐ yào qù kàn diànyǐng ma? | Bạn có muốn đi xem phim không?
+ a: 要，我們一起去吧。 | Yào, wǒmen yìqǐ qù ba. | Có, chúng ta cùng đi nhé.
+
+#2
+u: Khi muốn nói, đánh giá hoặc giải thích về một sự vật trước rồi mới bình luận. Đặc biệt khi tân ngữ gồm nhiều thứ (哥哥、姐姐) thì đưa lên đầu và thêm 都.
+nt: Chủ đề đặt đầu câu, sau đó là dấu phẩy, rồi đến chủ ngữ + động từ.
+ex: 這張照片，我覺得很好看。 | Zhè zhāng zhàopiàn, wǒ juéde hěn hǎokàn. | Tấm ảnh này, tôi thấy rất đẹp. | k
+ex: 中國菜，我都喜歡吃。 | Zhōngguó cài, wǒ dōu xǐhuān chī. | Món Trung Quốc, tôi đều thích ăn. | k
+qa: 臺灣人喜歡喝烏龍茶嗎？ | Táiwān rén xǐhuān hē wūlóngchá ma? | Người Đài Loan có thích uống trà ô long không?
+ a: 烏龍茶，臺灣人都喜歡喝。 | Wūlóngchá, Táiwān rén dōu xǐhuān hē. | Trà ô long thì người Đài Loan đều thích uống.
+qa: 你有哥哥、姐姐嗎？ | Nǐ yǒu gēge, jiějie ma? | Bạn có anh trai, chị gái không?
+ a: 哥哥、姐姐，我都沒有。 | Gēge, jiějie, wǒ dōu méiyǒu. | Anh trai, chị gái, tôi đều không có.
+qa: 你想看美國電影還是臺灣電影？ | Nǐ xiǎng kàn Měiguó diànyǐng háishì Táiwān diànyǐng? | Bạn muốn xem phim Mỹ hay phim Đài Loan?
+ a: 美國電影、臺灣電影，我都想看。 | Měiguó diànyǐng, Táiwān diànyǐng, wǒ dōu xiǎng kàn. | Phim Mỹ, phim Đài Loan, tôi đều muốn xem.
+
+#3
+u: Khi muốn nói "cũng", "đều", "thường". Cả ba đều là phó từ, đứng sau chủ ngữ, trước động từ.
+nt: Khi đi cùng nhau, 也 đứng đầu: 也都, 也常, 也都常.
+nt: Phủ định: 也 đứng trước 不/沒 (也不); 常 đứng sau 不 (不常); 都 đứng trước hoặc sau đều được nhưng nghĩa khác (都不 = tất cả không; 不都 = không phải tất cả).
+ex: 我是美國人，他也是美國人。 | Wǒ shì Měiguó rén, tā yě shì Měiguó rén. | Tôi là người Mỹ, anh ấy cũng là người Mỹ. | k
+ex: 你常喝咖啡，我也常喝咖啡。 | Nǐ cháng hē kāfēi, wǒ yě cháng hē kāfēi. | Bạn hay uống cà phê, tôi cũng hay uống cà phê. | k
+ex: 我沒有弟弟，也沒有妹妹。 | Wǒ méiyǒu dìdi, yě méiyǒu mèimei. | Tôi không có em trai, cũng không có em gái. | p
+ex: 他們不都是美國人。 | Tāmen bù dōu shì Měiguó rén. | Họ không phải ai cũng là người Mỹ. | p
+qa: 你常看電影嗎？ | Nǐ cháng kàn diànyǐng ma? | Bạn có hay xem phim không?
+ a: 我常看電影。 | Wǒ cháng kàn diànyǐng. | Tôi hay xem phim.
+ a: 我不常看電影。 | Wǒ bù cháng kàn diànyǐng. | Tôi không hay xem phim.
+qa: 他不喜歡看電影，你呢？ | Tā bù xǐhuān kàn diànyǐng, nǐ ne? | Anh ấy không thích xem phim, còn bạn?
+ a: 我也不喜歡看電影。 | Wǒ yě bù xǐhuān kàn diànyǐng. | Tôi cũng không thích xem phim.
+
+#4
+u: Khi rủ rê, đề nghị nhẹ nhàng: "... nhé", "... đi". Thường dùng với 我們 khi muốn rủ cả nhóm.
+ex: 今天晚上我們去看臺灣電影吧！ | Jīntiān wǎnshang wǒmen qù kàn Táiwān diànyǐng ba! | Tối nay chúng ta đi xem phim Đài Loan nhé! | k
+qa: 我們去喝咖啡還是喝茶？ | Wǒmen qù hē kāfēi háishì hē chá? | Chúng ta đi uống cà phê hay uống trà?
+ a: 我們去喝咖啡吧。 | Wǒmen qù hē kāfēi ba. | Chúng ta đi uống cà phê đi.
+qa: 週末我們去打籃球，好不好？ | Zhōumò wǒmen qù dǎ lánqiú, hǎo bu hǎo? | Cuối tuần chúng ta đi chơi bóng rổ, được không?
+ a: 我不喜歡打籃球，我們打網球吧！ | Wǒ bù xǐhuān dǎ lánqiú, wǒmen dǎ wǎngqiú ba! | Tôi không thích bóng rổ, chúng ta chơi quần vợt đi!
+
+#5
+u: Khi đưa ra một đề nghị rồi hỏi ý kiến người nghe: "... thấy sao?", "... được không?". Cũng dùng để hỏi nhận xét: 這部電影怎麼樣？
+qa: 我們早上去踢足球，怎麼樣？ | Wǒmen zǎoshang qù tī zúqiú, zěnmeyàng? | Buổi sáng chúng ta đi đá bóng, thấy sao?
+ a: 好啊！ | Hǎo a! | Được đấy!
+ a: 早上我不行，晚上怎麼樣？ | Zǎoshang wǒ bù xíng, wǎnshang zěnmeyàng? | Buổi sáng tôi không được, buổi tối thì sao?
+qa: 你覺得踢足球怎麼樣？ | Nǐ juéde tī zúqiú zěnmeyàng? | Bạn thấy đá bóng thế nào?
+ a: 我覺得踢足球很好玩。 | Wǒ juéde tī zúqiú hěn hǎowán. | Tôi thấy đá bóng rất vui.
+
+@L 6
+#0
+u: Khi đưa ra hai (hoặc nhiều) khả năng và hỏi người nghe chọn cái nào: "A hay B?".
+nt: Câu có 還是 đã là câu hỏi, không thêm 嗎.
+nt: Trả lời bằng cách chọn một: 我要喝茶. Hoặc chọn cả hai: 我都想.
+qa: 你要喝茶還是喝咖啡？ | Nǐ yào hē chá háishì hē kāfēi? | Bạn muốn uống trà hay cà phê?
+ a: 我要喝茶。 | Wǒ yào hē chá. | Tôi muốn uống trà.
+qa: 你想看美國電影還是臺灣電影？ | Nǐ xiǎng kàn Měiguó diànyǐng háishì Táiwān diànyǐng? | Bạn muốn xem phim Mỹ hay phim Đài Loan?
+ a: 我想看臺灣電影。 | Wǒ xiǎng kàn Táiwān diànyǐng. | Tôi muốn xem phim Đài Loan.
+ a: 我都想看。 | Wǒ dōu xiǎng kàn. | Tôi đều muốn xem.
+
+#1
+u: Khi nói mong muốn, dự định của mình: muốn ăn, muốn đi, muốn xem.
+nt: 想 nhẹ nhàng hơn 要. 要 thể hiện ý định chắc chắn hơn.
+ex: 我想去看電影。 | Wǒ xiǎng qù kàn diànyǐng. | Tôi muốn đi xem phim. | k
+ex: 你想吃什麼？ | Nǐ xiǎng chī shénme? | Bạn muốn ăn gì? | h
+qa: 你想不想去看電影？ | Nǐ xiǎng bu xiǎng qù kàn diànyǐng? | Bạn có muốn đi xem phim không?
+ a: 想，我很想去。 | Xiǎng, wǒ hěn xiǎng qù. | Muốn, tôi rất muốn đi.
+ a: 不想，我想在家看書。 | Bù xiǎng, wǒ xiǎng zài jiā kàn shū. | Không muốn, tôi muốn ở nhà đọc sách.
+
+#2
+u: Khi rủ ai đó và muốn hỏi họ có đồng ý không. Giống 怎麼樣 nhưng thiên về câu trả lời "được" hoặc "không được".
+nt: Đồng ý: 好啊！ / 好！ Từ chối lịch sự: 對不起，我沒空。
+qa: 今天晚上我們去看電影，好不好？ | Jīntiān wǎnshang wǒmen qù kàn diànyǐng, hǎo bu hǎo? | Tối nay chúng ta đi xem phim, được không?
+ a: 好啊！ | Hǎo a! | Được thôi!
+ a: 對不起，今天晚上我不能去。 | Duìbuqǐ, jīntiān wǎnshang wǒ bù néng qù. | Xin lỗi, tối nay tôi không đi được.
+
+#3
+u: Khi muốn nói cùng nhau làm việc gì, hoặc rủ người khác cùng làm.
+nt: 一起 đứng trước động từ. Người đi cùng đặt trước 一起: 我和朋友一起去.
+ex: 我們一起去看電影吧！ | Wǒmen yìqǐ qù kàn diànyǐng ba! | Chúng ta cùng đi xem phim nhé! | k
+qa: 晚上要不要一起吃晚飯？ | Wǎnshang yào bu yào yìqǐ chī wǎnfàn? | Tối nay có muốn cùng ăn tối không?
+ a: 好啊，我們一起去吃越南菜吧。 | Hǎo a, wǒmen yìqǐ qù chī Yuènán cài ba. | Được đấy, chúng ta cùng đi ăn món Việt nhé.
+
+#4
+u: Khi nói làm một việc thì có thể đạt được điều gì, hoặc một việc là được, khả thi.
+nt: Ở bài 14, 可以 còn có nghĩa "được phép".
+ex: 我們可以一起去看電影。 | Wǒmen kěyǐ yìqǐ qù kàn diànyǐng. | Chúng ta có thể cùng đi xem phim. | k
+qa: 看電影可以學中文嗎？ | Kàn diànyǐng kěyǐ xué Zhōngwén ma? | Xem phim có thể học tiếng Trung không?
+ a: 可以，看臺灣電影可以學中文。 | Kěyǐ, kàn Táiwān diànyǐng kěyǐ xué Zhōngwén. | Có thể, xem phim Đài Loan có thể học tiếng Trung.
+
+@L 7
+#0
+u: Khi mua hàng, gọi đồ: một ly cà phê, ba miếng bánh, hai cái bánh bao. Số từ hoặc 這/那/哪 đứng trước lượng từ.
+nt: 一杯 đọc yì bēi; 一個 đọc yí ge; 一塊 đọc yí kuài.
+ex: 一杯咖啡 | yì bēi kāfēi | một ly cà phê | k
+ex: 三塊蛋糕 | sān kuài dàngāo | ba miếng bánh ga-tô | k
+ex: 這三塊蛋糕 | zhè sān kuài dàngāo | ba miếng bánh này | k
+qa: 你要幾杯咖啡？ | Nǐ yào jǐ bēi kāfēi? | Bạn muốn mấy ly cà phê?
+ a: 我要兩杯咖啡。 | Wǒ yào liǎng bēi kāfēi. | Tôi muốn hai ly cà phê.
+qa: 你要哪一杯咖啡？ | Nǐ yào nǎ yì bēi kāfēi? | Bạn muốn ly cà phê nào?
+ a: 我要這杯熱的。 | Wǒ yào zhè bēi rè de. | Tôi muốn ly nóng này.
+
+#1
+u: Khi nhờ ai làm giúp việc gì (請幫我 …), hoặc kể ai làm việc gì cho ai.
+nt: Sai: 他幫我不微波包子 → Đúng: 他不幫我微波包子 (不 đặt trước 幫).
+ex: 請幫我買一杯咖啡。 | Qǐng bāng wǒ mǎi yì bēi kāfēi. | Làm ơn mua giúp tôi một ly cà phê. | k
+ex: 姐姐不幫弟弟買咖啡。 | Jiějie bù bāng dìdi mǎi kāfēi. | Chị không mua cà phê giúp em trai. | p
+ex: 他幫你照相嗎？ | Tā bāng nǐ zhàoxiàng ma? | Anh ấy chụp ảnh giúp bạn à? | h
+ex: 誰能幫安同微波包子？ | Shéi néng bāng Āntóng wēibō bāozi? | Ai có thể hâm nóng bánh bao giúp An Đồng? | h
+qa: 你可以幫我照相嗎？ | Nǐ kěyǐ bāng wǒ zhàoxiàng ma? | Bạn có thể chụp ảnh giúp tôi không?
+ a: 好，沒問題。 | Hǎo, méi wèntí. | Được, không vấn đề gì.
+qa: 你幫不幫他買手機？ | Nǐ bāng bu bāng tā mǎi shǒujī? | Bạn có mua điện thoại giúp anh ấy không?
+ a: 幫，我明天幫他買。 | Bāng, wǒ míngtiān bāng tā mǎi. | Có, ngày mai tôi mua giúp anh ấy.
+ a: 不幫，他自己買。 | Bù bāng, tā zìjǐ mǎi. | Không, anh ấy tự mua.
+
+#2
+u: Khi hỏi giá lúc mua hàng, tính tiền.
+nt: Nói giá: số + 塊 (đồng). Khi nói có thể bỏ 錢: 八十塊.
+ex: 這兩杯咖啡一共多少錢？ | Zhè liǎng bēi kāfēi yígòng duōshǎo qián? | Hai ly cà phê này tổng cộng bao nhiêu tiền? | h
+qa: 一杯咖啡多少錢？ | Yì bēi kāfēi duōshǎo qián? | Một ly cà phê bao nhiêu tiền?
+ a: 一杯八十塊。 | Yì bēi bāshí kuài. | Một ly 80 đồng.
+qa: 請問一共多少錢？ | Qǐngwèn yígòng duōshǎo qián? | Xin hỏi tổng cộng bao nhiêu tiền?
+ a: 一共一百二十塊。 | Yígòng yìbǎi èrshí kuài. | Tổng cộng 120 đồng.
+
+#3
+u: Khi nhân viên hỏi khách chọn cỡ ly, mang đi hay dùng tại chỗ, nóng hay lạnh.
+qa: 你要大杯、中杯還是小杯？ | Nǐ yào dà bēi, zhōng bēi háishì xiǎo bēi? | Bạn muốn ly lớn, ly vừa hay ly nhỏ?
+ a: 我要中杯。 | Wǒ yào zhōng bēi. | Tôi muốn ly vừa.
+qa: 請問外帶還是內用？ | Qǐngwèn wàidài háishì nèiyòng? | Xin hỏi mang đi hay dùng tại đây?
+ a: 外帶，謝謝。 | Wàidài, xièxie. | Mang đi, cảm ơn.
+ a: 內用。 | Nèiyòng. | Dùng tại đây.
+
+@L 8
+#0
+u: Khi danh từ đã nhắc đến hoặc cả hai người đều biết đang nói gì, chỉ cần nói "cái mới", "cái nóng", "cái to" bằng Tính từ + 的.
+ex: 你的手機不是新的。 | Nǐ de shǒujī bú shì xīn de. | Điện thoại của bạn không phải cái mới. | p
+ex: 房子很貴，我不買大的。 | Fángzi hěn guì, wǒ bù mǎi dà de. | Nhà rất đắt, tôi không mua cái lớn. | p
+ex: 咖啡，你要熱的嗎？ | Kāfēi, nǐ yào rè de ma? | Cà phê, bạn muốn ly nóng không? | h
+qa: 你要買新手機還是舊手機？ | Nǐ yào mǎi xīn shǒujī háishì jiù shǒujī? | Bạn muốn mua điện thoại mới hay cũ?
+ a: 我要新的，不要舊的。 | Wǒ yào xīn de, bú yào jiù de. | Tôi muốn cái mới, không muốn cái cũ.
+qa: 新手機貴不貴？ | Xīn shǒujī guì bu guì? | Điện thoại mới có đắt không?
+ a: 新的很貴。 | Xīn de hěn guì. | Cái mới rất đắt.
+qa: 手機，他買不買舊的？ | Shǒujī, tā mǎi bu mǎi jiù de? | Điện thoại, anh ấy có mua cái cũ không?
+ a: 不買，他要買新的。 | Bù mǎi, tā yào mǎi xīn de. | Không mua, anh ấy muốn mua cái mới.
+
+#1
+u: Khi phàn nàn hoặc cảm thán một mức độ vượt quá: đắt quá, nóng quá, xa quá. Đôi khi dùng để khen: 太好了！
+nt: Thường đủ cả 太 và 了. Phủ định 不太 + Tính từ = không ... lắm (không có 了): 不太貴.
+ex: 太大了。 | Tài dà le. | To quá. | k
+ex: 太熱了。 | Tài rè le. | Nóng quá. | k
+ex: 這支手機不太貴。 | Zhè zhī shǒujī bú tài guì. | Chiếc điện thoại này không đắt lắm. | p
+qa: 一萬五千塊，你覺得貴不貴？ | Yí wàn wǔqiān kuài, nǐ juéde guì bu guì? | 15.000 đồng, bạn thấy có đắt không?
+ a: 太貴了！ | Tài guì le! | Đắt quá!
+ a: 不太貴。 | Bú tài guì. | Không đắt lắm.
+
+#2
+u: Khi nói con số xấp xỉ "hơn ...": hơn hai mươi người, hơn năm đồng.
+nt: Số tròn (10, 20, 100, 1000...): Số + 多 + Lượng từ (二十多個人). Số 1-9: Số + Lượng từ + 多 (五塊多).
+ex: 一千多支手機 | yìqiān duō zhī shǒujī | hơn một nghìn chiếc điện thoại | k
+ex: 五百多個包子 | wǔbǎi duō ge bāozi | hơn năm trăm cái bánh bao | k
+ex: 三萬四千多塊錢 | sān wàn sìqiān duō kuài qián | hơn 34.000 đồng | k
+ex: 一塊多（錢） | yí kuài duō (qián) | hơn một đồng | k
+qa: 那支手機多少錢？ | Nà zhī shǒujī duōshǎo qián? | Chiếc điện thoại kia bao nhiêu tiền?
+ a: 一萬五千多。 | Yí wàn wǔqiān duō. | Hơn 15.000.
+qa: 你們學校有多少學生？ | Nǐmen xuéxiào yǒu duōshǎo xuéshēng? | Trường bạn có bao nhiêu học sinh?
+ a: 我們學校有兩千多個學生。 | Wǒmen xuéxiào yǒu liǎngqiān duō ge xuéshēng. | Trường tôi có hơn hai nghìn học sinh.
+
+#3
+u: Khi nói có khả năng hoặc điều kiện để làm việc gì: điện thoại có thể lên mạng, có thể chụp ảnh; hôm nay có thể đến hay không.
+nt: 會: biết (do học mà có). 能: có khả năng, điều kiện cho phép. 可以: được phép, có thể.
+ex: 新手機能上網。 | Xīn shǒujī néng shàngwǎng. | Điện thoại mới có thể lên mạng. | k
+ex: 誰的手機不能照相？ | Shéi de shǒujī bù néng zhàoxiàng? | Điện thoại của ai không chụp ảnh được? | h
+qa: 你的手機能不能照相？ | Nǐ de shǒujī néng bu néng zhàoxiàng? | Điện thoại của bạn có chụp ảnh được không?
+ a: 能，我的手機能照相，也能上網。 | Néng, wǒ de shǒujī néng zhàoxiàng, yě néng shàngwǎng. | Được, điện thoại của tôi chụp ảnh được, cũng lên mạng được.
+ a: 不能，我的手機太舊了。 | Bù néng, wǒ de shǒujī tài jiù le. | Không được, điện thoại của tôi cũ quá.
+qa: 舊的能不能上網？ | Jiù de néng bu néng shàngwǎng? | Cái cũ có lên mạng được không?
+ a: 舊的不能上網。 | Jiù de bù néng shàngwǎng. | Cái cũ không lên mạng được.
+
+#4
+u: Khi đếm hoặc chỉ điện thoại, bút (支) và chủng loại (種).
+ex: 十支手機 | shí zhī shǒujī | mười chiếc điện thoại | k
+ex: 三種水果 | sān zhǒng shuǐguǒ | ba loại trái cây | k
+ex: 那三支手機太舊了。 | Nà sān zhī shǒujī tài jiù le. | Ba chiếc điện thoại kia cũ quá rồi. | k
+qa: 哪種手機不貴？ | Nǎ zhǒng shǒujī bú guì? | Loại điện thoại nào không đắt?
+ a: 這種手機不貴。 | Zhè zhǒng shǒujī bú guì. | Loại điện thoại này không đắt.
+qa: 你有幾支手機？ | Nǐ yǒu jǐ zhī shǒujī? | Bạn có mấy chiếc điện thoại?
+ a: 我有一支手機。 | Wǒ yǒu yì zhī shǒujī. | Tôi có một chiếc điện thoại.

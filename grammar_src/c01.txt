@@ -1,0 +1,230 @@
+@L 1
+#0
+u: Gặp ai đó lần đầu trong ngày, lúc vào lớp, gặp khách. Với bạn bè, người nhỏ tuổi hơn: 你好. Với thầy cô, người lớn tuổi, khách hàng, sếp: 您好. Chào cả nhóm: 大家好 hoặc 你們好.
+nt: Đáp lại lời chào chỉ cần chào lại đúng câu đó: A nói 你好, B cũng nói 你好.
+nt: Không nói 你很好 để chào, vì 你很好 nghĩa là "bạn rất tốt".
+ex: 同學們好！ | Tóngxuémen hǎo! | Chào các bạn! | k
+ex: 您好！認識您我很高興。 | Nín hǎo! Rènshì nín wǒ hěn gāoxìng. | Xin chào! Rất vui được làm quen với ông/bà. | k
+ex: 老闆，您好！ | Lǎobǎn, nín hǎo! | Chào ông chủ ạ! | k
+qa: 你好！ | Nǐ hǎo! | Chào bạn!
+ a: 你好！ | Nǐ hǎo! | Chào bạn!
+qa: 李老師，您好！ | Lǐ lǎoshī, nín hǎo! | Em chào thầy Lý ạ!
+ a: 你好！ | Nǐ hǎo! | Chào em!
+ a: 同學們好！ | Tóngxuémen hǎo! | Chào các em!
+
+#1
+u: Khi muốn hỏi câu có/không: "... phải không?", "... à?". Đây là cách hỏi dễ nhất, chỉ cần thêm 嗎 vào cuối câu kể.
+nt: Câu đã có từ để hỏi (什麼, 誰, 哪裡, 幾...) thì không thêm 嗎.
+nt: Trả lời ngắn: lấy động từ chính của câu hỏi. Đồng ý: 是。 / 來。 Không đồng ý: 不是。 / 不來。
+ex: 你好嗎？ | Nǐ hǎo ma? | Bạn khỏe không? | h
+ex: 他是日本人嗎？ | Tā shì Rìběn rén ma? | Anh ấy là người Nhật à? | h
+qa: 你是王先生嗎？ | Nǐ shì Wáng xiānshēng ma? | Anh là anh Vương phải không?
+ a: 是，我是王先生。 | Shì, wǒ shì Wáng xiānshēng. | Vâng, tôi là anh Vương.
+ a: 不是，我姓李。 | Bú shì, wǒ xìng Lǐ. | Không phải, tôi họ Lý.
+qa: 你好嗎？ | Nǐ hǎo ma? | Bạn khỏe không?
+ a: 我很好，謝謝。 | Wǒ hěn hǎo, xièxie. | Tôi rất khỏe, cảm ơn.
+qa: 他不姓陳嗎？ | Tā bú xìng Chén ma? | Anh ấy không họ Trần à?
+ a: 不姓陳，他姓王。 | Bú xìng Chén, tā xìng Wáng. | Không họ Trần, anh ấy họ Vương.
+
+#2
+u: Khi muốn nói "không" với một hành động, một sự thật hoặc một ý muốn ở hiện tại, tương lai: không là, không họ, không đến, không uống.
+nt: 不 đọc thanh 4 (bù). Khi đứng trước một chữ thanh 4 thì đổi thành thanh 2: 不是 bú shì, 不要 bú yào.
+nt: Phủ định của 有 không dùng 不 mà dùng 沒: 沒有.
+ex: 我不是日本人。 | Wǒ bú shì Rìběn rén. | Tôi không phải người Nhật. | p
+ex: 他不來臺灣。 | Tā bù lái Táiwān. | Anh ấy không đến Đài Loan. | p
+qa: 他是不是李先生？ | Tā shì bú shì Lǐ xiānshēng? | Anh ấy có phải là anh Lý không?
+ a: 不是，他不是李先生。 | Bú shì, tā bú shì Lǐ xiānshēng. | Không phải, anh ấy không phải anh Lý.
+ a: 是，他是李先生。 | Shì, tā shì Lǐ xiānshēng. | Phải, anh ấy là anh Lý.
+qa: 他來不來臺灣？ | Tā lái bu lái Táiwān? | Anh ấy có đến Đài Loan không?
+ a: 來。 | Lái. | Có (đến).
+ a: 不來。 | Bù lái. | Không (đến).
+
+#3
+u: Khi tự giới thiệu hoặc giới thiệu người khác lần đầu gặp mặt.
+nt: Hỏi họ lịch sự: 您貴姓？ Trả lời: 我姓王。 Không trả lời 我貴姓王.
+nt: 叫 + tên riêng hoặc cả họ tên: 我叫開文 / 我叫王開文.
+ex: 我姓陳，叫陳月美。 | Wǒ xìng Chén, jiào Chén Yuèměi. | Tôi họ Trần, tên là Trần Nguyệt Mỹ. | k
+ex: 他不姓李，他姓王。 | Tā bú xìng Lǐ, tā xìng Wáng. | Anh ấy không họ Lý, anh ấy họ Vương. | p
+qa: 請問您貴姓？ | Qǐngwèn nín guìxìng? | Xin hỏi ông/bà họ gì ạ?
+ a: 我姓王，叫王開文。 | Wǒ xìng Wáng, jiào Wáng Kāiwén. | Tôi họ Vương, tên là Vương Khai Văn.
+qa: 他姓什麼？ | Tā xìng shénme? | Anh ấy họ gì?
+ a: 他姓李。 | Tā xìng Lǐ. | Anh ấy họ Lý.
+
+@L 2
+#0
+u: Khi hỏi có/không mà muốn câu hỏi tự nhiên, trực tiếp hơn 嗎. Dùng với động từ (要, 喝, 是, 來) và tính từ (好, 貴).
+nt: Không nói 你要不要喝咖啡嗎？ (đã có A不A thì bỏ 嗎).
+nt: Chữ 不 ở giữa đọc nhẹ: 是不是 shì bu shì, 來不來 lái bu lái.
+ex: 他喝不喝咖啡？ | Tā hē bu hē kāfēi? | Anh ấy có uống cà phê không? | h
+ex: 你是不是日本人？ | Nǐ shì bu shì Rìběn rén? | Bạn có phải người Nhật không? | h
+qa: 你要不要喝咖啡？ | Nǐ yào bu yào hē kāfēi? | Bạn có muốn uống cà phê không?
+ a: 要，我要喝咖啡。 | Yào, wǒ yào hē kāfēi. | Có, tôi muốn uống cà phê.
+ a: 不要，謝謝。 | Bú yào, xièxie. | Không, cảm ơn.
+qa: 你喜不喜歡臺灣？ | Nǐ xǐ bu xǐhuān Táiwān? | Bạn có thích Đài Loan không?
+ a: 喜歡，我很喜歡臺灣。 | Xǐhuān, wǒ hěn xǐhuān Táiwān. | Thích, tôi rất thích Đài Loan.
+qa: 他喝不喝烏龍茶？ | Tā hē bu hē wūlóngchá? | Anh ấy có uống trà ô long không?
+ a: 喝，他喝烏龍茶。 | Hē, tā hē wūlóngchá. | Có, anh ấy uống trà ô long.
+ a: 不喝，他喝咖啡。 | Bù hē, tā hē kāfēi. | Không, anh ấy uống cà phê.
+
+#1
+u: Khi miêu tả, khen, nhận xét: ngon, đẹp, khỏe, đắt. Tính từ làm vị ngữ gần như luôn có 很 đứng trước.
+nt: Không nói 我是好 hay 烏龍茶是好喝.
+nt: Ở đây 很 thường nhẹ nghĩa, không nhất thiết là "rất". Muốn phủ định thì bỏ 很: 不好喝.
+ex: 烏龍茶不好喝。 | Wūlóngchá bù hǎohē. | Trà ô long không ngon. | p
+ex: 你好嗎？ | Nǐ hǎo ma? | Bạn khỏe không? | h
+qa: 你好嗎？ | Nǐ hǎo ma? | Bạn khỏe không?
+ a: 我很好，你呢？ | Wǒ hěn hǎo, nǐ ne? | Tôi khỏe, còn bạn?
+qa: 陳小姐不喜歡喝茶嗎？ | Chén xiǎojiě bù xǐhuān hē chá ma? | Cô Trần không thích uống trà à?
+ a: 陳小姐很喜歡喝茶。 | Chén xiǎojiě hěn xǐhuān hē chá. | Cô Trần rất thích uống trà.
+qa: 烏龍茶好喝嗎？ | Wūlóngchá hǎohē ma? | Trà ô long có ngon không?
+ a: 很好喝。 | Hěn hǎohē. | Rất ngon.
+
+#2
+u: Khi vừa nói về mình (hoặc người A) rồi muốn hỏi lại y như vậy với người B mà không lặp lại cả câu: "còn bạn thì sao?".
+nt: Phải có câu trước làm ngữ cảnh. Nếu đứng một mình, 你呢？ có thể nghĩa là "bạn đâu rồi?".
+ex: 他不喝咖啡，陳小姐呢？ | Tā bù hē kāfēi, Chén xiǎojiě ne? | Anh ấy không uống cà phê, còn cô Trần thì sao? | h
+ex: 王先生是日本人，李先生呢？ | Wáng xiānshēng shì Rìběn rén, Lǐ xiānshēng ne? | Anh Vương là người Nhật, còn anh Lý? | h
+qa: 我要喝茶，你呢？ | Wǒ yào hē chá, nǐ ne? | Tôi muốn uống trà, còn bạn?
+ a: 我也要喝茶。 | Wǒ yě yào hē chá. | Tôi cũng muốn uống trà.
+ a: 我要喝咖啡。 | Wǒ yào hē kāfēi. | Tôi muốn uống cà phê.
+qa: 他是美國人，你呢？ | Tā shì Měiguó rén, nǐ ne? | Anh ấy là người Mỹ, còn bạn?
+ a: 我是越南人。 | Wǒ shì Yuènán rén. | Tôi là người Việt Nam.
+
+#3
+u: Khi làm quen và muốn biết người kia đến từ nước nào.
+nt: 哪 đọc nǎ (hỏi "nào"), khác 那 nà ("kia, đó").
+ex: 他是哪國人？ | Tā shì nǎ guó rén? | Anh ấy là người nước nào? | h
+qa: 你是哪國人？ | Nǐ shì nǎ guó rén? | Bạn là người nước nào?
+ a: 我是越南人。 | Wǒ shì Yuènán rén. | Tôi là người Việt Nam.
+ a: 我是臺灣人。 | Wǒ shì Táiwān rén. | Tôi là người Đài Loan.
+qa: 他是日本人嗎？ | Tā shì Rìběn rén ma? | Anh ấy là người Nhật à?
+ a: 不是，他是美國人。 | Bú shì, tā shì Měiguó rén. | Không, anh ấy là người Mỹ.
+
+#4
+u: Khi hỏi "cái gì", "gì": muốn biết tên đồ vật, món đồ uống, việc làm.
+nt: Câu trả lời thay 什麼 bằng thông tin, giữ nguyên trật tự: 你要喝什麼？ → 我要喝茶。
+ex: 你喜歡喝什麼茶？ | Nǐ xǐhuān hē shénme chá? | Bạn thích uống trà gì? | h
+qa: 你要喝什麼？ | Nǐ yào hē shénme? | Bạn muốn uống gì?
+ a: 我要喝烏龍茶。 | Wǒ yào hē wūlóngchá. | Tôi muốn uống trà ô long.
+qa: 這是什麼茶？ | Zhè shì shénme chá? | Đây là trà gì?
+ a: 這是烏龍茶。 | Zhè shì wūlóngchá. | Đây là trà ô long.
+
+#+ Cách trả lời câu hỏi có/không
+f: Động từ chính ／ 不 + Động từ chính
+k: 不
+n: Tiếng Trung không có một từ "có / vâng" chung cho mọi câu. Câu trả lời ngắn lấy chính động từ (hoặc tính từ) trong câu hỏi. Đồng ý thì nói động từ đó, không đồng ý thì nói 不 + động từ. Có thể nói thêm cả câu cho đầy đủ.
+u: Khi trả lời câu hỏi với 嗎 hoặc A不A.
+nt: Hỏi bằng 是 → trả lời 是 / 不是. Hỏi bằng 喜歡 → trả lời 喜歡 / 不喜歡. Hỏi bằng 要 → 要 / 不要.
+ex: 是。 | Shì. | Phải. | k
+ex: 不喜歡。 | Bù xǐhuān. | Không thích. | p
+qa: 你喜歡不喜歡喝烏龍茶？ | Nǐ xǐhuān bu xǐhuān hē wūlóngchá? | Bạn có thích uống trà ô long không?
+ a: 不喜歡。 | Bù xǐhuān. | Không thích.
+ a: 喜歡，我很喜歡喝烏龍茶。 | Xǐhuān, wǒ hěn xǐhuān hē wūlóngchá. | Thích, tôi rất thích uống trà ô long.
+qa: 陳小姐是不是美國人？ | Chén xiǎojiě shì bu shì Měiguó rén? | Cô Trần có phải người Mỹ không?
+ a: 不是。 | Bú shì. | Không phải.
+qa: 王先生喝茶嗎？ | Wáng xiānshēng hē chá ma? | Anh Vương có uống trà không?
+ a: 不，他不喝。 | Bù, tā bù hē. | Không, anh ấy không uống.
+qa: 他要不要喝咖啡？ | Tā yào bu yào hē kāfēi? | Anh ấy có muốn uống cà phê không?
+ a: 不要。 | Bú yào. | Không muốn.
+
+@L 3
+#0
+u: Khi nói đồ vật, người thuộc về ai: sách của tôi, ảnh của các bạn, chị của thầy Lý.
+nt: Có thể bỏ 的 với người thân, bạn bè, tổ chức gần gũi: 我媽媽, 我們老師, 我家.
+nt: Thứ tự ngược tiếng Việt: người sở hữu đứng trước. "Sách của tôi" = 我的書.
+ex: 你們的照片 | nǐmen de zhàopiàn | ảnh của các bạn | k
+ex: 哥哥的老師 | gēge de lǎoshī | thầy giáo của anh trai | k
+ex: 我們老師 | wǒmen lǎoshī | thầy giáo chúng tôi | k
+qa: 這是誰的書？ | Zhè shì shéi de shū? | Đây là sách của ai?
+ a: 這是我的書。 | Zhè shì wǒ de shū. | Đây là sách của tôi.
+ a: 這是李老師的書。 | Zhè shì Lǐ lǎoshī de shū. | Đây là sách của thầy Lý.
+
+#1
+u: Khi muốn miêu tả danh từ bằng tính từ: cô gái xinh đẹp, cà phê ngon, ngôi nhà rất đẹp.
+nt: Tính từ đứng trước danh từ (ngược tiếng Việt): "nhà đẹp" = 漂亮的房子.
+nt: Tính từ một âm tiết thường đi thẳng không cần 的: 好人, 大房子.
+ex: 很好看的房子 | hěn hǎokàn de fángzi | ngôi nhà rất đẹp | k
+qa: 你喜歡什麼樣的房子？ | Nǐ xǐhuān shénme yàng de fángzi? | Bạn thích ngôi nhà như thế nào?
+ a: 我喜歡很漂亮的房子。 | Wǒ xǐhuān hěn piàoliang de fángzi. | Tôi thích ngôi nhà thật đẹp.
+
+#2
+u: Khi nói ai có cái gì (sở hữu) hoặc không có.
+nt: Sai: 我不有 → Đúng: 我沒有.
+ex: 我有很多照片。 | Wǒ yǒu hěn duō zhàopiàn. | Tôi có rất nhiều ảnh. | k
+ex: 他們有好喝的茶。 | Tāmen yǒu hǎohē de chá. | Họ có trà ngon. | k
+ex: 對不起，我們沒有烏龍茶。 | Duìbuqǐ, wǒmen méiyǒu wūlóngchá. | Xin lỗi, chúng tôi không có trà ô long. | p
+ex: 我沒有書。 | Wǒ méiyǒu shū. | Tôi không có sách. | p
+
+#3
+u: Khi hỏi ai đó có hay không có cái gì. Có ba cách hỏi: 有沒有 …？, 有 … 嗎？, 有幾 …？ (hỏi số lượng).
+nt: Không nói 你有沒有書嗎？
+ex: 你們有烏龍茶嗎？ | Nǐmen yǒu wūlóngchá ma? | Các bạn có trà ô long không? | h
+ex: 你們有沒有好喝的咖啡？ | Nǐmen yǒu méiyǒu hǎohē de kāfēi? | Các bạn có cà phê ngon không? | h
+qa: 你有沒有兄弟姐妹？ | Nǐ yǒu méiyǒu xiōngdì jiěmèi? | Bạn có anh chị em không?
+ a: 有，我有一個哥哥。 | Yǒu, wǒ yǒu yí ge gēge. | Có, tôi có một anh trai.
+ a: 沒有，我沒有兄弟姐妹。 | Méiyǒu, wǒ méiyǒu xiōngdì jiěmèi. | Không, tôi không có anh chị em.
+qa: 你們有沒有烏龍茶？ | Nǐmen yǒu méiyǒu wūlóngchá? | Các bạn có trà ô long không?
+ a: 有，請喝。 | Yǒu, qǐng hē. | Có, mời uống.
+ a: 對不起，我們沒有。 | Duìbuqǐ, wǒmen méiyǒu. | Xin lỗi, chúng tôi không có.
+
+#4
+u: Khi nói nhiều người, nhiều vật cùng một tình trạng: "đều". Chủ ngữ phải là số nhiều hoặc nhiều thứ được liệt kê.
+nt: 都 luôn đứng trước động từ, không đứng trước chủ ngữ. Sai: 都我們是美國人.
+nt: 都不: tất cả đều không. 不都: không phải tất cả (có người có, có người không).
+ex: 我們都姓陳。 | Wǒmen dōu xìng Chén. | Chúng tôi đều họ Trần. | k
+ex: 李先生、陳小姐都喜歡喝茶。 | Lǐ xiānshēng, Chén xiǎojiě dōu xǐhuān hē chá. | Anh Lý và cô Trần đều thích uống trà. | k
+ex: 我們都不是美國人。 | Wǒmen dōu bú shì Měiguó rén. | Chúng tôi đều không phải người Mỹ. | p
+ex: 我哥哥、我姐姐都不喜歡照相。 | Wǒ gēge, wǒ jiějie dōu bù xǐhuān zhàoxiàng. | Anh trai và chị gái tôi đều không thích chụp ảnh. | p
+ex: 你的家人都要喝咖啡嗎？ | Nǐ de jiārén dōu yào hē kāfēi ma? | Người nhà bạn đều muốn uống cà phê à? | h
+qa: 你們都是美國人嗎？ | Nǐmen dōu shì Měiguó rén ma? | Các bạn đều là người Mỹ à?
+ a: 是，我們都是美國人。 | Shì, wǒmen dōu shì Měiguó rén. | Vâng, chúng tôi đều là người Mỹ.
+ a: 不，我們都不是美國人。 | Bù, wǒmen dōu bú shì Měiguó rén. | Không, chúng tôi đều không phải người Mỹ.
+ a: 我們不都是美國人，他是日本人。 | Wǒmen bù dōu shì Měiguó rén, tā shì Rìběn rén. | Chúng tôi không phải ai cũng là người Mỹ, anh ấy là người Nhật.
+
+@L 4
+#0
+u: Mỗi khi đếm người hoặc vật: một anh trai, hai tấm ảnh, ba người. Muốn chỉ "cái này, cái kia, cái nào" cũng phải có lượng từ: 這個, 那張, 哪個.
+nt: Sai: 三人, 一哥哥 → Đúng: 三個人, 一個哥哥.
+nt: 個 đọc nhẹ ge. 一個 đọc yí ge (一 đổi sang thanh 2 trước thanh 4 và thanh nhẹ gốc thanh 4).
+ex: 這三個人 | zhè sān ge rén | ba người này | k
+ex: 幾張照片？ | Jǐ zhāng zhàopiàn? | Mấy tấm ảnh? | h
+qa: 你有幾個哥哥？ | Nǐ yǒu jǐ ge gēge? | Bạn có mấy anh trai?
+ a: 我有一個哥哥。 | Wǒ yǒu yí ge gēge. | Tôi có một anh trai.
+qa: 你喜歡哪張照片？ | Nǐ xǐhuān nǎ zhāng zhàopiàn? | Bạn thích tấm ảnh nào?
+ a: 我喜歡這張照片。 | Wǒ xǐhuān zhè zhāng zhàopiàn. | Tôi thích tấm ảnh này.
+
+#1
+u: Khi nói số lượng "hai" trước lượng từ: hai người, hai tấm. Khi đọc số đếm, số điện thoại, số thứ tự thì dùng 二.
+nt: 12 = 十二 (không nói 十兩). 2 giờ = 兩點. Thứ hai = 星期一 (không liên quan).
+ex: 兩個日本人 | liǎng ge Rìběn rén | hai người Nhật | k
+ex: 十二個人 | shí'èr ge rén | mười hai người | k
+qa: 你有幾個妹妹？ | Nǐ yǒu jǐ ge mèimei? | Bạn có mấy em gái?
+ a: 我有兩個妹妹。 | Wǒ yǒu liǎng ge mèimei. | Tôi có hai em gái.
+
+#2
+u: Khi hỏi số lượng mà người hỏi đoán là ít (thường dưới 10): mấy người, mấy tấm ảnh, mấy giờ.
+nt: Số lớn hoặc không đoán được thì dùng 多少: 多少錢, 多少學生.
+qa: 你家有幾個人？ | Nǐ jiā yǒu jǐ ge rén? | Nhà bạn có mấy người?
+ a: 我家有四個人：爸爸、媽媽、哥哥和我。 | Wǒ jiā yǒu sì ge rén: bàba, māma, gēge hé wǒ. | Nhà tôi có bốn người: bố, mẹ, anh trai và tôi.
+qa: 你有幾張照片？ | Nǐ yǒu jǐ zhāng zhàopiàn? | Bạn có mấy tấm ảnh?
+ a: 我有三張照片。 | Wǒ yǒu sān zhāng zhàopiàn. | Tôi có ba tấm ảnh.
+
+#3
+u: Khi làm quen và muốn biết tên người khác.
+nt: 你叫什麼名字？ dùng với bạn bè, người nhỏ tuổi. Với người lớn hoặc lịch sự: 您貴姓？
+ex: 他叫什麼名字？ | Tā jiào shénme míngzi? | Anh ấy tên là gì? | h
+qa: 你叫什麼名字？ | Nǐ jiào shénme míngzi? | Bạn tên là gì?
+ a: 我叫李明華。 | Wǒ jiào Lǐ Mínghuá. | Tôi tên là Lý Minh Hoa.
+qa: 您貴姓？ | Nín guìxìng? | Ông/bà họ gì ạ?
+ a: 我姓陳。 | Wǒ xìng Chén. | Tôi họ Trần.
+
+#+ Biến điệu của 一 (yī)
+f: 一 + thanh 4 → yí ／ 一 + thanh 1, 2, 3 → yì
+k: 一
+n: 一 đọc yī khi đếm số, đứng một mình hoặc ở cuối. Đứng trước chữ thanh 4 (hoặc thanh nhẹ gốc thanh 4 như 個) thì đọc yí. Đứng trước chữ thanh 1, 2, 3 thì đọc yì.
+u: Mỗi khi 一 đi với lượng từ hoặc từ khác: 一個, 一張, 一杯, 一起, 一點.
+nt: Đọc số thì giữ yī: 十一 shíyī, 第一 dì yī.
+ex: 一個哥哥 | yí ge gēge | một anh trai | k
+ex: 一張照片 | yì zhāng zhàopiàn | một tấm ảnh | k
+ex: 一杯茶 | yì bēi chá | một ly trà | k
+ex: 一起去 | yìqǐ qù | cùng đi | k

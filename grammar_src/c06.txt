@@ -1,0 +1,367 @@
+@L 25
+#0
+u: Khi nói việc thứ hai xảy ra ngay sau việc thứ nhất: hễ ... là ..., vừa ... liền ...
+nt: 一 và 就 đều là phó từ, đứng sau chủ ngữ. Chủ ngữ vế sau giống vế trước thì bỏ đi.
+nt: Hai vế có thể khẳng định hoặc phủ định: 一到公司，就不開心.
+ex: 他一回國，就找工作。 | Tā yì huíguó, jiù zhǎo gōngzuò. | Anh ấy vừa về nước là tìm việc ngay. | k
+ex: 我妹妹一回去，就給媽媽打電話。 | Wǒ mèimei yì huíqù, jiù gěi māma dǎ diànhuà. | Em gái tôi vừa về là gọi điện cho mẹ. | k
+ex: 老闆今天早上一到公司，就不開心。 | Lǎobǎn jīntiān zǎoshang yí dào gōngsī, jiù bù kāixīn. | Sáng nay ông chủ vừa đến công ty là không vui. | k
+qa: 他一下課，就去學校找你嗎？ | Tā yí xiàkè, jiù qù xuéxiào zhǎo nǐ ma? | Anh ấy vừa tan học là đến trường tìm bạn à?
+ a: 對，他一下課就來找我。 | Duì, tā yí xiàkè jiù lái zhǎo wǒ. | Đúng, anh ấy vừa tan học là đến tìm tôi.
+qa: 你回家以後，第一件事做什麼？ | Nǐ huí jiā yǐhòu, dì yī jiàn shì zuò shénme? | Về nhà rồi, việc đầu tiên bạn làm là gì?
+ a: 我一回家，就洗澡。 | Wǒ yì huí jiā, jiù xǐzǎo. | Tôi vừa về nhà là đi tắm.
+
+#1
+u: Khi bày tỏ ngạc nhiên, khó hiểu hoặc trách nhẹ: sao lại ..., sao lại không ...
+nt: Phân biệt: 你怎麼去？ (bạn đi bằng gì - hỏi cách thức). 你怎麼沒去？ (sao bạn lại không đi - ngạc nhiên).
+ex: 你怎麼不吃？ | Nǐ zěnme bù chī? | Sao bạn không ăn? | h
+qa: 妳怎麼沒帶傘呢？ | Nǐ zěnme méi dài sǎn ne? | Sao bạn lại không mang ô?
+ a: 啊，我怎麼忘了！ | À, wǒ zěnme wàng le! | À, sao tôi lại quên chứ!
+qa: 你怎麼還沒睡？ | Nǐ zěnme hái méi shuì? | Sao bạn vẫn chưa ngủ?
+ a: 我明天有考試，還在看書。 | Wǒ míngtiān yǒu kǎoshì, hái zài kàn shū. | Ngày mai tôi có bài thi, vẫn đang đọc sách.
+
+#2
+u: Khi nói mình vừa từ đâu trở về.
+qa: 你怎麼這麼黑？ | Nǐ zěnme zhème hēi? | Sao bạn đen thế?
+ a: 我剛從臺東回來。 | Wǒ gāng cóng Táidōng huílái. | Tôi vừa từ Đài Đông về.
+
+#3
+u: Khi nhấn mạnh mức độ của điều ở xa, điều người kia vừa nói, hoặc so sánh: nhiệt tình đến thế, gió to như vậy.
+qa: 外面風那麼大，你還要出去嗎？ | Wàimiàn fēng nàme dà, nǐ hái yào chūqù ma? | Bên ngoài gió to như vậy, bạn vẫn muốn ra ngoài à?
+ a: 不出去了。 | Bù chūqù le. | Không ra nữa.
+
+#4
+u: Khi nói số lượng, thời gian xấp xỉ: khoảng 5 giờ, khoảng 3000 đồng.
+nt: 左右 đứng SAU con số. 大概 đứng TRƯỚC con số. Có thể dùng cả hai: 大概五點左右.
+qa: 你幾點到？ | Nǐ jǐ diǎn dào? | Mấy giờ bạn đến?
+ a: 五點左右。 | Wǔ diǎn zuǒyòu. | Khoảng 5 giờ.
+qa: 一個月的房租多少錢？ | Yí ge yuè de fángzū duōshǎo qián? | Tiền thuê nhà một tháng bao nhiêu?
+ a: 一個月三千塊左右。 | Yí ge yuè sānqiān kuài zuǒyòu. | Khoảng 3000 đồng một tháng.
+
+#5
+u: Khi tổ chức sinh nhật cho ai đó.
+qa: 明天是你的生日，你打算怎麼過？ | Míngtiān shì nǐ de shēngrì, nǐ dǎsuàn zěnme guò? | Ngày mai là sinh nhật bạn, bạn định đón thế nào?
+ a: 我朋友要給我過生日。 | Wǒ péngyǒu yào gěi wǒ guò shēngrì. | Bạn tôi sẽ tổ chức sinh nhật cho tôi.
+
+@L 26
+#0
+u: Khi kể một hành động đã hoàn thành, nhất là khi có số lượng: đã mua ba vé, đã uống một ly.
+nt: Phủ định: 沒 + V, bỏ 了. Sai: 我沒吃了晚飯 → Đúng: 我沒吃晚飯.
+nt: Câu hỏi: V + 了 + O + 沒有？ hoặc V + 了 + O + 嗎？
+nt: So sánh: 我買了三張車票 (đã mua) / 我要買三張車票 (sẽ mua).
+ex: 我剛在便利商店喝了咖啡。 | Wǒ gāng zài biànlì shāngdiàn hē le kāfēi. | Tôi vừa uống cà phê ở cửa hàng tiện lợi. | k
+ex: 他租了一個漂亮的房子。 | Tā zū le yí ge piàoliang de fángzi. | Anh ấy đã thuê một căn nhà đẹp. | k
+ex: 我最近很忙，一星期都沒看電視。 | Wǒ zuìjìn hěn máng, yì xīngqí dōu méi kàn diànshì. | Dạo này tôi rất bận, cả tuần không xem tivi. | p
+qa: 弟弟吃了午餐沒有？ | Dìdi chī le wǔcān méiyǒu? | Em trai ăn trưa chưa?
+ a: 吃了，他吃了兩碗飯。 | Chī le, tā chī le liǎng wǎn fàn. | Ăn rồi, nó ăn hai bát cơm.
+ a: 還沒吃。 | Hái méi chī. | Vẫn chưa ăn.
+qa: 下個月的學費，他付了沒有？ | Xià ge yuè de xuéfèi, tā fù le méiyǒu? | Học phí tháng sau, anh ấy trả chưa?
+ a: 他已經付了。 | Tā yǐjīng fù le. | Anh ấy trả rồi.
+qa: 今晚的籃球比賽開始了沒有？ | Jīnwǎn de lánqiú bǐsài kāishǐ le méiyǒu? | Trận bóng rổ tối nay bắt đầu chưa?
+ a: 開始了，快來看！ | Kāishǐ le, kuài lái kàn! | Bắt đầu rồi, mau đến xem!
+
+#1
+u: 不: thói quen, ý muốn, sự thật ở hiện tại hoặc tương lai; phủ định tính từ. 沒: việc đã không xảy ra trong quá khứ, hoặc vẫn chưa xảy ra.
+nt: Động từ hành động: 不 (không làm, không muốn làm) / 沒 (đã không làm). Tính từ: chỉ dùng 不 (不熱, 不舒服). Động từ quá trình (結束, 忘, 決定): dùng 沒 (還沒結束).
+ex: 我們星期六不上課。 | Wǒmen xīngqíliù bú shàngkè. | Thứ bảy chúng tôi không học. | p
+ex: 學生常不吃早餐。 | Xuéshēng cháng bù chī zǎocān. | Học sinh hay không ăn sáng. | p
+ex: 昨天我沒打電話給他。 | Zuótiān wǒ méi dǎ diànhuà gěi tā. | Hôm qua tôi không gọi điện cho anh ấy. | p
+ex: 今天不熱，我想出去逛逛。 | Jīntiān bú rè, wǒ xiǎng chūqù guàng guàng. | Hôm nay không nóng, tôi muốn ra ngoài dạo. | p
+ex: 中文課還沒結束，所以我不能回國。 | Zhōngwén kè hái méi jiéshù, suǒyǐ wǒ bù néng huíguó. | Lớp tiếng Trung vẫn chưa kết thúc nên tôi không thể về nước. | p
+ex: 我還沒決定要不要去旅行。 | Wǒ hái méi juédìng yào bu yào qù lǚxíng. | Tôi vẫn chưa quyết định có đi du lịch hay không. | p
+qa: 你昨天喝咖啡了嗎？ | Nǐ zuótiān hē kāfēi le ma? | Hôm qua bạn có uống cà phê không?
+ a: 沒喝，我不喝咖啡。 | Méi hē, wǒ bù hē kāfēi. | Không uống, tôi không uống cà phê.
+
+#2
+u: Khi muốn nói "ai cũng", "đâu cũng", "gì cũng", "lúc nào cũng": bao quát tất cả, không ngoại lệ.
+nt: Phủ định: 誰也不 / 什麼都不 / 哪裡都沒. 都 có thể thay bằng 也 trong câu phủ định.
+nt: Câu hỏi dạng này chỉ dùng 嗎, không dùng A不A.
+ex: 誰都喜歡去旅行。 | Shéi dōu xǐhuān qù lǚxíng. | Ai cũng thích đi du lịch. | k
+ex: 哪裡都有好吃的東西。 | Nǎlǐ dōu yǒu hǎochī de dōngxi. | Ở đâu cũng có đồ ăn ngon. | k
+ex: 他們學校很方便，怎麼去都能到。 | Tāmen xuéxiào hěn fāngbiàn, zěnme qù dōu néng dào. | Trường của họ rất thuận tiện, đi cách nào cũng đến được. | k
+ex: 我今天什麼也不想吃。 | Wǒ jīntiān shénme yě bù xiǎng chī. | Hôm nay tôi không muốn ăn gì cả. | p
+ex: 中國菜很難做，我怎麼做都不好吃。 | Zhōngguó cài hěn nán zuò, wǒ zěnme zuò dōu bù hǎochī. | Món Trung rất khó làm, tôi làm thế nào cũng không ngon. | p
+qa: 你想吃什麼？ | Nǐ xiǎng chī shénme? | Bạn muốn ăn gì?
+ a: 我什麼都吃。 | Wǒ shénme dōu chī. | Tôi ăn gì cũng được.
+qa: 這家餐廳的東西什麼都好吃嗎？ | Zhè jiā cāntīng de dōngxi shénme dōu hǎochī ma? | Đồ ăn nhà hàng này món gì cũng ngon à?
+ a: 對，什麼都好吃。 | Duì, shénme dōu hǎochī. | Đúng, món gì cũng ngon.
+qa: 週末你去哪裡了？ | Zhōumò nǐ qù nǎlǐ le? | Cuối tuần bạn đã đi đâu?
+ a: 我哪裡都沒去，在家看電視。 | Wǒ nǎlǐ dōu méi qù, zài jiā kàn diànshì. | Tôi không đi đâu cả, ở nhà xem tivi.
+
+#3
+u: Khi khuyên làm nhiều hơn hoặc ít đi so với bình thường, hoặc kể đã làm nhiều hơn dự định.
+nt: 多 / 少 đứng TRƯỚC động từ: 多吃, 少喝. Có thể thêm 一點 sau động từ: 多學一點中文.
+ex: 我最近沒錢了，應該少買東西。 | Wǒ zuìjìn méi qián le, yīnggāi shǎo mǎi dōngxi. | Dạo này tôi hết tiền rồi, nên mua sắm ít đi. | k
+ex: 他喜歡臺灣，想多學一點中文。 | Tā xǐhuān Táiwān, xiǎng duō xué yìdiǎn Zhōngwén. | Anh ấy thích Đài Loan, muốn học thêm chút tiếng Trung. | k
+ex: 昨天我朋友來我家，我多做了一點菜。 | Zuótiān wǒ péngyǒu lái wǒ jiā, wǒ duō zuò le yìdiǎn cài. | Hôm qua bạn đến nhà, tôi nấu thêm một ít món. | k
+qa: 我們明天應該多穿衣服嗎？ | Wǒmen míngtiān yīnggāi duō chuān yīfú ma? | Ngày mai chúng ta có nên mặc nhiều áo hơn không?
+ a: 應該，明天會很冷。 | Yīnggāi, míngtiān huì hěn lěng. | Nên, ngày mai sẽ rất lạnh.
+
+#4
+u: Khi đã đoán ra điều gì từ ngữ cảnh và muốn người kia xác nhận: "có phải là ... không?".
+nt: Câu có 比, 太 … 了, hoặc đã có phó từ thì không dùng A不A mà dùng 是不是: 你是不是比他高？ (không nói 你比不比他高).
+nt: 是不是 có thể đứng đầu câu, sau chủ ngữ hoặc cuối câu: 你是不是在家？ / 你在家，是不是？
+ex: 你是不是剛旅行回來？ | Nǐ shì bu shì gāng lǚxíng huílái? | Có phải bạn vừa đi du lịch về không? | h
+ex: 你是不是最近太忙了？ | Nǐ shì bu shì zuìjìn tài máng le? | Có phải dạo này bạn bận quá không? | h
+qa: 那家餐廳是不是很有名？ | Nà jiā cāntīng shì bu shì hěn yǒumíng? | Nhà hàng đó có phải rất nổi tiếng không?
+ a: 是，很多人去那裡吃飯。 | Shì, hěn duō rén qù nàlǐ chī fàn. | Đúng, rất nhiều người đến đó ăn.
+qa: 你是不是在家等我？ | Nǐ shì bu shì zài jiā děng wǒ? | Có phải bạn đang ở nhà đợi tôi không?
+ a: 對，你快來吧。 | Duì, nǐ kuài lái ba. | Đúng, bạn đến nhanh nhé.
+
+#5
+u: Khi so sánh hai thứ giống nhau: giống, cao bằng, đắt như nhau.
+nt: Phủ định đặt 不 trước 一樣: 跟 … 不一樣. Không nói 不跟 … 一樣 (trừ khi muốn nói "không giống A mà giống B").
+ex: 我的生日跟她的生日一樣，都是八月十七日。 | Wǒ de shēngrì gēn tā de shēngrì yíyàng, dōu shì bā yuè shíqī rì. | Sinh nhật tôi giống sinh nhật cô ấy, đều là ngày 17 tháng 8. | k
+ex: 我跟我妹妹一樣高。 | Wǒ gēn wǒ mèimei yíyàng gāo. | Tôi cao bằng em gái tôi. | k
+ex: 姐姐租的房子跟我租的一樣貴。 | Jiějie zū de fángzi gēn wǒ zū de yíyàng guì. | Nhà chị thuê đắt bằng nhà tôi thuê. | k
+ex: 我跟妹妹不一樣高。 | Wǒ gēn mèimei bù yíyàng gāo. | Tôi và em gái không cao bằng nhau. | p
+qa: 小籠包跟包子一樣不一樣？ | Xiǎolóngbāo gēn bāozi yíyàng bu yíyàng? | Bánh tiểu long bao và bánh bao có giống nhau không?
+ a: 不一樣，小籠包比較小。 | Bù yíyàng, xiǎolóngbāo bǐjiào xiǎo. | Không giống, tiểu long bao nhỏ hơn.
+qa: 說中文跟寫中文是不是一樣難？ | Shuō Zhōngwén gēn xiě Zhōngwén shì bu shì yíyàng nán? | Nói tiếng Trung và viết tiếng Trung có khó như nhau không?
+ a: 我覺得寫中文比較難。 | Wǒ juéde xiě Zhōngwén bǐjiào nán. | Tôi thấy viết tiếng Trung khó hơn.
+qa: 臺灣人過生日跟你們一樣嗎？ | Táiwān rén guò shēngrì gēn nǐmen yíyàng ma? | Người Đài Loan đón sinh nhật có giống các bạn không?
+ a: 跟我們一樣，也吃蛋糕。 | Gēn wǒmen yíyàng, yě chī dàngāo. | Giống chúng tôi, cũng ăn bánh kem.
+
+@L 27
+#0
+u: Khi kể một việc trong quá khứ đã kéo dài bao lâu và đã kết thúc.
+nt: Có tân ngữ thì lặp động từ: 租房子租了半年. Hoặc đưa tân ngữ lên đầu: 房子他只租了半年.
+ex: 老師在美國住了一年。 | Lǎoshī zài Měiguó zhù le yì nián. | Thầy đã sống ở Mỹ một năm. | k
+ex: 李小姐在語言中心工作了一個月。 | Lǐ xiǎojiě zài yǔyán zhōngxīn gōngzuò le yí ge yuè. | Cô Lý đã làm việc ở trung tâm ngôn ngữ một tháng. | k
+ex: 他租房子租了半年。 | Tā zū fángzi zū le bàn nián. | Anh ấy đã thuê nhà nửa năm. | k
+ex: 臺北他只住了三年。 | Táiběi tā zhǐ zhù le sān nián. | Đài Bắc thì anh ấy chỉ sống ba năm. | k
+qa: 你是不是在這裡等了一個鐘頭？ | Nǐ shì bu shì zài zhèlǐ děng le yí ge zhōngtóu? | Có phải bạn đã đợi ở đây một tiếng không?
+ a: 對，我等了一個鐘頭。 | Duì, wǒ děng le yí ge zhōngtóu. | Đúng, tôi đã đợi một tiếng.
+qa: 那間房子你租了一年半嗎？ | Nà jiān fángzi nǐ zū le yì nián bàn ma? | Căn nhà đó bạn đã thuê một năm rưỡi à?
+ a: 沒有，我只租了半年。 | Méiyǒu, wǒ zhǐ zū le bàn nián. | Không, tôi chỉ thuê nửa năm.
+
+#1
+u: Khi nói một việc đã kéo dài bao lâu cho đến bây giờ và có thể vẫn còn tiếp tục.
+nt: So sánh: 我學了一年 (đã học một năm, có thể đã dừng) / 我學了一年了 (học được một năm rồi, vẫn đang học).
+ex: 她已經在臺灣玩了一年了。 | Tā yǐjīng zài Táiwān wán le yì nián le. | Cô ấy đã chơi ở Đài Loan được một năm rồi. | k
+ex: 陳小姐在美國住了五年了。 | Chén xiǎojiě zài Měiguó zhù le wǔ nián le. | Cô Trần đã sống ở Mỹ năm năm rồi. | k
+ex: 他們學中文學了三個星期了。 | Tāmen xué Zhōngwén xué le sān ge xīngqí le. | Họ học tiếng Trung được ba tuần rồi. | k
+qa: 你在臺灣住了多久了？ | Nǐ zài Táiwān zhù le duōjiǔ le? | Bạn sống ở Đài Loan bao lâu rồi?
+ a: 我在臺灣住了半年多了。 | Wǒ zài Táiwān zhù le bàn nián duō le. | Tôi sống ở Đài Loan hơn nửa năm rồi.
+qa: 你學中文學了多久了？ | Nǐ xué Zhōngwén xué le duōjiǔ le? | Bạn học tiếng Trung bao lâu rồi?
+ a: 我學中文學了一年了。 | Wǒ xué Zhōngwén xué le yì nián le. | Tôi học tiếng Trung được một năm rồi.
+
+#2
+u: Khi so sánh thời tiết, giá cả, đồ vật giữa hai thời điểm hoặc hai nơi.
+qa: 今天比昨天冷嗎？ | Jīntiān bǐ zuótiān lěng ma? | Hôm nay lạnh hơn hôm qua không?
+ a: 對，今天比昨天冷多了。 | Duì, jīntiān bǐ zuótiān lěng duō le. | Đúng, hôm nay lạnh hơn hôm qua nhiều.
+
+#3
+u: Khi dự đoán khả năng một việc có xảy ra hay không (thường về thời tiết).
+qa: 臺灣會不會下雪？ | Táiwān huì bu huì xià xuě? | Đài Loan có tuyết rơi không?
+ a: 很高的山會下雪。 | Hěn gāo de shān huì xià xuě. | Núi rất cao thì có tuyết.
+qa: 明天會不會下雨？ | Míngtiān huì bu huì xià yǔ? | Ngày mai có mưa không?
+ a: 明天可能會下雨，你最好帶傘。 | Míngtiān kěnéng huì xià yǔ, nǐ zuìhǎo dài sǎn. | Ngày mai có thể mưa, bạn nên mang ô.
+
+#4
+u: Khi nói việc sắp xảy ra (sắp đến, sắp mưa).
+qa: 新年快到了，你要回國嗎？ | Xīnnián kuài dào le, nǐ yào huíguó ma? | Năm mới sắp đến rồi, bạn có về nước không?
+ a: 要，我下個星期回去。 | Yào, wǒ xià ge xīngqí huíqù. | Có, tuần sau tôi về.
+
+#5
+u: Khi giới hạn số lượng, phạm vi: chỉ có, chỉ làm.
+nt: 只 đứng trước động từ: 我只喝茶. Không nói 只我喝茶 khi muốn nói "tôi chỉ uống trà".
+qa: 你們放幾天的假？ | Nǐmen fàng jǐ tiān de jià? | Các bạn được nghỉ mấy ngày?
+ a: 我們只放十天的假。 | Wǒmen zhǐ fàng shí tiān de jià. | Chúng tôi chỉ được nghỉ mười ngày.
+
+@L 28
+#0
+u: Khi nói việc sắp xảy ra trong thời gian rất gần: sắp mưa, bão sắp đến, phim sắp hết.
+nt: Có ba dạng: 快 … 了, 要 … 了, 快要 … 了. Ở Đài Loan hay dùng 快要 … 了.
+nt: Trước 快要 … 了 không đặt mốc thời gian cụ thể. Sai: 明天快要考試了. Có thể nói: 明天就要考試了.
+ex: 電影要結束了。 | Diànyǐng yào jiéshù le. | Phim sắp kết thúc rồi. | k
+ex: 爸爸快要到家了。 | Bàba kuàiyào dào jiā le. | Bố sắp về đến nhà rồi. | k
+qa: 比賽要開始了嗎？ | Bǐsài yào kāishǐ le ma? | Trận đấu sắp bắt đầu chưa?
+ a: 快要開始了，我們快進去吧。 | Kuàiyào kāishǐ le, wǒmen kuài jìnqù ba. | Sắp bắt đầu rồi, chúng ta mau vào thôi.
+qa: 哥哥的女朋友快要回法國了嗎？ | Gēge de nǚpéngyǒu kuàiyào huí Fǎguó le ma? | Bạn gái anh trai sắp về Pháp à?
+ a: 對，下個星期就要回去了。 | Duì, xià ge xīngqí jiù yào huíqù le. | Đúng, tuần sau là về rồi.
+
+#1
+u: Khi muốn nói mức độ còn cao hơn nữa: đã cao, người kia còn cao hơn; năm nay còn lạnh hơn năm ngoái.
+nt: 更 thường dùng khi cả hai đều có đặc điểm đó: 他很高，他哥哥更高.
+ex: 他很高，他哥哥比他更高。 | Tā hěn gāo, tā gēge bǐ tā gèng gāo. | Anh ấy cao, anh trai anh ấy còn cao hơn. | k
+ex: 我覺得芒果比西瓜更好吃。 | Wǒ juéde mángguǒ bǐ xīguā gèng hǎochī. | Tôi thấy xoài còn ngon hơn dưa hấu. | k
+qa: 這次的颱風是不是比上次的更大？ | Zhè cì de táifēng shì bu shì bǐ shàng cì de gèng dà? | Cơn bão lần này có phải to hơn lần trước không?
+ a: 對，這次的更大。 | Duì, zhè cì de gèng dà. | Đúng, lần này còn to hơn.
+qa: 在學校上網是不是比在家裡更快？ | Zài xuéxiào shàngwǎng shì bu shì bǐ zài jiālǐ gèng kuài? | Lên mạng ở trường có nhanh hơn ở nhà không?
+ a: 是，學校的網路更快。 | Shì, xuéxiào de wǎnglù gèng kuài. | Đúng, mạng ở trường nhanh hơn.
+
+#2
+u: Khi nói A không bằng B (A kém hơn B về một đặc điểm).
+nt: Câu hỏi: A 有沒有 B (那麼) + Tính từ？ Trả lời: 有 / 沒有.
+ex: 哥哥沒有爸爸那麼高。 | Gēge méiyǒu bàba nàme gāo. | Anh trai không cao bằng bố. | p
+ex: 我的中文沒有老師的那麼好。 | Wǒ de Zhōngwén méiyǒu lǎoshī de nàme hǎo. | Tiếng Trung của tôi không giỏi bằng của thầy. | p
+ex: 臭豆腐沒有牛肉麵這麼好吃。 | Chòudòufu méiyǒu niúròumiàn zhème hǎochī. | Đậu phụ thối không ngon bằng mì bò này. | p
+qa: 妹妹有沒有姐姐那麼漂亮？ | Mèimei yǒu méiyǒu jiějie nàme piàoliang? | Em gái có đẹp bằng chị gái không?
+ a: 有，她們一樣漂亮。 | Yǒu, tāmen yíyàng piàoliang. | Có, hai chị em đẹp như nhau.
+ a: 沒有，姐姐比較漂亮。 | Méiyǒu, jiějie bǐjiào piàoliang. | Không, chị gái đẹp hơn.
+qa: 日本的工作有沒有美國的那麼難找？ | Rìběn de gōngzuò yǒu méiyǒu Měiguó de nàme nán zhǎo? | Việc làm ở Nhật có khó tìm như ở Mỹ không?
+ a: 沒有那麼難找。 | Méiyǒu nàme nán zhǎo. | Không khó tìm đến thế.
+qa: 夏天的天氣有沒有春天的舒服？ | Xiàtiān de tiānqì yǒu méiyǒu chūntiān de shūfu? | Thời tiết mùa hè có dễ chịu bằng mùa xuân không?
+ a: 沒有，夏天太熱了。 | Méiyǒu, xiàtiān tài rè le. | Không, mùa hè nóng quá.
+
+#3
+u: Khi cảm thán về mức độ của một hành động đang thấy trước mắt: mưa to thế này, nói nhanh thế này.
+qa: 雨下得這麼大，我們還去嗎？ | Yǔ xià de zhème dà, wǒmen hái qù ma? | Mưa to thế này, chúng ta còn đi không?
+ a: 別去了，在家看電影吧。 | Bié qù le, zài jiā kàn diànyǐng ba. | Đừng đi nữa, ở nhà xem phim đi.
+
+#4
+u: Ôn lại cách nói "mỗi ... đều" và "gì cũng" khi kể về thời tiết, thói quen.
+qa: 颱風來的時候，你做什麼？ | Táifēng lái de shíhou, nǐ zuò shénme? | Lúc bão đến bạn làm gì?
+ a: 我在家，哪裡都不去。 | Wǒ zài jiā, nǎlǐ dōu bú qù. | Tôi ở nhà, không đi đâu cả.
+
+#+ Ba mức so sánh: 跟 … 一樣 / 沒有 … 那麼 / 比
+f: A 跟 B 一樣 + Tính từ ／ A 沒有 B 那麼 + Tính từ ／ A 比 B + Tính từ
+k: 一樣
+n: Ba cấu trúc giúp so sánh hai thứ: bằng nhau (跟 … 一樣), kém hơn (沒有 … 那麼), hơn (比).
+u: Khi so sánh thời tiết, giá cả, chiều cao... và muốn chọn đúng mức độ: bằng, kém hay hơn.
+nt: Không dùng 很 trong cả ba cấu trúc. Sai: 今天比昨天很熱.
+ex: 今天跟昨天一樣熱。 | Jīntiān gēn zuótiān yíyàng rè. | Hôm nay nóng bằng hôm qua. | k
+ex: 今天沒有昨天那麼熱。 | Jīntiān méiyǒu zuótiān nàme rè. | Hôm nay không nóng bằng hôm qua. | p
+ex: 今天比昨天熱。 | Jīntiān bǐ zuótiān rè. | Hôm nay nóng hơn hôm qua. | k
+qa: 花蓮的房租有沒有臺北的那麼貴？ | Huālián de fángzū yǒu méiyǒu Táiběi de nàme guì? | Tiền thuê nhà ở Hoa Liên có đắt bằng Đài Bắc không?
+ a: 沒有，花蓮的房租比臺北便宜。 | Méiyǒu, Huālián de fángzū bǐ Táiběi piányí. | Không, tiền thuê nhà ở Hoa Liên rẻ hơn Đài Bắc.
+qa: 你跟你哥哥誰高？ | Nǐ gēn nǐ gēge shéi gāo? | Bạn và anh trai ai cao hơn?
+ a: 我跟我哥哥一樣高。 | Wǒ gēn wǒ gēge yíyàng gāo. | Tôi cao bằng anh trai.
+
+@L 29
+#0
+u: Khi nói chung chung, không rõ ràng: không có bao nhiêu, không có gì, không đi đâu, không mấy người. Hay dùng để trả lời khiêm tốn hoặc lảng tránh.
+nt: Dạng này thường đi với phủ định: 沒有多少錢 (không có bao nhiêu tiền), 沒去哪裡 (không đi đâu cả).
+ex: 我沒有多少錢。 | Wǒ méiyǒu duōshǎo qián. | Tôi không có bao nhiêu tiền. | p
+ex: 他不打算買什麼。 | Tā bù dǎsuàn mǎi shénme. | Anh ấy không định mua gì cả. | p
+ex: 她沒有幾個朋友。 | Tā méiyǒu jǐ ge péngyǒu. | Cô ấy không có mấy người bạn. | p
+ex: 我昨天沒跟誰去看電影。 | Wǒ zuótiān méi gēn shéi qù kàn diànyǐng. | Hôm qua tôi không đi xem phim với ai cả. | p
+qa: 醫生，我的感冒怎麼樣？ | Yīshēng, wǒ de gǎnmào zěnmeyàng? | Bác sĩ, bệnh cảm của tôi thế nào?
+ a: 你的感冒沒有什麼關係。 | Nǐ de gǎnmào méiyǒu shénme guānxì. | Bệnh cảm của bạn không có gì đáng lo.
+qa: 週末你去哪裡玩了？ | Zhōumò nǐ qù nǎlǐ wán le? | Cuối tuần bạn đi chơi ở đâu?
+ a: 我沒去哪裡，在家休息。 | Wǒ méi qù nǎlǐ, zài jiā xiūxí. | Tôi không đi đâu cả, ở nhà nghỉ.
+
+#1
+u: Khi nói một vật đã xác định bị xử lý thế nào (ăn hết, bán đi, uống mất), hoặc yêu cầu ai làm gì với vật đó.
+nt: Tân ngữ của 把 phải là vật xác định (cả hai đều biết): 那支手機, 我的湯. Sai: 我想把一支手機賣了.
+nt: Động từ phải có tác động lên vật: 吃, 喝, 賣, 寫. Không dùng với 買, 學, 喜歡. Sai: 我把中文學了.
+nt: Phủ định 沒 / 別 đặt trước 把: 我沒把書賣了, 別把我的藥吃了.
+ex: 他把我的湯喝了。 | Tā bǎ wǒ de tāng hē le. | Anh ấy uống mất canh của tôi rồi. | k
+ex: 房東把房子賣了。 | Fángdōng bǎ fángzi mài le. | Chủ nhà bán căn nhà rồi. | k
+ex: 我想把那支手機賣了。 | Wǒ xiǎng bǎ nà zhī shǒujī mài le. | Tôi muốn bán chiếc điện thoại đó đi. | k
+ex: 他沒把書賣了。 | Tā méi bǎ shū mài le. | Anh ấy không bán sách đi. | p
+qa: 你把功課寫了沒有？ | Nǐ bǎ gōngkè xiě le méiyǒu? | Bạn làm xong bài tập chưa?
+ a: 我已經把功課寫了。 | Wǒ yǐjīng bǎ gōngkè xiě le. | Tôi làm xong bài tập rồi.
+ a: 還沒寫，我等一下寫。 | Hái méi xiě, wǒ děng yíxià xiě. | Vẫn chưa làm, lát nữa tôi làm.
+qa: 你是不是把機車賣了？ | Nǐ shì bu shì bǎ jīchē mài le? | Có phải bạn bán xe máy rồi không?
+ a: 對，我把機車賣了，現在坐捷運。 | Duì, wǒ bǎ jīchē mài le, xiànzài zuò jiéyùn. | Đúng, tôi bán xe máy rồi, giờ đi tàu điện ngầm.
+qa: 我的早飯呢？ | Wǒ de zǎofàn ne? | Bữa sáng của tôi đâu?
+ a: 對不起，我把你的早飯吃了。 | Duìbuqǐ, wǒ bǎ nǐ de zǎofàn chī le. | Xin lỗi, tôi ăn mất bữa sáng của bạn rồi.
+
+#2
+u: Khi nói một trạng thái, hành động kéo dài liên tục không dứt: ho suốt, chảy nước mũi suốt, luôn luôn.
+ex: 他一直在看手機。 | Tā yìzhí zài kàn shǒujī. | Anh ấy cứ xem điện thoại suốt. | k
+qa: 你哪裡不舒服？ | Nǐ nǎlǐ bù shūfu? | Bạn khó chịu ở đâu?
+ a: 我一直流鼻水，也一直咳嗽。 | Wǒ yìzhí liú bíshuǐ, yě yìzhí késòu. | Tôi chảy nước mũi suốt, cũng ho suốt.
+
+#3
+u: Khi hỏi và trả lời một tình trạng đã kéo dài bao lâu tính đến hiện tại (thường gặp khi đi khám bệnh).
+qa: 大概多久了？ | Dàgài duōjiǔ le? | Khoảng bao lâu rồi?
+ a: 已經四、五天了。 | Yǐjīng sì, wǔ tiān le. | Đã bốn, năm ngày rồi.
+qa: 你頭痛多久了？ | Nǐ tóu tòng duōjiǔ le? | Bạn đau đầu bao lâu rồi?
+ a: 兩天了。 | Liǎng tiān le. | Hai ngày rồi.
+
+#4
+u: Khi khuyên ai làm nhiều hơn một việc tốt: uống nhiều nước, nghỉ ngơi nhiều.
+qa: 醫生，我應該怎麼辦？ | Yīshēng, wǒ yīnggāi zěnme bàn? | Bác sĩ, tôi nên làm thế nào?
+ a: 多喝水，多休息，早一點睡覺。 | Duō hē shuǐ, duō xiūxí, zǎo yìdiǎn shuìjiào. | Uống nhiều nước, nghỉ nhiều, ngủ sớm một chút.
+
+@L 30
+#0
+u: Khi nói việc thứ hai xảy ra ngay sau khi việc thứ nhất làm xong.
+nt: Có thể dùng thêm 以後: V + 了 + … + 以後，就 …. Nhưng không dùng 一 cùng với 了 … 以後. Sai: 他一吃了藥以後，就去睡覺.
+ex: 他吃了藥就睡覺。 | Tā chī le yào jiù shuìjiào. | Anh ấy uống thuốc xong là đi ngủ. | k
+ex: 他到了臺北，就去夜市逛逛。 | Tā dào le Táiběi, jiù qù yèshì guàng guàng. | Anh ấy đến Đài Bắc xong là đi dạo chợ đêm ngay. | k
+ex: 妹妹喝了一碗熱湯，就不覺得冷了。 | Mèimei hē le yì wǎn rè tāng, jiù bù juéde lěng le. | Em gái uống một bát canh nóng xong là hết thấy lạnh. | k
+ex: 姐姐吃了臭豆腐，肚子就不舒服。 | Jiějie chī le chòudòufu, dùzi jiù bù shūfu. | Chị ăn đậu phụ thối xong là đau bụng. | k
+qa: 你弟弟是不是下了課，就去KTV唱歌？ | Nǐ dìdi shì bu shì xià le kè, jiù qù KTV chànggē? | Có phải em trai bạn tan học xong là đi KTV hát không?
+ a: 對，他下了課就去。 | Duì, tā xià le kè jiù qù. | Đúng, nó tan học xong là đi.
+qa: 你放了假，打算做什麼？ | Nǐ fàng le jià, dǎsuàn zuò shénme? | Được nghỉ rồi bạn định làm gì?
+ a: 我放了假就去旅行。 | Wǒ fàng le jià jiù qù lǚxíng. | Tôi được nghỉ là đi du lịch ngay.
+
+#1
+u: Khi kể việc xảy ra sau khi làm xong một việc khác.
+ex: 我下了課以後，常去圖書館。 | Wǒ xià le kè yǐhòu, cháng qù túshūguǎn. | Sau khi tan học, tôi thường đến thư viện. | k
+qa: 你吃了藥以後，覺得怎麼樣？ | Nǐ chī le yào yǐhòu, juéde zěnmeyàng? | Sau khi uống thuốc, bạn thấy thế nào?
+ a: 我吃了藥以後，好多了。 | Wǒ chī le yào yǐhòu, hǎo duō le. | Sau khi uống thuốc, tôi khỏe hơn nhiều rồi.
+
+#2
+u: Khi so sánh cách hai người làm cùng một việc: ai làm nhanh hơn, ai học giỏi hơn.
+nt: Hai vị trí của 比 đều đúng: 他比我做得快 = 他做得比我快. Có tân ngữ thì lặp động từ: 他做飯做得比我快.
+nt: Phủ định: 不比: 他做飯不比我做得快.
+ex: 哥哥吃牛肉麵吃得比弟弟多。 | Gēge chī niúròumiàn chī de bǐ dìdi duō. | Anh trai ăn mì bò nhiều hơn em trai. | k
+ex: 這種手機賣得比那種好。 | Zhè zhǒng shǒujī mài de bǐ nà zhǒng hǎo. | Loại điện thoại này bán chạy hơn loại kia. | k
+ex: 弟弟念書念得比哥哥好。 | Dìdi niànshū niàn de bǐ gēge hǎo. | Em trai học giỏi hơn anh trai. | k
+ex: 走路，我不比他走得快。 | Zǒulù, wǒ bù bǐ tā zǒu de kuài. | Đi bộ thì tôi không nhanh hơn anh ấy. | p
+qa: 你做飯做得比媽媽好嗎？ | Nǐ zuò fàn zuò de bǐ māma hǎo ma? | Bạn nấu ăn ngon hơn mẹ không?
+ a: 沒有，媽媽做得比我好多了。 | Méiyǒu, māma zuò de bǐ wǒ hǎo duō le. | Không, mẹ nấu ngon hơn tôi nhiều.
+qa: 他是不是走路走得比你快？ | Tā shì bu shì zǒulù zǒu de bǐ nǐ kuài? | Có phải anh ấy đi bộ nhanh hơn bạn không?
+ a: 對，他走得比我快。 | Duì, tā zǒu de bǐ wǒ kuài. | Đúng, anh ấy đi nhanh hơn tôi.
+
+#3
+u: Khi muốn nói rõ hơn bao nhiêu: hơn một chút (一點) hay hơn nhiều (得多, 多了).
+nt: Các từ chỉ mức độ đứng SAU tính từ: 大一點, 遠得多, 舒服多了.
+ex: 他的房間比我的大一點。 | Tā de fángjiān bǐ wǒ de dà yìdiǎn. | Phòng của anh ấy to hơn phòng tôi một chút. | k
+ex: 捷運站比公車站遠得多。 | Jiéyùn zhàn bǐ gōngchē zhàn yuǎn de duō. | Ga tàu điện ngầm xa hơn bến xe buýt nhiều. | k
+ex: 我覺得晚上比早上舒服多了。 | Wǒ juéde wǎnshang bǐ zǎoshang shūfu duō le. | Tôi thấy buổi tối dễ chịu hơn buổi sáng nhiều. | k
+qa: 房租可以便宜一點嗎？ | Fángzū kěyǐ piányí yìdiǎn ma? | Tiền thuê nhà có thể rẻ hơn một chút không?
+ a: 可以，一個月便宜五百塊。 | Kěyǐ, yí ge yuè piányí wǔbǎi kuài. | Được, mỗi tháng bớt 500 đồng.
+qa: 高鐵票比火車票貴多了嗎？ | Gāotiě piào bǐ huǒchē piào guì duō le ma? | Vé tàu cao tốc đắt hơn vé tàu hỏa nhiều không?
+ a: 對，貴得多，可是快得多。 | Duì, guì de duō, kěshì kuài de duō. | Đúng, đắt hơn nhiều, nhưng nhanh hơn nhiều.
+qa: 你今天覺得怎麼樣？ | Nǐ jīntiān juéde zěnmeyàng? | Hôm nay bạn thấy thế nào?
+ a: 好多了，謝謝。 | Hǎo duō le, xièxie. | Khỏe hơn nhiều rồi, cảm ơn.
+
+#4
+u: 陪 khi đi cùng ai để giúp đỡ, chăm sóc (đi khám bệnh, đi mua đồ). 跟 … 說 khi nói với ai điều gì.
+qa: 我很不舒服。 | Wǒ hěn bù shūfu. | Tôi rất khó chịu.
+ a: 我陪你去看病，好不好？ | Wǒ péi nǐ qù kànbìng, hǎo bu hǎo? | Tôi đi khám bệnh cùng bạn nhé?
+qa: 你今天不能來上課嗎？ | Nǐ jīntiān bù néng lái shàngkè ma? | Hôm nay bạn không đến lớp được à?
+ a: 對，請妳跟老師說，我生病了。 | Duì, qǐng nǐ gēn lǎoshī shuō, wǒ shēngbìng le. | Đúng, bạn nói với thầy giúp là tôi bị ốm.
+
+#5
+u: Khi khuyên mạnh (tốt nhất là ...) hoặc dặn đừng làm gì (別 …).
+nt: 別 = 不要. 別 + V: đừng làm. 最好別 + V: tốt nhất là đừng.
+ex: 別把我的藥吃了。 | Bié bǎ wǒ de yào chī le. | Đừng uống mất thuốc của tôi. | p
+qa: 感冒的時候，我可以喝冰水嗎？ | Gǎnmào de shíhou, wǒ kěyǐ hē bīng shuǐ ma? | Lúc bị cảm tôi uống nước đá được không?
+ a: 最好別喝冰的。 | Zuìhǎo bié hē bīng de. | Tốt nhất là đừng uống đồ lạnh.
+
+#6
+u: Khi dùng các động từ li hợp (唱歌, 上班, 上課, 睡覺, 見面, 照相, 放假...) với 了, thời lượng hoặc tân ngữ.
+nt: Động từ li hợp không mang tân ngữ phía sau. Sai: 見面你 → Đúng: 跟你見面 / 見你一面.
+nt: 了 và thời lượng chèn vào giữa: 下了課, 上八個鐘頭的班, 唱了三小時的歌.
+ex: 他回了家以後，就開始工作。 | Tā huí le jiā yǐhòu, jiù kāishǐ gōngzuò. | Sau khi về nhà, anh ấy bắt đầu làm việc. | k
+ex: 我想見你一面。 | Wǒ xiǎng jiàn nǐ yí miàn. | Tôi muốn gặp bạn một lần. | k
+ex: 他唱了三小時的歌，有一點累。 | Tā chàng le sān xiǎoshí de gē, yǒu yìdiǎn lèi. | Anh ấy hát ba tiếng đồng hồ, hơi mệt. | k
+qa: 你們新年的時候，放幾天的假？ | Nǐmen xīnnián de shíhou, fàng jǐ tiān de jià? | Dịp năm mới các bạn được nghỉ mấy ngày?
+ a: 我們放五天的假。 | Wǒmen fàng wǔ tiān de jià. | Chúng tôi được nghỉ năm ngày.
+qa: 你昨天睡了幾個小時的覺？ | Nǐ zuótiān shuì le jǐ ge xiǎoshí de jiào? | Hôm qua bạn ngủ mấy tiếng?
+ a: 我只睡了五個小時。 | Wǒ zhǐ shuì le wǔ ge xiǎoshí. | Tôi chỉ ngủ năm tiếng.
+
+#+ Ba cách dùng 一點
+f: 一點 + Danh từ ／ Tính từ + 一點 ／ 有一點 + Tính từ
+k: 一點
+n: (1) 一點 + Danh từ: một ít, một chút (số lượng nhỏ). (2) Tính từ + 一點: hơn một chút (so sánh, yêu cầu). (3) 有一點 + Tính từ: hơi ... (ý không tốt, đã học ở bài 9).
+u: Khi nói số lượng ít, khi so sánh chênh lệch nhỏ, khi nhờ ai làm nhanh hơn, sớm hơn, hoặc khi chê nhẹ.
+nt: Sai: 有一點便宜 (ý tốt) → Đúng: 便宜一點 (rẻ hơn chút) hoặc 很便宜.
+nt: Sai: 一點貴 → Đúng: 有一點貴 (hơi đắt) hoặc 貴一點 (đắt hơn chút).
+ex: 她在超市買了一點東西。 | Tā zài chāoshì mǎi le yìdiǎn dōngxi. | Cô ấy mua một ít đồ ở siêu thị. | k
+ex: 昨天下了一點雨。 | Zuótiān xià le yìdiǎn yǔ. | Hôm qua mưa một chút. | k
+ex: 請你早一點來！ | Qǐng nǐ zǎo yìdiǎn lái! | Mời bạn đến sớm một chút! | k
+ex: 明天我會晚一點回家。 | Míngtiān wǒ huì wǎn yìdiǎn huí jiā. | Ngày mai tôi sẽ về nhà muộn một chút. | k
+ex: 這裡，冬天有一點冷。 | Zhèlǐ, dōngtiān yǒu yìdiǎn lěng. | Ở đây mùa đông hơi lạnh. | k
+ex: 他有一點想睡。 | Tā yǒu yìdiǎn xiǎng shuì. | Anh ấy hơi buồn ngủ. | k
+qa: 你要喝咖啡嗎？ | Nǐ yào hē kāfēi ma? | Bạn có muốn uống cà phê không?
+ a: 好，我喝一點。 | Hǎo, wǒ hē yìdiǎn. | Được, tôi uống một chút.
+qa: 這支手機一萬塊，你買不買？ | Zhè zhī shǒujī yí wàn kuài, nǐ mǎi bu mǎi? | Chiếc điện thoại này 10.000 đồng, bạn mua không?
+ a: 有一點貴，可以便宜一點嗎？ | Yǒu yìdiǎn guì, kěyǐ piányí yìdiǎn ma? | Hơi đắt, có thể rẻ hơn một chút không?
