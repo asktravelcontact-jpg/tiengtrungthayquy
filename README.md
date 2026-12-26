@@ -36,3 +36,13 @@ npx vercel@68.3.0 deploy --prod --yes
 - Đọc đúng bị chấm oan: 4,2% số âm tiết.
 - Chữ đọc sai thanh rõ ràng: bắt được 83,3%.
 - Đo được cao độ: 99,8% số âm tiết.
+
+## Từ điển Hán Việt (26/12/2026)
+
+Mục `#tu-dien` trong nhóm "Tổng hợp & công cụ", có 2 phần:
+- **Dịch câu**: chữ Hán (phồn thể hoặc giản thể) → tách từ, pinyin (từ giáo trình theo giáo trình, từ khác theo từ điển, có biến điệu 不/一), âm bồi, âm Hán Việt, nghĩa từng từ, nghĩa cả câu (Claude trong artifact, MyMemory trên web), nghe đọc.
+- **Tra từ điển**: 122.348 từ phồn thể, tìm theo chữ Hán, pinyin (có dấu, số hoặc không dấu) hoặc nghĩa tiếng Việt (có dấu hoặc không dấu).
+
+Mã: `src/dict.js`, `src/dict.css` → `python3 dict_patch.py` rồi `python3 menu_patch.py web/index.html`.
+Dữ liệu: `web/dict/dict.v1.txt`, `web/dict/hv.json`, dựng bằng `dict_src/build_dict.py` (xem đầu file để biết nguồn). Khi dữ liệu đổi thì đổi số v1 trong tên file và trong `DT_FILE`.
+Nguồn: CVDICT (Phong Phan, CC BY-SA 4.0), hanviet-pinyin-wordlist (Phong Phan, MIT), tần suất từ jieba (MIT).

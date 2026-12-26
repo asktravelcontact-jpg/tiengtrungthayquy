@@ -85,10 +85,10 @@ JS = r"""
   const GROUPS = [
     {g:'hoc', t:'Học theo bài', s:'Học, luyện, kiểm tra từng bài', ico:'bai-hoc', items:['bai-hoc','shadowing','luyen-tap','on-tap']},
     {g:'am', t:'Phát âm & chữ Hán', s:'Nghe, đọc, viết chữ', ico:'phat-am', items:['phat-am','bo-thu','luyen-viet']},
-    {g:'cu', t:'Tổng hợp & công cụ', s:'Hệ thống hoá, tra dịch', ico:'he-thong', items:['he-thong','dich']}
+    {g:'cu', t:'Tổng hợp & công cụ', s:'Hệ thống hoá, tra dịch', ico:'he-thong', items:['he-thong','dich','tu-dien']}
   ];
   const DESC = {'tong-quan':'40 buổi · A1 (A) + A1 (B)','bai-hoc':'Từ vựng, ngữ pháp, hội thoại','shadowing':'Nghe - nói đuổi, thu âm, chấm thanh điệu','luyen-tap':'Bài tập theo bài đang học','on-tap':'Ôn chặng, đề Dễ - TB - Khó',
-    'phat-am':'Thanh điệu, pinyin, bảng âm bồi','bo-thu':'Bộ thủ, sơ đồ chữ - từ','luyen-viet':'Thứ tự nét, tập viết, bảng viết','he-thong':'Ngữ pháp, từ vựng tổng hợp','dich':'Dịch từ, câu, đoạn kèm pinyin'};
+    'phat-am':'Thanh điệu, pinyin, bảng âm bồi','bo-thu':'Bộ thủ, sơ đồ chữ - từ','luyen-viet':'Thứ tự nét, tập viết, bảng viết','he-thong':'Ngữ pháp, từ vựng tổng hợp','dich':'Dịch từ, câu, đoạn kèm pinyin','tu-dien':'Hán tự → pinyin, nghĩa; tra 122.000 từ'};
   const NAME = Object.fromEntries(TABS);
   const groupOf = id => GROUPS.find(G => G.items.includes(id));
   const ico = id => `<span class="nv-ico"><svg viewBox="0 0 24 24" aria-hidden="true">${TAB_ICON[id] || ''}</svg></span>`;

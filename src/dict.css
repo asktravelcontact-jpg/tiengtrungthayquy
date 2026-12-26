@@ -1,0 +1,44 @@
+/* Từ điển Hán Việt (2026-12-26) */
+.dt-tabs{margin:4px 0 14px}
+.dt-tabs .seg{flex-wrap:wrap}
+.dt-tabs .seg button{font-size:15px;padding:9px 14px}
+.dt-qrow{display:flex;gap:8px;align-items:stretch}
+.dt-qrow input{flex:1;min-width:0;font-size:18px;min-height:46px}
+.dt-load{display:flex;flex-direction:column;gap:10px}
+.dt-prog{height:8px;border-radius:99px;background:var(--line,#e5e7eb);overflow:hidden}
+.dt-prog>div{height:100%;background:var(--acc,#4F46E5);transition:width .2s}
+.dt-lbl{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--muted,#6b7280);margin-right:6px}
+.dt-hvline{font-size:15px;color:var(--ink,#111);margin:2px 0}
+.dt-hv{color:#9a3412;font-weight:600}
+.dt-w{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:0;overflow:hidden}
+.dt-wsay{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px 4px;width:100%}
+.dt-wsay:focus-visible{outline:2px solid var(--acc,#4F46E5);outline-offset:-2px}
+.dt-w .tr-src{padding:0 12px 8px}
+.dt-look{all:unset;cursor:pointer;color:var(--acc,#4F46E5);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.dt-list{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.dt-row{display:flex;gap:14px;align-items:flex-start;text-align:left;width:100%;padding:12px 14px;border:1px solid var(--line,#e5e7eb);border-radius:14px;background:var(--card,#fff);cursor:pointer;font:inherit;color:inherit}
+.dt-row:hover{border-color:var(--acc,#4F46E5)}
+.dt-row:focus-visible{outline:2px solid var(--acc,#4F46E5);outline-offset:2px}
+.dt-rzh{font-size:26px;line-height:1.2;min-width:2.2em;display:flex;flex-direction:column}
+.dt-simp{font-size:13px;color:var(--muted,#6b7280)}
+.dt-rmid{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;min-width:0;flex:1}
+.dt-rmid .py{font-size:17px}
+.dt-rdef{flex-basis:100%;font-size:15px;line-height:1.45;color:var(--ink,#111);overflow-wrap:anywhere}
+.dt-read{border-top:1px dashed var(--line,#e5e7eb);padding-top:10px;margin-top:4px}
+.dt-defs{margin:8px 0 0 1.3em;padding:0;line-height:1.55;font-size:16px}
+.dt-defs li{margin:2px 0}
+.dt-lt{font-weight:700;color:var(--muted,#6b7280)}
+.dt-ipy{color:var(--acc,#4F46E5)}
+.dt-credit{margin-top:22px;line-height:1.5}
+.chip.sm{font-size:12px;padding:2px 8px}
+.hide-ab .dt-row .ab,.hide-ab .dt-read .ab{display:none}
+@media (max-width:600px){
+  .dt-tabs .seg{display:flex;width:100%}
+  .dt-tabs .seg button{flex:1;font-size:14px;padding:9px 8px}
+  .dt-row{gap:10px;padding:10px 12px}
+  .dt-rzh{font-size:22px}
+  .dt-defs{font-size:15px}
+  .dt-qrow input{font-size:17px}
+  .dt-qrow + .row .seg{display:flex;width:100%}
+  .dt-qrow + .row .seg button{flex:1;padding:8px 4px;font-size:14px;white-space:nowrap}
+}
